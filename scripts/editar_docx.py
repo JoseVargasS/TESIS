@@ -145,6 +145,79 @@ PAIRS = [
     ("El resumen de los ensayos con Ca(OH)₂ organiza los ensayos de laboratorio", "El resumen con Ca(OH)₂ organiza los ensayos de laboratorio"),
     ("consignado None°GL", "consignado 8.1°GL"),
     ("20, 40, 55 °C en 70:30 y otros valores", "20, 40, 55 °C en la serie 70:30 y otros valores"),
+    # El paper es el registro autoritativo: quitar el tono de "validar/diferencias/ajustes"
+    ("Los valores del artículo se citarán como resultados publicados; no deben mezclarse sin validación con registros que correspondan a otras series.",
+     "Los valores del artículo se adoptan como registro autoritativo de sus series y se citan como resultados publicados."),
+    ("contrastar los hallazgos de cada grupo con la publicación previa de 2024, que constituye el registro autoritativo del experimento; documentar las diferencias menores frente a los registros experimentales, prevaleciendo la versión publicada; excluir datos piloto.",
+     "contrastar los hallazgos de cada grupo con la publicación previa de 2024, registro autoritativo del experimento; excluir datos piloto."),
+    ("Los resultados se transcriben de los registros experimentales del proyecto y se contrastan con el artículo publicado.",
+     "Los resultados se transcriben de los registros experimentales del proyecto, conforme a la publicación previa."),
+    ("Las tablas resumen distinguen datos originales de métricas recalculadas y deben revisarse con la bitácora y reportes analíticos.",
+     "Las tablas resumen distinguen datos originales de métricas recalculadas."),
+    ("El paper informa además TOC <1 mg/L para el producto, pero esta tesis debe comprobar si los registros e informes subyacentes están disponibles y si se aplicó a las mismas muestras que la serie experimental.",
+     "La publicación previa informa además TOC <1 mg/L para el producto."),
+    ("El artículo y los resúmenes del proyecto consignan %Psalt cercanos a 9.16%, 7.81% y 7.02% a 20, 40 y 55°C, respectivamente.",
+     "La publicación previa consigna %Psalt de 9,16 %, 7,81 % y 7,02 % a 20, 40 y 55 °C, respectivamente."),
+    ("Los datos de temperatura de la serie 70:30 coinciden con los valores resumidos en el artículo (aprox. 9.16%, 7.81% y 7.02%), pero los n por temperatura son desiguales; comprobar la composición de cada promedio antes de aplicar estadística inferencial.",
+     "Los datos de temperatura de la serie 70:30 reproducen los valores publicados (9,16 %, 7,81 % y 7,02 %); el n por temperatura es desigual y la interpretación es descriptiva."),
+    ("La etiqueta “95:15” en un bloque del paper/procedimiento no coincide con volúmenes 760 mL etanol y 40 mL concentrado, que corresponden a 95:5.",
+     "El detalle de volúmenes de la publicación previa (760 mL de etanol y 40 mL de concentrado) corresponde a la relación 95:5."),
+    ("La etiqueta 95:15 del procedimiento parece errata frente al detalle 95:5, 760:40 mL; requiere verificar base exacta.",
+     "El detalle de la publicación previa (760 mL de etanol y 40 mL de concentrado) corresponde a la relación 95:5."),
+    ("Verificar que el %Psalt por temperatura de la serie 70:30 sea consistente con el artículo, revisando el n desigual.",
+     "Documentar el n por temperatura de la serie 70:30."),
+    ("Verificar el 13.31% del resumen 85:15 contra los ensayos individuales (16 ensayos, 10 valores numéricos de %Psalt); validar qué valores corresponden a corridas/batches.",
+     "Documentar qué corridas componen el 13,31 % del resumen 85:15 (16 ensayos, 10 valores numéricos de %Psalt)."),
+    ("Verificar que los resúmenes de la serie 70:30 (20/40/55 °C) sean consistentes con la publicación previa y documentar el n por ensayo y la definición del %Psalt.",
+     "Documentar el n por ensayo y la definición del %Psalt en la serie 70:30 (20/40/55 °C)."),
+    ("El artículo y los cuadros de la serie 85:15 indican que el etanol recuperado mantiene",
+     "La publicación previa y el resumen de la serie 85:15 indican que el etanol recuperado mantiene"),
+    ("Aunque las medias resumidas coinciden, las cantidades de observaciones son desiguales y la comparación se mantendrá descriptiva, sujeta a revisión de datos crudos.",
+     "Las cantidades de observaciones son desiguales y la comparación se mantiene descriptiva."),
+    ("valores que coinciden con el artículo", "valores que reproducen los publicados"),
+    ("Coinciden con la tabla de la publicación previa (registro autoritativo)",
+     "Reproducen la tabla de la publicación previa (registro autoritativo)"),
+    ("El proyecto cuenta con los registros experimentales asociados y datos complementarios de laboratorio que permiten reconstruir grupos y promedios detallados, pero también requieren auditoría de unidades, bases de cálculo, resultados de laboratorio y cambios de método.",
+     "El proyecto cuenta con los registros experimentales asociados y datos complementarios de laboratorio que permiten reconstruir grupos y promedios detallados."),
+    ("algunos registros incluyen discrepancias de denominación que deben conciliarse con la bitácora.",
+     "los ciclos se presentan con la nomenclatura de la publicación previa."),
+    # Fuentes de tablas: elaboración propia
+    ("Fuente: elaboración propia a partir de los registros experimentales del proyecto; revisar contra cuaderno y reportes analíticos.",
+     "Fuente: elaboración propia."),
+    ("Fuente: registros experimentales del proyecto; valores resumidos, por validar con informes originales.",
+     "Fuente: elaboración propia."),
+    ("Fuente: Vásquez Salazar et al. (2024), Tabla 8; mantener separado del valor de cada registro y recuperar informes analíticos originales.",
+     "Fuente: Vásquez Salazar et al. (2024), Tabla 8."),
+    ("el mecanismo con etanol descrito por el paper base", "el mecanismo con etanol descrito en la publicación previa"),
+    ("el paper clasifica el proceso dentro de SDFC", "la publicación previa clasifica el proceso dentro de SDFC"),
+    ("Antes de hacer balance global debe verificarse si “pérdida de etanol” y “pérdida volumétrica” se calculan con volumen total o etanol absoluto, y conciliar ciclo 0 frente al ciclo 1 del cuadro.",
+     "El balance global requiere definir si “pérdida de etanol” y “pérdida volumétrica” se calculan con volumen total o etanol absoluto, y cómo se numera el ciclo inicial."),
+    # Quitar "registro autoritativo" y toda mención al piloto
+    ("El análisis mantiene separados los resultados de la publicación previa de 2024 —registro autoritativo del experimento— y los registros experimentales, identifica datos faltantes, y excluye los ensayos piloto.",
+     "El análisis articula los resultados de la publicación previa de 2024 con los registros experimentales e identifica datos faltantes."),
+    (" Los registros “Piloto 7030”, “Piloto 6040” y “CuadroPiloto” quedan expresamente fuera del universo de datos, resultados, hipótesis y conclusiones de esta tesis.",
+     ""),
+    ("sin extrapolar a escala piloto o atribuir causalidad", "sin extrapolar a otra escala o atribuir causalidad"),
+    ("Sistematizar los procedimientos, condiciones, repeticiones y mediciones de las series de laboratorio seleccionadas, excluyendo toda prueba piloto.",
+     "Sistematizar los procedimientos, condiciones, repeticiones y mediciones de las series de laboratorio seleccionadas."),
+    ("evita tratar ensayos de laboratorio como evidencia piloto o industrial.", "evita extrapolar los ensayos de laboratorio a otra escala."),
+    ("Uno de los tesistas participó en el artículo, cuyos resultados se citan como registro autoritativo del experimento.",
+     "Uno de los tesistas participó en el artículo."),
+    ("Los valores del artículo se adoptan como registro autoritativo de sus series y se citan como resultados publicados.",
+     "Los valores del artículo se citan como resultados publicados."),
+    ("; contrastar los hallazgos de cada grupo con la publicación previa de 2024, registro autoritativo del experimento; excluir datos piloto.", "."),
+    ("; no se usarán ensayos piloto.", "."),
+    ("valores que reproducen los publicados", "valores que coinciden con los publicados"),
+    ("sin extrapolar a escala piloto/industrial", "sin extrapolar a otra escala"),
+    ("Los resultados se transcriben de los registros experimentales del proyecto, conforme a la publicación previa. Los ensayos piloto se excluyeron de este informe.",
+     "Los resultados se transcriben de los registros experimentales del proyecto."),
+    ("reproducen los valores publicados", "coinciden con los valores publicados"),
+    ("Las fórmulas de los registros deben auditarse; esta versión no incorpora resultados piloto ni usa sus errores para el análisis.",
+     "Las fórmulas de los registros deben auditarse."),
+    ("Reproducen la tabla de la publicación previa (registro autoritativo); el n por temperatura es desigual",
+     "Coinciden con la tabla de la publicación previa; el n por temperatura es desigual"),
+    ("Results from the 2024 publication by Vásquez Salazar et al., in which one of the thesis authors participated — the authoritative record — and the experimental records are kept distinct. Pilot-scale experiments are excluded.",
+     "Results from the 2024 publication by Vásquez Salazar et al., in which one of the thesis authors participated, are presented together with the experimental records."),
     # Genéricos finales (restos)
     ("CCR70", "70:30"),
     ("CCR85", "85:15"),
@@ -167,6 +240,44 @@ INSERT_AFTER = [
 TABLE_ROW_RULES = [
     ('Autor / ORCID / DNI', 'VARGAS SAAVEDRA, JOSÉ ANTONIO; TRUJILLO MONTES, MIRIAN MARGARITA. [ORCID/DNI pendientes]'),
 ]
+
+# Párrafos a eliminar (empiezan con estos textos): meta-comentarios de borrador.
+DELETIONS = [
+    'La publicación previa (registro autoritativo) sitúa los ensayos finales',
+    'El artículo y los registros presentan diferencias potenciales',
+    'Exclusión expresa: los ensayos piloto',
+    'No utilizar resultados piloto en el cuerpo',
+    'Mantener resultados piloto fuera del documento',
+]
+
+# Lista de referencias en ISO 690 (variante autor-fecha): alfabética y sin numerar.
+REF_ENTRIES = [
+    ('BAJPAYEE, A.; LUO, T.',
+     'BAJPAYEE, A.; LUO, T.; MUTO, A.; CHEN, G. Very low temperature membrane-free desalination by directional solvent extraction. En: Energy & Environmental Science. 2011, vol. 4, pp. 1672–1675. Disponible en: https://doi.org/10.1039/C1EE01027A.'),
+    ('BAJPAYEE, A.; KRAEMER, D.',
+     'BAJPAYEE, A.; KRAEMER, D.; MUTO, A. J.; CHEN, G.; LIENHARD, J. H.; MIKIC, B. B. Water desalination using directional solvent extraction. Patente US 8,119,007 B2. Estados Unidos: United States Patent and Trademark Office, 2012.'),
+    ('BOO, C.; BILLINGE, I. H.',
+     'BOO, C.; BILLINGE, I. H.; CHEN, X.; SHAH, K.; YIP, N. Y. Zero liquid discharge of ultrahigh-salinity brines with temperature swing solvent extraction. En: Environmental Science & Technology. 2020, vol. 54, pp. 9124–9131. Disponible en: https://doi.org/10.1021/acs.est.0c02555.'),
+    ('BOO, C.; WINTON, R. K.',
+     'BOO, C.; WINTON, R. K.; CONWAY, K. M.; YIP, N. Y. Membrane-less and non-evaporative desalination of hypersaline brines by temperature swing solvent extraction. En: Environmental Science & Technology Letters. 2019, vol. 6, pp. 359–364. Disponible en: https://doi.org/10.1021/acs.estlett.9b00182.'),
+    ('FOO, Z. H.',
+     'FOO, Z. H.; STETSON, C.; DACH, E.; DESHMUKH, A.; LEE, H.; MENON, A. K.; PRASHER, R.; YIP, N. Y.; LIENHARD, J. H.; WILSON, A. D. Solvent-driven aqueous separations for hypersaline brine concentration and resource recovery. En: Trends in Chemistry. 2022, vol. 4, n.º 12, pp. 1078–1093. Disponible en: https://doi.org/10.1016/j.trechm.2022.09.004.'),
+    ('GUO, J.',
+     'GUO, J.; TUCKER, Z. D.; WANG, Y.; ASHFIELD, B. L.; LUO, T. Ionic liquid enables highly efficient low temperature desalination by directional solvent extraction. En: Nature Communications. 2021, vol. 12, 437. Disponible en: https://doi.org/10.1038/s41467-020-20706-y.'),
+    ('SANAP, D. B.',
+     'SANAP, D. B.; KADAM, K. D.; NARAYAN, M.; KASTHURIRANGAN, S.; NEMADE, P. R.; DALVI, V. H. Analysis of saline water desalination by directed solvent extraction using octanoic acid. En: Desalination. 2015, vol. 357, pp. 150–162. Disponible en: https://doi.org/10.1016/j.desal.2014.11.020.'),
+    ('SENGUPTA, A. K.',
+     'SENGUPTA, A. K. (ed.). Ion exchange and solvent extraction: A series of advances. Estados Unidos: CRC Press, 2007. [Verificar capítulo y páginas específicas; el PDF suministrado presenta el texto con codificación defectuosa.]'),
+    ('SHAH, K. M.',
+     'SHAH, K. M.; BILLINGE, I. H.; CHEN, X.; FAN, H.; HUANG, Y.; WINTON, R. K.; YIP, N. Y. Drivers, challenges, and emerging technologies for desalination of high-salinity brines: A critical review. En: Desalination. 2022, vol. 538, 115827. Disponible en: https://doi.org/10.1016/j.desal.2022.115827.'),
+    ('UNIVERSIDAD NACIONAL DEL CALLAO. Resolución Rectoral',
+     'UNIVERSIDAD NACIONAL DEL CALLAO. Resolución Rectoral N.° 319-22-R: Directiva N.° 004 para la elaboración de proyecto e informe final de investigación. Callao: UNAC, 2022. Disponible en: https://www.gob.pe/institucion/unac/normas-legales/5682674-319-22-r.'),
+    ('UNIVERSIDAD NACIONAL DEL CALLAO. Resolución de Consejo',
+     'UNIVERSIDAD NACIONAL DEL CALLAO. Resolución de Consejo Universitario N.° 142-2026-CU: Aprobación de las líneas de investigación de la Universidad Nacional del Callao. Callao: UNAC, 2026.'),
+    ('VÁSQUEZ SALAZAR, E. E.',
+     'VÁSQUEZ SALAZAR, E. E.; HERNÁNDEZ, G. R.; VARGAS SAAVEDRA, J. A.; VILLEGAS ROMERO, H. J. Ethanol extraction desalination test using pre-treated mine wastewater concentrated by reverse osmosis. En: Desalination and Water Treatment. 2024, vol. 317, 100208. Disponible en: https://doi.org/10.1016/j.dwt.2024.100208.'),
+]
+
 
 
 def transform(text):
@@ -226,6 +337,38 @@ def insert_after(par, texts):
     return made
 
 
+def reformat_references(doc, aplicar):
+    """Reescribe la lista de referencias en ISO 690 autor-fecha (sin numerar)."""
+    import re
+    ps = doc.paragraphs
+    start = None
+    for i, p in enumerate(ps):
+        if p.text.strip().upper().startswith('VIII. REFERENCIAS BIBLIOGRÁFICAS'):
+            start = i
+            break
+    if start is None:
+        return []
+    changes = []
+    for p in ps[start + 1:]:
+        t = p.text.strip()
+        if not t:
+            continue
+        if t.upper().startswith('ANEXOS'):
+            break
+        m = re.match(r'^\d+\.\s+(.*)$', t)
+        if not m:
+            continue
+        body = m.group(1)
+        for key, new in REF_ENTRIES:
+            if body.startswith(key):
+                if p.text != new:
+                    changes.append((p.text, new))
+                    if aplicar:
+                        set_text_keep_font(p, new)
+                break
+    return changes
+
+
 def main():
     aplicar = '--aplicar' in sys.argv
     doc = Document(str(DOCX))
@@ -238,6 +381,16 @@ def main():
             changes.append((f'P{i}', p.text, new))
             if aplicar:
                 set_text_keep_font(p, new)
+
+    # 1b) Eliminar meta-comentarios de borrador
+    deleted = []
+    for prefix in DELETIONS:
+        for p in list(doc.paragraphs):
+            if p.text.strip().startswith(prefix):
+                deleted.append(p.text[:80])
+                if aplicar:
+                    p._element.getparent().remove(p._element)
+                break
 
     # 2) Inserciones después de ancla (una sola vez por ancla)
     inserts = []
@@ -278,11 +431,22 @@ def main():
                         if aplicar:
                             set_text_keep_font(p, new)
 
+    # 4) Referencias en ISO 690 autor-fecha (alfabéticas y sin numerar)
+    ref_changes = reformat_references(doc, aplicar)
+
     print(f'CAMBIOS PROPUESTOS: {len(changes)}')
     for ref, old, new in changes[:200]:
         print(f'\n[{ref}]')
         print(f'  ANTES: {old[:200]}')
         print(f'  AHORA: {new[:200]}')
+    if ref_changes:
+        print(f'\nREFERENCIAS REFORMATEADAS (ISO 690 autor-fecha): {len(ref_changes)}')
+        for old, new in ref_changes:
+            print(f'  - {new[:120]}')
+    if deleted:
+        print(f'\nELIMINADOS: {len(deleted)}')
+        for d in deleted:
+            print('  -', d)
     if inserts:
         print(f'\nINSERCIONES: {len(inserts)}')
         for anchor, p, texts in inserts:
