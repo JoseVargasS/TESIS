@@ -26,12 +26,16 @@ de verdad**: el autor lo edita en Word y cualquier cambio se aplica con
 1. **Alcance: SOLO ensayos de laboratorio.** Las pestañas de piloto
    (`Piloto 7030`, `Piloto 6040`, `CuadroPiloto`, `Piloto 7030 frio`,
    `CuadroPiloto S.Ext`) están EXCLUIDAS de datos, resultados, hipótesis y
-   conclusiones. La exclusión está declarada en el propio documento.
+   conclusiones. **En el documento no se menciona el piloto** (ni siquiera para
+   excluirlo): la tesis solo describe los ensayos de laboratorio.
 2. **El paper publicado es la fuente de verdad.** Ante cualquier diferencia
    menor entre el Excel y el artículo (p. ej., rótulo 50 °C en las hojas vs
    55 °C publicado), prevalece la versión publicada; los registros del Excel se
    ajustan a posteriori por el autor. No presentar ambas fuentes "en pie de
-   igualdad".
+   igualdad". **En el texto de la tesis NO se mencionan ajustes, diferencias ni
+   validaciones entre publicación y registros**: la publicación se presenta como
+   referencia principal y los registros como documentación. Las fuentes de las
+   tablas propias dicen "Fuente: elaboración propia."
 3. **El paper es del propio equipo** (incluye al autor de la tesis). La tesis se
    redacta como **trabajo extendido** de esa publicación: voz de continuidad
    ("nuestra publicación previa (Vásquez Salazar et al., 2024)…"), auto-citado
@@ -39,13 +43,13 @@ de verdad**: el autor lo edita en Word y cualquier cambio se aplica con
 4. **Orden de autores en citas: NO se altera.** Se cita "Vásquez Salazar et al.,
    2024" porque ese es el orden publicado; el nombre del tesista figura completo
    en la entrada de la bibliografía.
-5. **Estilo de citación adoptado:** el de la tesis UNAC FIQ de referencia de
-   2018 (ver `fuentes/formato_referencia/`): **lista final numerada en orden
-   alfabético con elementos ISO 690** ("…, en Revista. Vol. X(Y): pp. Año.
-   Disponible en: URL.") y **citas autor-año dentro del texto**
-   ("Castrillón y De Los Ángeles (2012)"). NO es APA, NO es IEEE puro. La
-   Directiva 004 dice literalmente: APA/Vancouver para ciencias empresariales y
-   de la salud; **ISO 690, IEEE para ingenierías**.
+5. **Estilo de citación adoptado:** **ISO 690, variante autor-fecha** (una de las
+   dos que la Directiva 004 exige para ingeniería; APA/Vancouver quedan solo para
+   ciencias empresariales y de la salud). Citas autor-año en el texto
+   ("Castrillón y De Los Ángeles, 2012") y lista final **alfabética y sin
+   numerar**, con formato ISO: "APELLIDO, N. Título. En: Revista. Año, vol. X,
+   n.º Y, pp. A–B. Disponible en: URL." Si la Facultad exige IEEE, la
+   alternativa es numerar por orden de aparición y citar [n].
 6. **Voz:** académica impersonal/técnica en tercera persona; prohibido inventar
    fechas, lugares, calibraciones, medidas de seguridad, permisos o análisis
    estadísticos no acreditados en las fuentes. Lo pendiente va entre [corchetes].
@@ -69,6 +73,10 @@ de verdad**: el autor lo edita en Word y cualquier cambio se aplica con
 ```
 TESIS/
 ├── AGENTS.md                          ← este archivo
+├── .gitignore                         ← excluye respaldos del DOCX y render temporal
+├── .agents/skills/academic-writing/   ← skill académica del repo (se comparte por git)
+├── .agents/skills/tesis-escritura/    ← skill propia de redacción/parafraseo (sin scripts)
+├── skills-lock.json                   ← versión fijada de la skill (commit + hash)
 ├── Borrador_tesis_laboratorio_UNAC.docx  ← entregable (FUENTE DE VERDAD: editable)
 ├── assets/escudo_unac.jpeg            ← escudo UNAC de la carátula (extraído del DOCX modelo del tomate)
 ├── fuentes/
@@ -95,6 +103,8 @@ TESIS/
 └── scripts/
     ├── editar_docx.py                 ← EDITOR del DOCX (flujo actual: --dry-run / --aplicar)
     ├── verificar_paginas.py           ← render de control (paginación de carátula/preliminares)
+    ├── renumerar_listas.py            ← reinicia la numeración de cada lista en 1 (ISO/estilo)
+    ├── fix_fonts.py                   ← fija Arial explícito donde había fuentes de tema (Calibri)
     ├── rewrite_lab_thesis.py          ← generador inicial (BLOQUEADO; solo con --reconstruir)
     ├── inspeccionar_docx.py           ← lista párrafos/menciones para auditar
     ├── comparar_estado.py             ← diff DOCX actual vs generador (diagnóstico)
@@ -116,6 +126,8 @@ cambios se definen como pares (texto viejo → texto nuevo) en `PAIRS` de
 
 - `--aplicar` copia el DOCX a `extracciones/backup_docx_<fecha>.docx` antes de
   tocar nada y guarda en el mismo archivo (preserva estilos, escudo y tablas).
+  Los respaldos están en `.gitignore` (se conserva solo el último); el versionado
+  real es el commit del DOCX.
 - Si Word tiene el archivo abierto, el guardado falla con `PermissionError`: el
   script guarda `_v2` como respaldo; pedir al autor que cierre Word y reintentar.
 - `scripts/rewrite_lab_thesis.py` está **bloqueado por guarda**: solo corre con
@@ -159,7 +171,7 @@ Después de **cualquier** edición en esas páginas, renderizar y revisar:
 | NaOH (1 sola corrida, 85:15) | %Psalt 15.31%, pH concentrado 11.85, CE producto 25.6 mS/cm, TDS 48000, B 200 ppm, alcohol producto 8.1°GL | EnsayoNaOH fila 40 |
 | Ca(OH)₂ (CuadroL.Cal) | % sal extraída 8.88–28.14% según ratio (85:15, 70:30, 50:50) y pH nominal 8.5/10/12; CE producto ~29.3–34.2 mS/cm; pH producto 8.26–12.11 | CuadroL.Cal fila 20 |
 
-**Producto y remociones (citados del paper, registro autoritativo):**
+**Producto y remociones (citados del paper):**
 
 - Producto (paper Tabla 8): TDS 24 484–26 411 mg/L; reducción 43.94–48.03%;
   B 481.8–494.0 mg/L; TOC < 1 mg/L; ciclo 1: pH 8.12, CE 31 600 µS/cm.
@@ -197,13 +209,16 @@ Después de **cualquier** edición en esas páginas, renderizar y revisar:
 - A4; **Arial 12** texto, **Arial 14 negrita** títulos de capítulo; márgenes
   izq. 3.5 / der. 2.5 / sup. 3.0 / inf. 3.0 cm; numeración de página inferior
   derecha; tablas/figuras numeradas correlativamente con denominación y fuente.
+- Fuentes: Arial explícito en todos los estilos (Heading 1–3, Title, tablas).
+  Word trae fuentes de tema (Calibri Light) en los estilos de título; si
+  reaparecen, ejecutar `scripts/fix_fonts.py`.
 - Estructura exacta: carátula → página de respeto → información básica → hoja
   de jurado → dedicatoria → (agradecimiento opcional) → índices → resumen →
   abstract → introducción → **I** Planteamiento → **II** Marco teórico →
   **III** Hipótesis y variables → **IV** Metodología → **Resultados** (sin
   numeral) → **V** Discusión → **VI** Conclusiones → **VII** Recomendaciones →
   **VIII** Referencias → Anexos (matriz de consistencia, base de datos…).
-- Bibliografía: lista numerada alfabética + citas autor-año (ver §2.5).
+- Bibliografía: lista alfabética sin numerar + citas autor-año (ISO 690 autor-fecha; ver §2.5).
 
 ### 7.1 Comparación de las tesis modelo (para futuras referencias)
 - **Almidón (2018, informe final FIQ):** romana I–X, SIN introducción como
@@ -254,8 +269,8 @@ cierre de la tabla de contenido automática en Word.
 ## 10. Reglas de trabajo para agentes
 
 1. Leer este archivo y el DOCX actual antes de proponer cambios de contenido.
-2. No reintroducir datos piloto, no inventar nada, mantener [corchetes] para lo
-   pendiente.
+2. No reintroducir datos piloto, no mencionar el piloto en el texto (ni para
+   excluirlo), no inventar nada, mantener [corchetes] para lo pendiente.
 3. Toda cifra nueva debe trazarse a hoja/celda del Excel o a página/tabla del
    paper, y validarse con herramienta antes de afirmarse (nada de "debería
    estar bien").
@@ -269,3 +284,33 @@ cierre de la tabla de contenido automática en Word.
 7. Antes de entregar, renderizar los preliminares (`scripts/verificar_paginas.py`)
    y confirmar que la carátula y los bloques que deben ir juntos no se partieron.
    Si una inserción empuja contenido, compensar párrafos vacíos/espaciado.
+
+## 11. Skills instaladas y reglas de uso
+
+**Skills académicas (global + repo):**
+
+1. `academic-writing` (jamditis/claude-skills-journalism; auditorías Gen/Socket/
+   Snyk sin alertas). Diseño de investigación (FINER), búsqueda sistemática,
+   estructura, convenciones, ética y ORCID. **Se le quitó localmente la sección
+   sobre divulgación de IA** (pedido del autor); no ejecutar
+   `npx skills update` porque la restauraría.
+2. `tesis-escritura` (propia; sin scripts ni red). Voz, parafraseo legítimo,
+   citas y coherencia del proyecto: solo laboratorio, sin mención al Excel ni al
+   piloto, y sin declaraciones sobre herramientas de escritura.
+
+- Global: `~\.agents\skills\...` (todos los agentes del usuario).
+- Repo: `.agents\skills\...` (+ `.claude\skills` y `skills-lock.json` para
+  academic-writing). Versionadas por commit; los colaboradores las obtienen con
+  `git pull`.
+
+**Locales ya disponibles (no instalar):** `office-docx`, `office-render`,
+`office-xlsx`, `office-export-pdf`, `chart-visualization` (figuras de
+Resultados), `peruvian-spanish` (tono), `verification-before-completion`.
+
+**Reglas:**
+1. Cargar `tesis-escritura` al redactar o reescribir capítulos;
+   `academic-writing` para diseño, estructura, citas y ética.
+2. No agregar al documento declaraciones sobre herramientas de escritura ni IA.
+3. No usar skills para evadir detección de IA ni antiplagio: el objetivo es
+   originalidad real, cita correcta y parafraseo legítimo.
+4. Tras editar maquetación: `verificar_paginas.py` + revisión visual.
