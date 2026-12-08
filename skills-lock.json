@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "academic-writing": {
+      "commit": "dc20f2fcce314195ff3bf6b5057f36153df293eb",
+      "computedHash": "a94833ad79a81dc7646e7f8cfad5bde308c7f8ff812f4f328f01dc5658d1021b",
+      "skillPath": "research-toolkit/skills/academic-writing/SKILL.md",
+      "source": "jamditis/claude-skills-journalism",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
