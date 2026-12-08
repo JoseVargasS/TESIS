@@ -94,6 +94,7 @@ TESIS/
 │   └── data_review.txt                ← extracto antiguo INCLUYE piloto (fuera de alcance)
 └── scripts/
     ├── editar_docx.py                 ← EDITOR del DOCX (flujo actual: --dry-run / --aplicar)
+    ├── verificar_paginas.py           ← render de control (paginación de carátula/preliminares)
     ├── rewrite_lab_thesis.py          ← generador inicial (BLOQUEADO; solo con --reconstruir)
     ├── inspeccionar_docx.py           ← lista párrafos/menciones para auditar
     ├── comparar_estado.py             ← diff DOCX actual vs generador (diagnóstico)
@@ -119,6 +120,25 @@ cambios se definen como pares (texto viejo → texto nuevo) en `PAIRS` de
   script guarda `_v2` como respaldo; pedir al autor que cierre Word y reintentar.
 - `scripts/rewrite_lab_thesis.py` está **bloqueado por guarda**: solo corre con
   `--reconstruir`, advierte que pierde las ediciones del autor y no debe usarse.
+
+### 4.1 Verificación de paginación (obligatoria tras editar preliminares)
+
+Hay bloques que deben quedar **completos en una misma hoja**: la carátula
+(instituciones, escudo, título, autores, asesor, línea, CALLAO y año), la página
+de respeto, la dedicatoria/agradecimiento y la hoja de jurado. Insertar o quitar
+párrafos empuja el contenido: si la carátula se parte, es un error de maquetación.
+
+Después de **cualquier** edición en esas páginas, renderizar y revisar:
+
+```powershell
+& 'C:\Users\JoseV\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe' 'scripts\verificar_paginas.py' --pages '1,2'
+```
+
+- Leer las imágenes: la página 1 debe contener **toda** la carátula; la 2, la
+  página de respeto.
+- Si algo se desbordó: **compensar** quitando párrafos vacíos o ajustando el
+  espaciado, volver a renderizar y recién entonces entregar.
+- **Nunca entregar un documento cuya carátula esté partida.**
 
 ## 5. Números ya verificados (usar tal cual, no re-auditar)
 
@@ -246,3 +266,6 @@ cierre de la tabla de contenido automática en Word.
 6. Nunca regenerar el DOCX: usar `scripts/editar_docx.py` (guarda el mismo
    archivo y copia respaldo automático). El generador solo corre con
    `--reconstruir` y borra las ediciones del autor.
+7. Antes de entregar, renderizar los preliminares (`scripts/verificar_paginas.py`)
+   y confirmar que la carátula y los bloques que deben ir juntos no se partieron.
+   Si una inserción empuja contenido, compensar párrafos vacíos/espaciado.

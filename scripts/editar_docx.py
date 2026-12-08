@@ -288,6 +288,9 @@ def main():
         for anchor, p, texts in inserts:
             for t in texts:
                 print(f'  [después de "{anchor}"] {t}')
+        print('\nADVERTENCIA: se insertaron párrafos; verifica la paginación de la '
+              'carátula con scripts/verificar_paginas.py (páginas 1-2). Si el bloque '
+              'inferior se desplazó, compensa párrafos vacíos/espaciado antes de entregar.')
     if row_changes:
         print(f'\nFILAS DE TABLA: {len(row_changes)}')
         for ref, old, new in row_changes:
