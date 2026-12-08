@@ -1,0 +1,248 @@
+# AGENTS.md — Tesis UNAC: Desalinización de concentrado RO con etanol (laboratorio)
+
+Guía de arranque rápido para agentes. Léela completa antes de tocar nada: resume
+todo lo que se tardó varias sesiones en auditar, para que NO tengas que releer
+los PDF ni re-extraer el Excel desde cero.
+
+---
+
+## 1. Qué es este repo
+
+Borrador de tesis de pregrado (título profesional de Ingeniero Químico, UNAC –
+Facultad de Ingeniería Química) sobre **desalinización de concentrado de ósmosis
+inversa (RO1) mediante etanol a escala de LABORATORIO**. **El DOCX es la fuente
+de verdad**: el autor lo edita en Word y cualquier cambio se aplica con
+`scripts/editar_docx.py` sobre el documento existente. NUNCA se reconstruye
+(regenerarlo borra las ediciones del autor).
+
+- **Entregable:** `Borrador_tesis_laboratorio_UNAC.docx` (raíz).
+- **Editor (usar este):** `scripts/editar_docx.py` (edición quirúrgica + respaldo).
+- **Generador inicial (NO usar):** `scripts/rewrite_lab_thesis.py` — bloqueado por
+  guarda; solo corre con `--reconstruir` y advierte que pierde las ediciones.
+- **Idioma del documento:** español (resumen + abstract en inglés).
+
+## 2. Decisiones YA tomadas — no reabrirlas sin pedido explícito del autor
+
+1. **Alcance: SOLO ensayos de laboratorio.** Las pestañas de piloto
+   (`Piloto 7030`, `Piloto 6040`, `CuadroPiloto`, `Piloto 7030 frio`,
+   `CuadroPiloto S.Ext`) están EXCLUIDAS de datos, resultados, hipótesis y
+   conclusiones. La exclusión está declarada en el propio documento.
+2. **El paper publicado es la fuente de verdad.** Ante cualquier diferencia
+   menor entre el Excel y el artículo (p. ej., rótulo 50 °C en las hojas vs
+   55 °C publicado), prevalece la versión publicada; los registros del Excel se
+   ajustan a posteriori por el autor. No presentar ambas fuentes "en pie de
+   igualdad".
+3. **El paper es del propio equipo** (incluye al autor de la tesis). La tesis se
+   redacta como **trabajo extendido** de esa publicación: voz de continuidad
+   ("nuestra publicación previa (Vásquez Salazar et al., 2024)…"), auto-citado
+   explícito. NO tratarlo como antecedente externo.
+4. **Orden de autores en citas: NO se altera.** Se cita "Vásquez Salazar et al.,
+   2024" porque ese es el orden publicado; el nombre del tesista figura completo
+   en la entrada de la bibliografía.
+5. **Estilo de citación adoptado:** el de la tesis UNAC FIQ de referencia de
+   2018 (ver `fuentes/formato_referencia/`): **lista final numerada en orden
+   alfabético con elementos ISO 690** ("…, en Revista. Vol. X(Y): pp. Año.
+   Disponible en: URL.") y **citas autor-año dentro del texto**
+   ("Castrillón y De Los Ángeles (2012)"). NO es APA, NO es IEEE puro. La
+   Directiva 004 dice literalmente: APA/Vancouver para ciencias empresariales y
+   de la salud; **ISO 690, IEEE para ingenierías**.
+6. **Voz:** académica impersonal/técnica en tercera persona; prohibido inventar
+   fechas, lugares, calibraciones, medidas de seguridad, permisos o análisis
+   estadísticos no acreditados en las fuentes. Lo pendiente va entre [corchetes].
+7. **Tratamiento estadístico:** solo descriptivo. No hay réplicas
+   independientes balanceadas ni aleatorización documentadas: nada de ANOVA,
+   pruebas de significancia ni atribuciones causales.
+8. **Carátula y preliminares:** la carátula lleva el escudo UNAC
+   (`assets/escudo_unac.jpeg`, extraído del DOCX modelo del tomate, como en esa
+   carátula). El documento **NO lleva cabecera** (se eliminó la marca de
+   borrador). Dedicatoria y agradecimiento ya están redactados y aprobados por
+   el autor: el agradecimiento nombra a Edgar Vásquez por materiales, reactivos
+   y gestión, y **no debe ampliarse con menciones a la mina ni al contexto
+   laboral** (pedido expreso del autor).
+9. **Sin referencias al Excel en el texto.** El libro de cálculo fue solo una
+   herramienta interna para ordenar y registrar datos: el documento NO cita su
+   nombre, hojas, pestañas ni celdas. Se habla de "registros experimentales",
+   "series" y "ensayos". No reintroducir esas referencias.
+
+## 3. Mapa del repo
+
+```
+TESIS/
+├── AGENTS.md                          ← este archivo
+├── Borrador_tesis_laboratorio_UNAC.docx  ← entregable (FUENTE DE VERDAD: editable)
+├── assets/escudo_unac.jpeg            ← escudo UNAC de la carátula (extraído del DOCX modelo del tomate)
+├── fuentes/
+│   ├── paper/                         ← paper del equipo (2024, DWT 317:100208)
+│   ├── datos/ETANOL-CC-ASCM.xlsm      ← libro experimental (30 pestañas, VBA)
+│   ├── normativa/                     ← Directiva 004 (RR 319-22-R) + RCU 142-2026-CU (líneas)
+│   ├── teoria/                        ← 6 PDF de DSE/TSSE/solventes (ver §6)
+│   └── formato_referencia/            ← tesis UNAC FIQ 2018 (modelo de citación) y
+│                                         "MODELOO TESIS UNACC ABONO TOMATE.docx"
+│                                         (otro modelo UNAC añadido por el autor; revisar
+│                                         su uso exacto con él antes de citarlo)
+├── extracciones/                      ← texto plano ya extraído (no re-extraer)
+│   ├── paper_extract.txt              ← texto completo del paper
+│   ├── <nombre_del_pdf>.txt (×7)      ← extracciones de los PDF de fuentes/teoria,
+│   │                                     fuentes/paper y el libro de Sengupta
+│   ├── directiva_web.txt / .pdf       ← Directiva 004 (texto)
+│   ├── lineas_web.txt / .pdf          ← RCU 142-2026-CU (texto)
+│   ├── tesis_referencia.txt           ← tesis modelo 2018 (texto)
+│   ├── lab_sections.txt               ← extracto de pestañas de laboratorio
+│   ├── lab_additional_review.txt      ← extracto NaOH + cal
+│   ├── tesis_tomate_texto.txt         ← texto del DOCX modelo del tomate
+│   ├── imagenes_tomate/               ← imágenes extraídas del DOCX modelo (incluye el escudo origen)
+│   └── data_review.txt                ← extracto antiguo INCLUYE piloto (fuera de alcance)
+└── scripts/
+    ├── editar_docx.py                 ← EDITOR del DOCX (flujo actual: --dry-run / --aplicar)
+    ├── rewrite_lab_thesis.py          ← generador inicial (BLOQUEADO; solo con --reconstruir)
+    ├── inspeccionar_docx.py           ← lista párrafos/menciones para auditar
+    ├── comparar_estado.py             ← diff DOCX actual vs generador (diagnóstico)
+    ├── analizar_modelos_docx.py       ← análisis del DOCX modelo del tomate (estructura/imágenes)
+    └── legacy/                        ← scripts descontinuados (no usar)
+```
+
+## 4. Cómo modificar el DOCX (flujo obligatorio)
+
+El DOCX es la fuente de verdad e incluye las ediciones del autor (por ejemplo,
+el año 2027 en la carátula y ajustes de espaciado). **Nunca regenerar.** Los
+cambios se definen como pares (texto viejo → texto nuevo) en `PAIRS` de
+`scripts/editar_docx.py` y se aplican desde la raíz del repo:
+
+```powershell
+& 'C:\Users\JoseV\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe' 'scripts\editar_docx.py' --dry-run   # muestra qué cambiaría, no escribe
+& 'C:\Users\JoseV\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe' 'scripts\editar_docx.py' --aplicar   # respaldo + guarda
+```
+
+- `--aplicar` copia el DOCX a `extracciones/backup_docx_<fecha>.docx` antes de
+  tocar nada y guarda en el mismo archivo (preserva estilos, escudo y tablas).
+- Si Word tiene el archivo abierto, el guardado falla con `PermissionError`: el
+  script guarda `_v2` como respaldo; pedir al autor que cierre Word y reintentar.
+- `scripts/rewrite_lab_thesis.py` está **bloqueado por guarda**: solo corre con
+  `--reconstruir`, advierte que pierde las ediciones del autor y no debe usarse.
+
+## 5. Números ya verificados (usar tal cual, no re-auditar)
+
+**Serie principal (sin alcalinización):**
+
+| Serie | Resultado | Fuente |
+|---|---|---|
+| 70:30 a 20/40/55 °C | %Psalt 9.16% / 7.81% / 7.02% (n=1/7/6) | CCR70 filas PROM; = Tabla 2 del paper |
+| 85:15 simple, 50 °C | 12.54% (9 ensayos, DE 0.58) | CCR85 fila PROM |
+| 95:5 simple, 50 °C | 13.47% (5 celdas numéricas) | CCR95 fila PROM |
+| Ciclos 85:15 fraccionada | %Psalt 13.31 / 12.51 / 12.44; °GL 91.36 / 90.88 / 90.39 (virgen 96°GL = ciclo 0) | CuadrosCC filas 11–13; = Tablas 5–6 del paper |
+| 8515 1raD detalle | 16 filas de ensayo, 10 celdas numéricas de %Psalt; media 13.31%, DE 0.68 | hoja 8515 1raD |
+
+**Subestudios de laboratorio (SIEMPRE separados de la serie principal):**
+
+| Subestudio | Datos clave | Fuente |
+|---|---|---|
+| NaOH (1 sola corrida, 85:15) | %Psalt 15.31%, pH concentrado 11.85, CE producto 25.6 mS/cm, TDS 48000, B 200 ppm, alcohol producto 8.1°GL | EnsayoNaOH fila 40 |
+| Ca(OH)₂ (CuadroL.Cal) | % sal extraída 8.88–28.14% según ratio (85:15, 70:30, 50:50) y pH nominal 8.5/10/12; CE producto ~29.3–34.2 mS/cm; pH producto 8.26–12.11 | CuadroL.Cal fila 20 |
+
+**Producto y remociones (citados del paper, registro autoritativo):**
+
+- Producto (paper Tabla 8): TDS 24 484–26 411 mg/L; reducción 43.94–48.03%;
+  B 481.8–494.0 mg/L; TOC < 1 mg/L; ciclo 1: pH 8.12, CE 31 600 µS/cm.
+- Remociones SED (paper Tabla 9): TDS 46.04; Ca 98.80; SO₄ 92.99; As 97.32;
+  Mn 95.58; Mg 30.71; Cl 13.01; Na 25.56; K 15.41; Fe 4.67; Li 8.16; B 11.03 (%).
+- Feed (paper Tabla 1): TDS 47 115.6 mg/L; CE 55 800 µS/cm; pH 7.10.
+
+## 6. Pestañas del Excel (30) y su estatus
+
+- **En alcance (serie principal):** CCR70, CCR85, CCR95, CuadrosDSimple,
+  CuadrosCC, 8515 1raD, 8515 2daD, 8515 3raD.
+- **En alcance (subestudios alcalinos, separados):** EnsayoNaOH, 8515 L.Cal,
+  7030 L.Cal, 5050 L.Cal, CuadroL.Cal.
+- **EXCLUIDOS (piloto — no usar jamás):** Piloto 7030, Piloto 6040,
+  CuadroPiloto, Piloto 7030 frio, CuadroPiloto S.Ext.
+- **Contexto/soporte (usar con criterio):** CuadrosASC, GráficasCC,
+  Redestilación, EnsayoNaOH (ya listado), E.Térm., Equipos, DensidadEtanol,
+  GLussac-T.
+
+**Quirks conocidos del libro/paper:**
+- Fórmulas `#DIV/0!` en pestañas de piloto (excluidas); auditar fórmulas antes
+  de citar cualquier celda.
+- Volúmenes: 800 mL premezcla vs 750 mL tras mezcla (contracción); no
+  equipararlos.
+- Filtros 0.45 µm y 1.0 µm según hoja; no mezclar ensayos con filtros distintos.
+- Erratum del paper: "95:15" en el texto con volúmenes 760:40 mL (que es 95:5).
+- Anomalía del paper: su Tabla 4 lista 70:30 = 7.81% (coincide con el valor de
+  40 °C de su Tabla 2, no con el de 55 °C = 7.02%).
+- Hojas 85:15/95:5 rotuladas a 50 °C vs 55 °C publicado → prevalece el paper (§2.2).
+- N desiguales por serie (20 °C tiene 1 solo ensayo visible): interpretación
+  descriptiva, sin inferencia.
+
+## 7. Formato UNAC (Directiva 004, Anexo 5 – enfoque cuantitativo)
+
+- A4; **Arial 12** texto, **Arial 14 negrita** títulos de capítulo; márgenes
+  izq. 3.5 / der. 2.5 / sup. 3.0 / inf. 3.0 cm; numeración de página inferior
+  derecha; tablas/figuras numeradas correlativamente con denominación y fuente.
+- Estructura exacta: carátula → página de respeto → información básica → hoja
+  de jurado → dedicatoria → (agradecimiento opcional) → índices → resumen →
+  abstract → introducción → **I** Planteamiento → **II** Marco teórico →
+  **III** Hipótesis y variables → **IV** Metodología → **Resultados** (sin
+  numeral) → **V** Discusión → **VI** Conclusiones → **VII** Recomendaciones →
+  **VIII** Referencias → Anexos (matriz de consistencia, base de datos…).
+- Bibliografía: lista numerada alfabética + citas autor-año (ver §2.5).
+
+### 7.1 Comparación de las tesis modelo (para futuras referencias)
+- **Almidón (2018, informe final FIQ):** romana I–X, SIN introducción como
+  capítulo aparte, SIN presupuesto ni costos; referencias numeradas alfabéticas +
+  autor-año en texto.
+- **Tomate (2014, PROYECTO de tesis):** sin numerales, CON cronograma y
+  presupuesto, referencias "REFERENCIALES" sin numerar, carátula con escudo.
+- **Decisión económica:** el borrador sigue el Anexo 5 (informe final) y **no
+  lleva capítulo económico** (la Directiva §4.8 solo lo pide para proyecto de
+  inversión; el informe final del almidón tampoco lo tiene). Si el autor lo pide
+  expresamente, máximo un párrafo citando el costo energético del paper
+  (Fig. 12: tratar el agua SED por RO resulta ~11,69 veces menor en costo
+  eléctrico que MVC); no inventar montos ni hacer VAN/TIR.
+
+## 8. Bibliografía — metadatos ya verificados (con DOI)
+
+Las 12 entradas del DOCX están verificadas (Crossref y los PDF locales). No
+re-verificar salvo: **Sengupta (2007)** — PDF con texto corrupto, falta confirmar
+capítulo/páginas antes de citar algo específico — y **RCU 142-2026-CU** — PDF
+entregado por el tesista (15/04/2026, líneas UNAC; línea propuesta: "Medio
+ambiente y cambio climático", eje "Contaminación ambiental y control de
+emisiones"; confirmar con la Unidad de Investigación).
+
+Contexto teórico ya digerido (en `fuentes/teoria/`):
+- **Bajpayee 2011 (EES 4:1672) + patente US 8,119,007 B2 (2012):** DSE con
+  ácido decanoico (solvente direccional, agua entra/sale por temperatura).
+- **Boo 2019 (ESTL 6:359) y 2020 (EST 54:9124):** TSSE con aminas; el PDF de
+  2019 es traducción automática — citar metadatos del original en inglés.
+- **Guo 2021 (Nat Commun 12:437):** líquido iónico [emim][Tf₂N], ~10× rendimiento
+  de agua vs decanoico.
+- **Sanap 2015 (Desalination 357:150):** octanoico + e-UNIQUAC; ~30 kWh/m³ vs
+  3–5 kWh/m³ RO; contactor "severamente pinzado" (≈3 etapas teóricas).
+- **Foo 2022 (Trends Chem 4:1078) y Shah 2022 (Desalination 538:115827):**
+  revisiones; distinción SDWE vs SDFC (el proceso con etanol es SDFC).
+- **OJO conceptual:** DSE/TSSE ≠ mecanismo del etanol (SDFC, solvente miscible).
+  Usarlos solo como contexto comparativo, nunca para atribuir rendimientos.
+
+## 9. Pendientes del AUTOR (no del agente)
+
+Autores ya consignados en carátula e información básica: **Vargas Saavedra, José
+Antonio** y **Trujillo Montes, Mirian Margarita** (tesis en coautoría, permitida
+por el Reglamento de Grados 286-CU-2024). Pendientes: asesor y ORCID/DNI,
+laboratorio y periodo (de bitácoras), línea y tema OCDE
+oficiales, informes analíticos originales (métodos, LD/LC, laboratorio interno
+vs CERTIMIN), confirmación del subestudio alcalino como objetivo formal, y
+cierre de la tabla de contenido automática en Word.
+
+## 10. Reglas de trabajo para agentes
+
+1. Leer este archivo y el DOCX actual antes de proponer cambios de contenido.
+2. No reintroducir datos piloto, no inventar nada, mantener [corchetes] para lo
+   pendiente.
+3. Toda cifra nueva debe trazarse a hoja/celda del Excel o a página/tabla del
+   paper, y validarse con herramienta antes de afirmarse (nada de "debería
+   estar bien").
+4. No cambiar el estilo de citación ni el framing del paper sin orden del autor.
+5. Herramientas: PDF → `pymupdf gettext` (PyPDF/pdfminer NO están instalados);
+   Excel → openpyxl `data_only=True` (cuidado con fórmulas); DOCX → python-docx
+   del runtime indicado en §4. LibreOffice Kit disponible para render de control.
+6. Nunca regenerar el DOCX: usar `scripts/editar_docx.py` (guarda el mismo
+   archivo y copia respaldo automático). El generador solo corre con
+   `--reconstruir` y borra las ediciones del autor.

@@ -1,0 +1,853 @@
+
+ARTICLE
+https://doi.org/10.1038/s41467-020-20706-y                                                                  OPEN
+
+Ionic liquid enables highly efﬁcient low temperature
+
+desalination by directional solvent extraction
+                      1                                                     2                              1                                                            2✉                                                    1,3✉
+Jiaji Guo               , Zachary D. Tucker                                   , Yu Wang                     , Brandon L. Ashfeld                                                  & Tengfei Luo
+
+
+Seawater desalination plays a critical role in addressing the global water shortage challenge.
+Directional Solvent Extraction (DSE) is an emerging non-membrane desalination technology
+that features the ability to utilize very low temperature waste heat (as low as 40 °C). This is
+enabled by the subtly balanced solubility properties of directional solvents, which do not
+dissolve in water but can dissolve water and reject salt ions. However, the low water yield of
+the state-of-the-art directional solvent (decanoic acid) signiﬁcantly limits its throughput and
+energy efﬁciency. In this paper, we demonstrate that by using ionic liquid as a new directional
+solvent, saline water can be desalinated with much higher production rate and thus sig-
+niﬁcantly lower the energy and exergy consumptions. The ionic liquid identiﬁed suitable for
+DSE is [emim][Tf2N], which has a much (~10×) higher water yield than the currently used
+decanoic acid. Using molecular dynamics simulations with Gibbs free energy calculations, we
+reveal that water dissolving in [emim][Tf                                                    N] is energetically favorable, but it takes signiﬁcant
+                                                                                           2
+energy for [emim][Tf                             N] ions to dissolve in water. Our ﬁndings may signiﬁcantly advance the
+                                               2
+DSE technology as a solution to the challenges in the global water-energy nexus.
+
+
+
+
+
+
+
+
+
+1                                                                                                                                                                                                                      2
+  Department of Aerospace and Mechanical Engineering, University of Notre Dame, Notre Dame, IN 46556, USA.                                                                                                                Department of Chemistry and
+                                                                                                                                     3
+Biochemistry, University of Notre Dame, Notre Dame, IN 46556, USA.                                                                     Department of Chemical and Biomolecular Engineering, University of Notre Dame,
+                                                         ✉
+Notre Dame, IN 46556, USA.                                  email: bashfeld@nd.edu; tluo@nd.edu
+NATURE COMMUNICATIONS |  (2021) 12:437                                    | https://doi.org/10.1038/s41467-020-20706-y | www.nature.com/naturecommunications                                                                                                                                  1
+
+ARTICLE                                                                                              NATURE COMMUNICATIONS | https://doi.org/10.1038/s41467-020-20706-y
+
+
+
+
+          he shortage of viable water resources is rapidly reaching
+
+          critical status on a global scale. While extended droughts in
+                                                                     1
+Tmany areas is a contributing factor                                  , industrial and resi-
+
+dential pollution of regional and local water supplies exacerbates
+
+this growing crisis. Given that ocean and subterranean saline
+
+aquifers contain 97.5% of the global water, desalination is a
+
+promising means for meeting fresh water demand. While
+
+membrane-based desalination processes like reverse osmosis
+
+(RO) have drawn considerable attention, the need for high grid
+
+electricity renders their application in low-resource settings
+
+                  2                                                                              3
+challenging        . RO can be energy-efﬁcient (as low as 2 kWh/m                                 ) in
+
+centralized         plants       largely       due       to    the      implementation               of
+
+                                                           3
+mechanical energy recovery systems                           , but at smaller scales the
+                                                                               34
+energy cost can be much higher (up to 17 kWh/m                                   )  . In contrast,
+
+directional solvent extraction (DSE), named one of the top ten
+                                                                                           5
+world-changing ideas by Scientiﬁc American in 2012                                          , is an
+                                                                                                             Fig. 1 Schematic of DSE desalination process employing TSIL. DSE
+attractive alternative as it requires comparatively low operation
+                                                                                                             desalination employing TSILs. (a) Saline water mixes with IL; (b) Upon
+temperatures relying almost exclusively on the consumption of
+                                                                                                             heating, IL draws water out of saline while leaving the salts in the water
+                                                                        6,7
+waste heat or unconcentrated solar energy                                   . The conceptual
+                                                                                                             phase, yielding a high salinity brine (MX); (c) Brine is separated from the
+basis behind DSE centers on the use of a task-speciﬁc directional
+                                                                                                             water-in-IL solution; (d) A reduction in temperature leads to decreased
+solvent (DS) that can solvate water in high yield, deﬁned as the
+                                                                                                             solubility of water in IL, resulting in dissolution; (e) Fresh water is separated
+water solubility change per degree of temperature change (%/°C),
+                                                                                                             from the IL phase, and the IL is recycled for subsequent process turnover of
+                                                                                6–8
+is insoluble in water, and will not solvate salt ions                               . It has been
+                                                                                                             the DSE cycle.
+proposed that these directional solubilities are a result of the
+
+subtle balance between the hydrophilic and hydrophobic features
+
+of the solvent and the resulting intermolecular interactions with                                               phosphonium-based ILs
+               7
+the solute       . Not surprisingly, a major impediment to the imple-                                                                                           Tf  N                                Tf  N
+                                                                                                                           p-TsO                                  2                                     2
+                                                                                                                           n                                   n                            n        n
+mentation of DSE processes is the identiﬁcation of an optimal DS.                                                        P  Bu                               P   Bu                          Bu   P(  C   H   )
+                                                                                                                                4                                   4                            3      8   17
+
+Currently, decanoic acid, with a water yield of 0.027%/°C,
+                                                                                                                      [P4444][TsO]                       [P4444][Tf2N]                       [P4448][Tf2N]
+                                                                      9
+represents the best performing DS to date                               . This exceptionally
+                                                                                                                imidazolium-based ILs
+low yield results in a low water production rate and relatively high
+                                                                                                                       Et                                   Et                                n
+                                6                                                                                                                                                               Bu
+energy consumption                . In contrast to aliphatic acids, we speculated                                            p-TsO                                Tf  N
+                                                                                                                       N                                    N        2                          N     Tf  N
+                                                                                                                                                                                                        2
+that a readily functionalized heteroaromatic core would enable
+
+the desirable balance of hydrophobic and hydrophilic properties                                                        N                                    N                                   N
+                                                                                                                       Me                                   Me                                  Me
+amenable to optimal DS performance. While tuning hydro-
+                                                                                                                     [emim][TsO]                         [emim][Tf      N]                  [bmim][Tf       N]
+philicity of solids has been investigated that can contribute to                                                                                                       2                                  2
+
+                                 10–12
+thermal desalination                     , studies of liquid phase hydrophilicity
+                                                                                                                method A: salt metathesis
+for similar purposes have not been seen. Herein, we report the
+                                                                                                                                                                                    R
+identiﬁcation of an N-heterocyclic task-speciﬁc ionic liquid                                                          N                                                             N     X
+                                                                                                                                               1. RI, base                                                 X
+                                                                                                                                   n                                                          or
+(TSIL) for DSE, discovered through the combined use of                                                                       or  P  Bu
+                                                                                                                                        3                                                         n
+                                                                                                                                               2. MetX                                             Bu   P(R)
+                                                                                                                                                                                                       3
+                                                                                                                      N                                                             N
+experiments and molecular dynamics (MD) simulations, that
+                                                                                                                      Me                                                            Me
+exhibits a ten-fold improvement in fresh water yield over
+
+                                                                                                                method B: neutralization
+decanoic acid.
+
+   Ionic liquids (ILs) have demonstrated an exceptional promise                                                                    Br                                                     X
+                                                                                                                                             KOH, MeOH; then HX
+                                                                                                                          n                                                      n
+as a molecular framework for the development of task-speciﬁc                                                               Bu   P(R)                                              Bu   P(R)
+                                                                                                                               3                                                      3
+
+ﬂuids due to their design ﬂexibility and inherently low volatility.
+
+ILs comprised of organic ions residing in a liquid state between                                             Fig. 2 Different TSIL candidates investigated for DSE process.
+
+room temperature and 100 °C have shown promise as working                                                    Assembling the TSILs for DSE evaluation. Phosphonium-based and
+
+ﬂuids across a variety of applications, including the separation of                                          imidazolium-based ILs are studied, and the methods used to
+
+organic compounds, sequestration of transition metals, capturing                                             synthesize them.
+
+                                                                                      13–17
+carbon dioxide, and desalinating aqueous media                                                . The
+
+                                                                                                             Results
+structural versatility and variability of many ILs enable extra-
+                                                                                                                                                                                             18
+ordinary freedom in solvent design, as the cation and anion                                                  Inspired by a recent report by Cai and coworkers                                     that demon-
+
+                                                                                                             strated the feasibility of phosphonium sulfonate ILs as draw
+components can be individually engineered to achieve the desired
+
+directional solubilities. As illustrated in Fig. 1, an optimal DS IL                                         solutions for low temperature forward osmosis (FO), we began
+
+                                                                                                             our study by examining a series of sulfonate anion-based TSILs as
+would display sparing solubility with highly concentrated salt
+
+water (a), which then upon heating, draws only water into the IL                                             DSs for DSE desalination. We initially targeted the p-toluene
+
+                                                                                                             sulfonate anion salts of tetrabutylphosphonium IL [P                                         ][TsO],
+while leaving the salts in the water phase yielding a high salinity                                                                                                                                 4444
+
+brine (MX) (b). Removal of the MX byproduct (c) followed by a                                                and the corresponding 1-ethyl-3-methylimidazolium-based IL
+                                                                                                                                                                                                  −
+reduction in temperature leads to decreased solubility of water in                                           [emim][TsO] was also synthesized due to the well                                       established
+
+the IL (d) that could then be readily separated to provide the                                               physical attributes of the imidazolium ILs (Fig. 2). Similarly, the
+
+desired fresh water. Upon separation, the recovered IL is recycled                                           imide anion-based ILs [P                          ][Tf   N] and [emim][Tf                  N] were
+                                                                                                                                                         4444        2                                2
+
+for subsequent process turnover of the DSE cycle (e). Given the                                              assembled in an effort to evaluate the relatively non-polar char-
+
+variable water and salt solubility of many ILs, we were faced with                                           acteristics of the bistriﬂimide component. To determine the
+
+                                                                                                             impact of changes in IL hydrophobicity, density and viscosity on
+the challenge of identifying a working ﬂuid that would accom-
+
+modate each phase of this DSE cycle.                                                                         DSE performance, we incorporated two different alkyl chain
+
+
+2                         NATURE COMMUNICATIONS |  (2021) 12:437                 | https://doi.org/10.1038/s41467-020-20706-y | www.nature.com/naturecommunications
+
+NATURE COMMUNICATIONS | https://doi.org/10.1038/s41467-020-20706-y                                                                                                                           ARTICLE
+
+
+
+                                                                        a
+Table 1 TSIL DSE desalination performance                                 .
+
+
+IL                                                  Ion rejection                                     Solubility in H2O (ppm)                                      H2O Yield (%/°C)
+
+[bmim][Tf2N]                                        70.5 ± 2.9%                                       <90                                                          <0.082
+
+[emim][Tf2N]                                        97.5 ± 0.8%                                       130–150                                                      0.304 ± 0.023
+                                                                     6                                          6,29                                                                   6
+Decanoic acid                                       96.9–98.0%                                        36–150                                                       0.025 ± 0.002
+
+aILs found incompatible with DSE are shown in Section 4 in Supplementary Information. [bmim][Tf          N] and decanoic acid group is performed at 75 °C. [emim][Tf       N] is performed at 45, 60, and 75 °C.
+                                                                                                        2                                                                 2
+
+
+
+lengths in the phosphonium and imidazolium cations to provide                                                    For saline with NaCl salinity in the range of 3.0–3.8 wt%
+                                                                                                                                                            +
+the unsymmetrical ILs [P                        ][Tf    N] and [bmim][Tf                 N]. Each            (11,000–15,000 ppm of Na                          ), [emim][Tf           N] exhibited out-
+                                           4448        2                               2                                                                                            2
+targeted IL was readily synthesized using a salt metathesis                                                  standing ion rejection rates of 97.0–98.3% (Fig. 3b), bringing the
+                                                                                                                                                                                                           19
+approach wherein alkylation of either the parent N-methyl imi-                                               salt content below the drinking water standard of 500 ppm                                        . To
+                 n
+dazole or P        Bu3 with the desired alkyl iodide or bromide followed                                     test the capacity of [emim][Tf2N] as a DS to treat high salinity
+
+by anion exchange to incorporate the desired sulfonate or                                                    water, we also conducted several DSE cycle experiments using
+                                                                                                                                                                                               +
+bistriﬂimide anions. Alternatively, treatment of the tetraalkyl                                              10.8 wt% aqueous NaCl solution (42,600 ppm of Na                                     ) as the feed
+
+phosphonium bromide with KOH in MeOH followed by exposure                                                    saline. Gratifyingly, we observed an ion rejection rate of
+
+to the sulfonic acid or triﬂimide provided the desired phospho-                                              96.0–96.8% even when [emim][Tf2N] was exposed to high con-
+
+nium ILs. Each IL was obtained in excellent yield and evaluated                                              centrations of aqueous NaCl. These results would indicate that
+
+using ion exchange chromatography and Karl-Fisher titration                                                  [emim][Tf2N] exhibits promising physical attributes to conduct
+
+for residual halide and water content, respectively. Please refer                                            desalination of water at both moderate and high salinity. Experi-
+
+to the “Methods” section for synthesis and characterization of                                               ments with saturated NaCl used as feed saline is also performed,
+
+the ILs.                                                                                                     and the result indicates that we can still effectively perform
+
+   The DS performance in a DSE desalination cycle was evaluated                                              desalination using DSE with [emim][Tf                           N]. The ion rejection rate
+                                                                                                                                                                           2
+for the assembled ILs, which involved ﬁrst exposure to water                                                 of the DSE cycle can still reach 96.5% in this case. In the mean-
+                                                                                             +
+bearing 3.7–5.0 wt% of NaCl (11,000–15,000 ppm of Na                                           ) fol-        time, the fresh water yield indeed drops to 0.157%/°C. The
+
+lowed by thorough mixing at elevated temperatures of 45, 60, or                                              reduction can be understood as that water in higher salinity saline
+
+75 °C (see “Methods” section). The mixture was held for ~10 min                                              is more thermodynamically stable due to the ion-water electro-
+
+at each stage to allow for complete phase separation. We note that                                           static interaction and more difﬁcult to extract, which was pre-
+                                                                                                                                                                                                  6
+for the most promising IL ([emim][Tf                            N]) identiﬁed, a settling                    viously examined and also observed for decanoic acid                                   . However,
+                                                               2
+time as low as 2-min was found sufﬁcient. The water-enriched IL                                              the water yield of IL for saturated saline is still 5.8 times that of
+
+phase was then removed and allowed to cool to room tempera-                                                  decanoic acid treating 3.8% NaCl feed water (0.027%/°C). Addi-
+
+ture, which resulted in a second separation of the IL and desali-                                            tionally, the water yield of [emim][Tf                           N] is consistent over a
+                                                                                                                                                                            2
+nated water. The amount of residual NaCl and IL in the recovered                                             temperature range of 45–75 °C, which suggests that low quality
+
+aqueous phase was then measured using atomic emission spec-                                                  waste heat may be suitable to power this desalination process. All
+
+troscopy and liquid chromatography-mass spectrometry (see                                                    these DSE experiments have been repeated for several cycles by
+
+Section 3 in the Supplementary Information for details).                                                     reusing the [emim][Tf                 N], and no performance degradation in
+                                                                                                                                                 2
+   Of the characterized ILs, two were identiﬁed as potentially                                               ion-rejection or water yield is observed. This conﬁrms that ion
+
+viable frameworks for DSE, and their DSE-relevant solubilities are                                           removal using [emim][Tf                  N] in DSE is not due to the IL absorbing
+                                                                                                                                                    2
+shown in Table 1 with decanoic acid as the comparable standard.                                              NaCl ions from saline water, but caused by IL rejecting these ions.
+
+Those ILs not shown underwent an undesirable salt metathesis                                                 We have performed additional experiments to measure IL con-
+
+with saline water, exhibited a prohibitively high melting tem-                                               centration in the brine with different salinities. In our experiment,
+
+perature, or exceptionally high viscosity (see Section 4 in Sup-                                             the brine (MX, Fig. 1) salinity is 4% or higher depending on the
+
+plementary Information for the list of ILs incompatible with                                                 initial mixing ratio of the saline water and IL. For the MX with 4%
+
+DSE). Curiously, the phosphonium-based ILs either resulted in                                                salinity, the tested IL concentration is 4 ppm. The IL solubility in
+
+the instant precipitate formation, presumably a result of a                                                  the saturated NaCl solution is lower than 4 ppm. As a result, we
+
+metathesis reaction with NaCl to provide the corresponding                                                   can conclude that the IL residue in the MX is at a very low level.
+
+[P       ][Cl] salt, or exhibited physical properties incompatible                                           This is understandable as existing ions in water make the dis-
+   444R
+with DSE (e.g., melting point >65 °C, high viscosity, etc.). While                                           solution of additional ions more difﬁcult.
+                                                                                                                                                                                      +
+the imidazolium IL [emim][TsO] also induced a salt metathesis                                                    The ion residue in IL, measured by the Na                                concentration, is
+
+reaction, the bistriﬂimide [emim][Tf2N] exhibited exceptional ion                                            ~50 ppm. Importantly, we have done DSE for 30 cycles using the
+
+rejection at >96% with low solubility in water in the range of                                               same IL and the salt concentration in IL has been steady and the
+
+130–150 ppm and a surprisingly high-water yield of 0.3%/°C                                                   desalination performance has not been degraded. As a result, we
+
+(Table 1). In contrast, [bmim][Tf                         N] provided a signiﬁcantly                         believe the ion residue in IL has reached a steady state and will
+                                                         2
+lower water yield of <0.082%/°C despite a reasonable ion rejection                                           not inﬂuence the desalination performance.
+
+rate of ~70% and favorable solubility in water (<90 ppm).                                                        Employing molecular dynamics (MD) simulations in combi-
+
+   Given the promising ion rejection rate, water solubility, and                                             nation with thermodynamic integration to calculate the solvation
+
+water yield exhibited by [emim][Tf                          N], we next examined the                         free energies at room temperature for NaCl, water, and [emim]
+                                                          2
+fresh water recovery of this IL at elevated temperatures. Exposure                                           [Tf   N], we sought to gain a molecular level understanding of
+                                                                                                                  2
+of [emim][Tf2N] to a 3.7 wt% NaCl saline feed at 45, 60, and                                                 those experimentally observed directional solubilities. In brief, a
+
+75 °C revealed an average water yield of 0.3 ± 0.023%/°C (Fig. 3a).                                          solute molecule (e.g., NaCl or H                       O) is simulated to “gradually
+                                                                                                                                                                   2
+As is evident, the exceptional water yield displayed by [emim]                                               appear” into the solution, and free energy needed for this process
+                                                                                                                                                                              20
+[Tf   N] in comparison to decanoic acid supports our supposition                                             is calculated as the solvation free energy                          . The values from our
+    2
+that IL-based DSs constitute a viable class of soft materials toward                                         calculation are for solvation from a vacuum state to the solution
+                                                                                                8
+the development of more efﬁcient DSE desalination process                                         .          state, where the vacuum state serves as the common reference for
+
+
+NATURE COMMUNICATIONS |  (2021) 12:437                 | https://doi.org/10.1038/s41467-020-20706-y | www.nature.com/naturecommunications                                                                          3
+
+ARTICLE                                                                            NATURE COMMUNICATIONS | https://doi.org/10.1038/s41467-020-20706-y
+
+
+
+                                                                                                   b
+                                a
+                                      20
+                                                                                                                               Feed water
+                                                                                                 16000    15000
+                                                [emim][Tf2N]
+                                                                                                                       14100
+                                                                                                                               Recovered water
+
+                                                                                                                                    11800
+                                                decanoic acid                                    12000
+                                      16
+
+
+                                                                                                   8000
+
+
+                                      12
+                                                                                                   4000
+
+                                                                                                               430          433
+                                                                                                                                         195
+                                                                                                      0
+                                                                                                   c
+                                       8
+                                                                                                 50000
+
+                                                                                                          42600        42600        42600
+                                                                                                 40000
+
+                                       4
+                                                                                                 30000
+
+
+                                                                                                 20000
+
+                                       0
+                                        20      30     40      50      60      70     80
+                                                                                                 10000
+                                                                            o
+                                                                                                              1362         1641          1700
+                                                Temperature (                 C)
+                                                                                                      0
+
+Fig. 3 Water yield and salt rejection observed in the experiment. a Water yield and temperature relationship of [emim][Tf                       N] and decanoic acid. Error
+                                                                                                                                              2
+bar is the standard deviation of different tests for each condition. b Desalination of moderate salt content water (3.7–5.0 wt%). c Desalination of high salt
+
+content water (10.8 wt%). Each set of bars in b and c corresponds to one batch of experiment.
+
+
+comparing the thermodynamic stability of the solute molecule in                          molecules diffused into the [emim][Tf               N] phase, but only a lim-
+                                                                                                                                            2
+                                                                                                                         +                  −
+different solvents. All calculations are performed at 350 K. Details                     ited number of [emim]               and [Tf2N]        ions got into the water
+
+of the simulations can be found in the “Methods” section. By                             phase. Figure 4b shows the density proﬁles of water and IL at
+
+comparing the solvation free energies, we were able to determine                         different times corresponding to the snapshots in Fig. 4a. It is
+
+thermodynamic stability in the respective environments for each                          apparent that water diffusion into IL is more signiﬁcant than IL
+
+solute molecule, which ultimately aided our understanding of the                         diffusion into water. These phenomena generally agree with the
+
+variable solvation tendencies. The calculated solvation free energy                      solvation-free energy calculation results and experimental obser-
+
+of NaCl in [emim][Tf         N] is −677.7 kJ/mol, which is in contrast to                vations. We have also analyzed the bonding nature between water
+                            2
+−699.5 kJ/mol found for NaCl in water. This indicates that the                           and IL molecules and found hydrogen bonds exist between water
+                                                                                                             −
+NaCl salt favors solvation in the aqueous media over the corre-                          and the [Tf      N]    ions (Fig. 4c). The hydrogen bonds are formed
+                                                                                                         2
+sponding IL phase, and rationalizes the observed ion rejection                           between the water molecules and the polar sulfonyl groups of the
+                                                                                                  −
+capability of [emim][Tf          N] in the DSE process. Similarly, the                   [Tf   N]    ions (inset in Fig. 4c), and the number of hydrogen bonds
+                                2                                                            2
+solvation free energy of water in [emim][Tf2N] of −26.5 kJ/mol is                        grows as more water molecules dissolved into IL.
+
+lower than that of water in water (−22.9 kJ/mol), which is con-                              The ability to operate a DSE process at the relatively mild
+
+sistent with the observed propensity for water to dissolve into the                      temperatures shown with [emim][Tf2N] (e.g., 45 °C) constitutes a
+
+IL. Additionally, the calculated solvation free energy of −38.6 kJ/                      signiﬁcant advantage wherein waste heat is a viable source of
+
+mol for [emim][Tf         N] in itself is signiﬁcantly less than that of                 operating power. Exergy is the maximum amount of extractable
+                         2
+[emim][Tf2N] in water (−23.3 kJ/mol), which suggests that it is                          work from a heat source with Carnot efﬁciency, and is a useful
+
+thermodynamically unfavorable for the IL to dissolve in water.                           measure of the overall system efﬁciency when comparing differ-
+                                                                                                                                  6,21
+We note that the above two cases related to [emim][Tf2N] sol-                            ent desalination technologies                . As shown in Fig. 5 (see
+
+vation used the state of a [emim][Tf             N] ionic pair in vacuum as              “Methods” section), exergy consumptions of DSE with [emim]
+                                                2
+the reference level. Overall, these calculations are consistent with                     [Tf2N] and decanoic acid both increase with increasing heat
+
+our experimental observations, revealing that [emim][Tf                     N] dis-      source temperature. A DSE process operated with [emim][Tf                         N]
+                                                                          2                                                                                               2
+                                                                                                                                      3                                   3
+plays favorable DS thermodynamic properties of water insolubi-                           has an exergy cost of 2.4 kWh/m                 at 45 °C and 5.9 kWh/m              at
+                                                                                                                                                                  3
+lity while concurrently capable of solvating water molecules and                         75 °C. The pumping power requirement is 0.31 kWh/m                         at 45 °C,
+
+rejecting salt ions. The above simulations used the TIP4P as the                         and this value will be smaller at higher temperature, according to
+                                                                                                           22
+water model. We have also used the TIP3P water model and                                 another study         (details of pumping power calculation in Section
+
+found the same solvation tendencies (see Supplementary Infor-                            9 of Supplementary Information). Comparing the exergy con-
+
+mation, Table S5).                                                                       sumptions of DSE processes reveals a staggering reduction in
+
+   Besides the calculation of solvation free energy, we also ran a                       exergy cost by 70% at 45 °C when [emim][Tf                    N] is employed as
+                                                                                                                                                      2
+                                                                                                                                        6
+simulation of 3.7% NaCl water solution in contact with [emim]                            the DS in contrast to decanoic acid              . Additionally, this observed
+
+[Tf  N] at 350 K for a duration of 30 ns (see Supplementary                              exergy penalty reduction increases to 89% at 75 °C. Exergy
+    2
+Information, Section 7 for simulation details). Figure 4a shows                          consumption of a state-of-the-art thermal desalination technol-
+                                                                                                                               4,23–27
+snapshots of the simulation of the ternary system. Throughout the                        ogy—multistage ﬂash (MSF)                       is also provided for compar-
+                                 +           −
+simulation, almost all Na           and Cl      remained in the water phase              ison. Besides the advantage of utilizing lower temperature (45–75
+
+with only two of them appeared to have diffusing into the [emim]                         °C) heat sources compared to MSF (>85 °C), the exergy con-
+
+[Tf2N] phase. Even for those diffused into [emim][Tf2N], they are                        sumption of DSE using [emim][Tf2N] is signiﬁcantly lower than
+
+surrounded by water molecules in the IL. A large number of water                         that of the MSF. While decanoic acid exhibits comparable
+
+
+4                    NATURE COMMUNICATIONS |  (2021) 12:437       | https://doi.org/10.1038/s41467-020-20706-y | www.nature.com/naturecommunications
+
+NATURE COMMUNICATIONS | https://doi.org/10.1038/s41467-020-20706-y                                                                                                       ARTICLE
+
+
+
+
+                                                                                                 showed that in the state-of-the-art RO plants, the energy cost
+   a    0 ns
+                                                                                                 related to the RO process alone, excluding those from processes
+                                                                                                                                                                                   3
+                                                                                                 like pre-treatment and water delivery, is 2.54 kWh/m                                . As a
+
+                                                                                                 result, DSE has similar energy cost as RO when operating at low
+        5 ns
+                                                                                                 temperature, let alone its unique capability of harvesting low
+
+                                                                                                 temperature waste heat. Moreover, DSE will be suitable for small
+
+                                                                                                 scale application, especially for low-resource settings, where the
+
+        30 ns                                                                                                                                                                       34
+                                                                                                 energy cost for small-scale RO is high (up to 17 kWh/m                              ), lar-
+
+                                                                                                 gely due to the lack of centralized infrastructures for mechanical
+
+                                                                                                 energy recovery.
+
+    b                                                                                                While residual [emim][Tf2N] in the recovered water should be
+       40
+                                                                                                 low (130–150 ppm), there is no established toxicity standard for
+
+                                                                                                 this IL in drinking water. To completely remove and recover all IL
+       30
+                                                                                                 from the produced water, we can use nanoﬁltration (NF) as
+
+                                                                                                                                      18                              3
+                                                                                                 implemented by Cai et al.                and Elimelech et al.           for their IL-FO
+       20
+
+                                                                                                 desalination for similar residue removal purposes. It will also
+
+       10                                                                                        eliminate the loss of IL during operation. The exergy cost for the
+                                                                                                                                                         3
+                                                                                                 NF process is a mere 0.011 KWh/m                            given the low osmotic
+         0
+                                                                                        1        pressure associated with a minimal concentration of residual IL,
+          0              0.2            0.4            0.6             0.8
+                                coordinate (normalized)
+                                                                                                 thereby avoiding a signiﬁcant energy penalty (see Section 8
+   c
+      800
+                                                                                                 in Supplementary Information for calculation details).
+
+
+      600
+
+                                                                                                 Discussion
+
+      400                                                           H-bond                       The efﬁcacy of IL-based DSs appear to be modulated dramatically
+
+                                                                                                 by structural perturbations of the IL. The optimal IL discovered
+
+      200                                                                                        being [emim][Tf           N] contains small alkyl chains adorned on the
+                                                                                                                         2
+
+                                                                             -                   imidazolium cation and a hydrophobic resonance stabilized bis-
+                                                                      [TfN]
+                                                                         2
+         0                                                                                       triﬂimide anion. Conversely, the ILs which failed to provide DSE
+          0            5           10           15           20           25          30
+                                                                                                 behavior contain structural features altering hydrophobicity, size,
+
+                                                                                                 and charge dispersion of the anion and cation. As in the case of
+
+Fig. 4 MD simulation of the interface between IL and NaCl water solution                                                                                              −
+                                                                                                 [emim][TsO], which contains the larger [TsO]                            anion in com-
+
+(3.7%). a Snapshots of MD simulations at different times, where the blue
+                                                                                                 parison to [emim][Tf             N], a precipitate was observed upon sub-
+                                                                                                                                2
+block is water, red block is IL and large pink and dark blue spheres are
+                                                                                                 jection to a DSE cycle, presumably a mixture of [emim][Cl] and
+                  −           +                                                        −
+respectively Cl      and Na      ions. b Density proﬁles of water and [Tf2N]              of
+                                                                                                 [Na][TsO]. We attribute the failure in DSE behavior to [emim]
+
+the IL at different times corresponding to the snapshots in a. We note the
+                                                                                                 [TsO], forming a less intimate ion pair, allowing for salt
+                                                        −
+[emim]+ shows similar proﬁle as the [Tf2N]                 and it is not plotted for
+                                                                                                 metathesis reactions to become more favorable. In addition, both
+
+clarity of the ﬁgure. c Number of hydrogen bonds (H-bonds) between
+                                                                                                 components of [emim][TsO] contain aromatic systems, which
+        −
+[TfN]      and water molecules as a function of time.
+   2                                                                                             may lead to poor water solubility. The [bmim][Tf                           N] IL, while
+                                                                                                                                                                           2
+
+                                                                                                 providing moderate DSE behavior, failed to reject NaCl (~70%) as
+
+                                                                                                 efﬁciently as [emim][Tf2N] or decanoic acid and has lower
+        60
+               DSE with [emim][Tf N]                                                             solubility in water (<90 ppm) as well as water yield (0.082 %/°C),
+
+                                                                                                                                                                                            +
+               DSE with decanoic acid                                                            which we attest to the lengthened aliphatic chain. The [bmim]
+       50
+                                                                                                 cation has an increased hydrophobicity due to increased chain
+               MSF
+
+                                                                                                 length as well as a weaker cation–anion interaction as longer
+       40
+                                                                                                 aliphatic chain lengths present larger steric interaction with the
+
+                                                                                                           −
+                                                                                                 [Tf   N]     anion. Therefore, a stronger interaction may be achieved
+       30                                                                                             2
+
+                                                                                                 between [bmim][Cl] and [Na][Tf                      N] due to the relative size
+                                                                                                                                                    2
+
+                                                                                                 differences yielding more intimate ion pairs sequestering more
+       20
+
+                                                                                                 NaCl. As a result, the salt rejection rate is only around 70%
+
+                                                                                                 according to our tests. It, however, might be used for treating low
+       10
+
+                                                                                                 salinity water (<1600 ppm), where the 70% ion rejection rate can
+
+        0                                                                                        bring the salinity down to meet the drinking water standard of
+          30              50             70             90            110            130
+                                                                                                                                                                                  +
+                                                                                                 500 ppm. The increased hydrophobicity of the [bmim]                                  cation
+                                                                  O
+                          Heat source temperature (                 C)                                                               +
+                                                                                                 compared to the [emim]                  cation can also explain its compara-
+
+                                                                                                 tively lower water yield. We have performed MD simulations to
+Fig. 5 Exergy consumption as a function of heat source temperature.
+                                                                                                 calculate the free energy of water in [bmim][Tf                     N], and the result
+Comparison of exergy consumption of directional solvent extraction (DSE)                                                                                            2
+
+                                                                                                 (−24.3 kJ/mol) is indeed higher than that of water in [emim]
+using [emim][Tf2N] and decanoic acid and multi-stage ﬂash (MSF).
+                                                                                                 [Tf   N] (−26.5 kJ/mol).
+Propagated from the data uncertainty from Fig. 3, the calculated uncertainty                          2
+
+                                                                                                     In comparison to the imidazolium-based cations whose posi-
+of the blue data points ranges from 20% (at 45 °C) to 17% (75 °C).
+                                                                                                 tive charge is resonated into the aromatic system, the tetraalkyl
+
+                                                                                                 phosphonium cations have a point charge dispersed over a
+performance advantages over MSF, these are only realized at
+                                                                                                 smaller area (See Section 1 in Supplementary Information for
+                                                                                           3
+operating temperatures below ~55 °C (Fig. 5). We note that ref.
+                                                                                                 tetraalkyl phosphonium-based ILs used in this study). This dif-
+                                                                                   3
+reported that an energy consumption as low as 2 KWh/m                                 from
+                                                                                                 ference in polarization alters ion-pair strength, which may be
+                                                                                          28
+new large-scale RO plants might be achieved. Another study
+                                                                                                 responsible for the decrease in the desired DS behavior of
+
+
+NATURE COMMUNICATIONS |  (2021) 12:437           | https://doi.org/10.1038/s41467-020-20706-y | www.nature.com/naturecommunications                                                          5
+
+ARTICLE                                                                                       NATURE COMMUNICATIONS | https://doi.org/10.1038/s41467-020-20706-y
+
+
+
+
+tetralkyl phosphonium ILs, where larger charge separation                                             6.    Bajpayee, A., Luo, T., Muto, A. & Chen, G. Very low temperature membrane-
+
+                                                                                                            free desalination by directional solvent extraction. Energy Environ. Sci. 4,
+weakens the interion interactions of the IL, allowing large
+                                                                                                            1672–1675 (2011).
+amounts of sodium chloride to penetrate into the IL phase
+                                                                                                      7.    Luo, T., Bajpayee, A. & Chen, G. Directional solvent for membrane-free water
+leading to undesired metathesis reactions. In addition to size and
+                                                                                                            desalination—a molecular level study. J. Appl. Phys. 110, 054905
+charge distribution, the viscosity of the IL affects the DSE beha-
+                                                                                                            (2011).
+
+vior. For example, the ion rejection rate is found to be very low                                     8.    Davidson, R., Smith, W. Jr. & Hood, D. W. Structure and amine-water
+
+                                                                                                            solubility in desalination by solvent extraction. J. Chem. Eng. Data 5, 420–423
+for [P        ][Tf   N], (The concentration of recovered water is even
+        4448        2
+                                                                                                            (1960).
+higher than the feed water.) whose viscosity is 0.433 Pa s, which is
+                                                                                                      9.    Hoerr, C., Pool, W. & Ralston, A. The effect of water on the solidiﬁcation
+very high (See Section 4 in Supplementary Information for
+                                                                                                            points of fatty acids. Solubility of water in fatty acids. Oil Soap 19, 126–128
+viscosity of the ILs). Furthermore, high viscosity ILs are not
+                                                                                                            (1942).
+
+optimal for practical applications as a large pumping power                                           10. Xiao, R., Maroo, S. C. & Wang, E. N. Negative pressures in nanoporous
+
+would be required to perform a DSE cycle.                                                                   membranes for thin ﬁlm evaporation. Appl. Phys. Lett. 102, 123103
+
+                                                                                                            (2013).
+   In summary, we have demonstrated that DSE can effectively
+                                                                                                      11. Rangharajan, K. K., Sundaram, P. M., Conlisk, A. & Prakash, S. Surface
+extract fresh water from saline sources, even saturated saline
+                                                                                                            dependent enhancement in water vapor permeation through nanochannels.
+water, by using [emim][Tf2N]. The DSE technique, which can                                                  Analyst 143, 4256–4266 (2018).
+
+utilize the low temperature heat, can potentially result in low                                       12. Pang, Y. et al. Solar-thermal water evaporation: a review. ACS Energy Lett. 5,
+
+                                                                                                            437–450 (2020).
+resource setting applications. By analyzing the results of several
+                                                                                                      13. Lei, Z., Chen, B., Koo, Y. & MacFarlane, D. R. Introduction: ionic liquids.
+tested ILs and their DSE behavior, we have also rationalized the
+                                                                                                            Chem. Rev. 117, 6633 (2017).
+chemistry–property relation, which might be helpful for fur-
+                                                                                                      14. Ventura, S. P. et al. Ionic-liquid-mediated extraction and separation processes
+ther identiﬁcation of task speciﬁc DS ILs. The work is also
+                                                                                                            for bioactive compounds: past, present, and future trends. Chem. Rev. 117,
+
+expected to further stimulate research around the DSE tech-                                                 6984–7052 (2017).
+
+                                                                                                      15. Sarmad, S., Mikkola, J. & Ji, X. Carbon dioxide capture with ionic liquids and
+nology, especially the exploration of even higher-performance
+                                                                                                            deep eutectic solvents: a new generation of sorbents. ChemSusChem 10,
+DSs. To move DSE closer to practical deployment, mass pro-
+                                                                                                            324–352 (2017).
+duction of the identiﬁed ILs, process optimization, thermal
+                                                                                                      16. Hallett, J. P. & Welton, T. Room-temperature ionic liquids: solvents for
+system design with the potential integration of waste heat or
+                                                                                                            synthesis and catalysis. 2. Chem. Rev. 111, 3508–3576 (2011).
+
+renewable energy are topics worth additional research or                                              17. Lei, Z., Dai, C. & Chen, B. Gas solubility in ionic liquids. Chem. Rev. 114,
+
+engineering.                                                                                                1289–1326 (2013).
+
+                                                                                                      18. Cai, Y. et al. Energy-efﬁcient desalination by forward osmosis using responsive
+
+                                                                                                            ionic liquid draw solutes. Environ. Sci. Water Res. Technol. 1, 341–347
+Methods
+                                                                                                            (2015).
+IL synthesis and characterization. Synthesis and characterization details of the
+                                                                                                      19. EPA, U. Secondary drinking water standards: guidance for nuisance
+ILs are included in Section 1 in the Supplementary Information.
+                                                                                                            chemicals. Drinking Water Contaminants-Standards and Regulations, US
+
+                                                                                                            Environmental Protection Agency, https://protectyourwater.net/ﬁles/2019/09/
+
+DSE experiments. Detailed procedure and experimental parameters of the DSE                                  EPA-secondary-drinking-water-Regs.pdf (2017).
+
+process to screen candidate ILs are included in Section 2 in the Supplementary                        20. Straatsma, T. P. & McCammon, J. A. Computational alchemy. Annu. Rev.
+
+Information.                                                                                                Phys. Chem. 43, 407 (1992).
+
+                                                                                                      21. Gude, V. Energy evaluation of desalination processes. ChemEng. 2, 28 (2018).
+
+                                                                                                      22. Alotaibi, S., Ibrahim, O. M., Luo, S. & Luo, T. Modeling of a continuous water
+MD simulations. Details of MD simulations and free energy calculation using
+                                                                                                            desalination process using directional solvent extraction. Desalination 420,
+thermodynamic integration are discussed in Sections 5 and 6 in Supplementary
+                                                                                                            114–124 (2017).
+Information.
+                                                                                                      23. Miller, J. E. Review of Water Resources and Desalination Technologies (Sandia
+
+                                                                                                            National Laboratories, Albuquerque, NM, 2003).
+Energy calculation. Details of energy and exergy calculations are included in
+                                                                                                      24. Rajvanshi, A. K. Large scale dew collection as a source of fresh water supply.
+Section 7 of the Supplementary Information.
+                                                                                                            Desalination 36, 299–306 (1981).
+
+                                                                                                      25. Darwish, M. & Al-Najem, N. M. Energy consumption by multi-stage ﬂash and
+
+                                                                                                            reverse osmosis desalters. Appl. Therm. Eng. 20, 399–416 (2000).
+Data availability
+                                                                                                      26. Hamed, O. A. et al. Thermal performance of multi-stage ﬂash distillation
+All datasets generated during and/or analyzed during the current study are available from
+                                                                                                            plants in Saudi Arabia. Desalination 128, 281–292 (2000).
+the corresponding author on reasonable request.
+                                                                                                      27. Younos, T. & Tulou, K. E. Energy needs, consumption and sources. J.
+
+                                                                                                            Contemp. Water Res. Educ. 132, 27–38 (2005).
+Code availability
+                                                                                                      28. Voutchkov, N. Energy use for membrane seawater desalination–current status
+All code and input ﬁles used in the current study are available from the corresponding                      and trends. Desalination 431, 2–14 (2018).
+
+author on reasonable request.                                                                         29. O’Neil, M. J. The Merck Index: An Encyclopedia of Chemicals, Drugs, and
+
+                                                                                                            Biologicals (RSC Publishing, Cambridge, 2013).
+
+Received: 4 July 2020; Accepted: 14 December 2020;
+
+
+                                                                                                      Acknowledgements
+
+                                                                                                      This research was supported by National Science Foundation (1510826, CHE 1665440
+
+                                                                                                      and 1956170, and CBET 2031431). We would like to thank the Center for Environmental
+
+                                                                                                      Science and Technology (CEST) and Mass Spectrometry & Proteomics Facility for
+
+                                                                                                      facilitating measurement of the NaCl and IL concentrations. We also thank the ND
+References
+                                                                                                      Energy Materials Characterization Facility (MCF) for the measurement of liquid visc-
+1.   Mancosu, N., Snyder, R., Kyriakakis, G. & Spano, D. Water scarcity and future
+                                                                                                      osity. The MCF is funded by the Sustainable Energy Initiative (SEI), which is part of the
+     challenges for food production. Water 7, 975–992 (2015).
+                                                                                                      Center for Sustainable Energy at Notre Dame (ND Energy). The simulation is partially
+2.   Marks, D. et al. Review of the Desalination and Water Puriﬁcation Technology
+                                                                                                      supported by the Center for Research Computing at the University of Notre Dame and
+     Roadmap (National Research Council, National Academies Press,
+                                                                                                      the NSF through XSEDE computing resources provided by TACC Stampede-2 under
+     Washington, DC, 2004).
+                                                                                                      Grant No. TG-CTS100078.
+3.   Elimelech, M. & Phillip, W. A. The future of seawater desalination: energy,
+
+     technology, and the environment. Science 333, 712–717 (2011).
+
+4.   Thomas, K. E. Overview of village scale, renewable energy powered
+                                                                                                      Author contributions
+     desalination. No. NREL/TP-440-22083. (National Renewable Energy Lab.,
+                                                                                                      B.L.A. and T.L. designed the experiments. J.G. and Y.W. carried out desalination
+     Golden, CO., USA 1997).                                                                          experiments and molecular simulation. Z.D.T. synthesized and characterized the ionic
+
+5.   Jabr, F. et al. World changing ideas. Sci. Am. 307, 34–45 (2012).                                liquids. All authors discussed the results and wrote the manuscript.
+
+
+
+
+6                       NATURE COMMUNICATIONS |  (2021) 12:437              | https://doi.org/10.1038/s41467-020-20706-y | www.nature.com/naturecommunications
+
+NATURE COMMUNICATIONS | https://doi.org/10.1038/s41467-020-20706-y                                                                                                                ARTICLE
+Competing interests                                                                                                     Open Access This article is licensed under a Creative Commons
+The authors declare no competing interests.                                                                             Attribution 4.0 International License, which permits use, sharing,
+                                                                                                      adaptation, distribution and reproduction in any medium or format, as long as you give
+                                                                                                      appropriate credit to the original author(s) and the source, provide a link to the Creative
+Additional information
+                                                                                                      Commons license, and indicate if changes were made. The images or other third party
+Supplementary information is available for this paper at https://doi.org/10.1038/s41467-
+                                                                                                      material in this article are included in the article’s Creative Commons license, unless
+020-20706-y.
+                                                                                                      indicated otherwise in a credit line to the material. If material is not included in the
+                                                                                                      article’s Creative Commons license and your intended use is not permitted by statutory
+Correspondence and requests for materials should be addressed to B.L.A. or T.L.
+                                                                                                      regulation or exceeds the permitted use, you will need to obtain permission directly from
+                                                                                                      the copyright holder. To view a copy of this license, visit http://creativecommons.org/
+Peer review information Nature Communications thanks Xiao Hu and the other,
+                                                                                                      licenses/by/4.0/.
+anonymous, reviewer(s) for their contribution to the peer review of this work. Peer
+reviewer reports are available.
+                                                                                                      © The Author(s) 2021
+Reprints and permission information is available at http://www.nature.com/reprints
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in
+published maps and institutional afﬁliations.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+NATURE COMMUNICATIONS |  (2021) 12:437             | https://doi.org/10.1038/s41467-020-20706-y | www.nature.com/naturecommunications                                                                 7
+

@@ -1,0 +1,875 @@
+
+                                                                                              US008119007B2
+
+
+      United States Patent
+(12)                                                                        (10) Patent No.:                  US 8,119,007 B2
+
+      Bajpayee et al.                                                       (45) Date of Patent:                       Feb. 21, 2012
+
+
+(54)   WATER DESALINATION USING                                               3,314,882 A *      4, 1967 Schroeder ..................... 210,642
+                                                                              3,350,300 A       10, 1967 Hess et al.
+       DIRECTIONAL SOLVENT EXTRACTION                                         3,408,290 A       10/1968 Scheibel
+                                                                              3,823,000 A        7, 1974 Johnson
+(75)   Inventors:   Anurag Bajpayee, Cambridge, MA                            3,966,583 A *      6/1976   Cramer ......................... 208.404
+                    (US); Daniel Kraemer, Cambridge, MA                       3,983,032 A        9, 1976 Hess et al.
+                    (US); Andrew Jerome Muto                                  4,141,825 A *      2/1979   Conger ......................... 210,638
+                                                     s                        4,261,818 A        4/1981   Sweeney
+                    Cambridge, MA (US); Gang Chen,                            5,679,254 A *     10/1997   Chakrabarti .................. 210,642
+                    Carlisle, MA (US); John H. Lienhard,
+                    Lexington, MA (US); Borivoje B.                                   FOREIGN PATENT DOCUMENTS
+                    Mikic, Charlestown, MA (US)                         WO        WO 2006/029452 A1          3f2006
+
+(73)   Assignee: Massachusetts Institute of Technology,                                    OTHER PUBLICATIONS
+                    Cambridge, MA (US)                                   Benavides et al. “Extraction and purification of bioproducts and
+                                                                        nanoparticles using aqueous two-phase systems strategies’. Chem.
+(*)    Notice:      Subject to any disclaimer, the term of this          Eng. Technol., vol. 31, No. 6 (2008) p. 838-845.*
+                    patent is extended or adjusted under 35             European Patent Office, International Search Report and Written
+                                                                        Opinion, PCT Application No. US2010/057448 (Mar. 16, 2011).
+                    U.S.C. 154(b) by 0 days.                            He, Mingyan, et al.,    “Concentrating Solutes and Nanoparticles
+                                                                        within Individual Aqueous Microdroplets'. Analytical Chemistry,
+(21)   Appl. No.: 12/950,504                                            vol. 76, No. 5, Mar. 1, 2004, pp. 1222-1227.
+                                                                         Hilder, M. H., “The Solubility of Water in Edible Oils and Fats’",
+(22)   Filed:       Nov. 19, 2010                                       Journal of the American Oil Chemists' Society, vol. 45, No. 10, 1968,
+                                    O   O                               pp. 703-707.
+(65)                   Prior Publication Data                           Hoerr, C.W., et al., “The Effect of Water on the Solidification Points
+                                                                        of Fatty Acids. Solubility of Water in Fatty Acids'. Oil & Soap, vol.
+       US 2011 FO108481 A1           May 12, 2011                        19, No. 7, 1942, pp. 126-128.
+
+               Related U.S. Application Data                             * cited by examiner
+
+(60)   gyal application No. 61/264.270, filed on Nov.                   Primary Examiner — Krishnan S Menon
+
+          s                                                             Assistant Examiner — Katherine Zalasky
+(51)   Int. Cl.                                                          (74) Attorney, Agent, or Firm — Modern Times Legal;
+       BOLD II/04                (2006.01)                              Robert J. Sayre
+       BOLD II/00                (2006.01)
+       CO2F I/26                 (2006.01)                               (57)                     ABSTRACT
+
+(52)   U.S. Cl. ........................................ 210/642: 210/634 Substantially pure water is produced via desalination using a
+(58)   Field of Classification Search ........................ None     directional solvent that directionally dissolves water but does
+       See application file for complete search history.                 not dissolve salt. The directional solvent is heated to dissolve
+                                                                        water from the salt solution into the directional solvent. The
+(56)                   References Cited                                 remaining highly concentrated saltwater is removed, and the
+                                                                         Solution of directional Solvent and water is cooled to precipi
+                U.S. PATENT DOCUMENTS
+                                                                        tate substantially pure water out of the solution.
+     3,088,909 A        5, 1963 Davison et al.
+     3,177,139 A        4, 1965 Kimberlin, Jr. et al.                                    20 Claims, 9 Drawing Sheets
+
+U.S. Patent           Feb. 21, 2012    Sheet 1 of 9            US 8,119,007 B2
+
+                                     FIG. 1
+
+U.S. Patent                           Sheet 2 of 9
+                     Feb. 21, 2012                           US 8,119,007 B2
+
+                                   FIG. 2
+
+                                   FIG. 3
+
+U.S. Patent                           Sheet 3 of 9
+                     Feb. 21, 2012                           US 8,119,007 B2
+
+                                FIG. 4
+
+                                FIG. 5
+
+U.S. Patent        Feb. 21, 2012   Sheet 4 of 9         US 8,119,007 B2
+
+U.S. Patent
+                                                        US 8,119,007 B2
+
+                                               38
+                                                          V
+
+
+                                  FIG. 8
+
+U.S. Patent                           Sheet 6 of 9
+
+                     Feb. 21, 2012                           US 8,119,007 B2
+
+U.S. Patent                         Sheet 7 Of 9
+                    Feb. 21, 2012                         US 8,119,007 B2
+
+                                  FIG 10
+
+                                  FIG 11
+
+U.S. Patent        Feb. 21, 2012   Sheet 8 of 9         US 8,119,007 B2
+
+U.S. Patent                                                      Sheet 9 Of 9                           US 8,119,007 B2
+                                    Feb. 21, 2012
+
+
+
+                          3.O
+
+                          2.5
+
+                          2.0
+
+                                                               54-y        -
+       FRESH WATER        1.5
+          YELD (%)                                                   -f                             -- 49
+                          1.O
+                                                              -d
+
+                                                    -
+                                            9-                                         50              -58 f    56
+                                     re: trik-i-                                *:::A: c-A--------
+                                            AO            50           60            70           80           90
+
+                                                           TEMPERATURE (C)
+
+                                                       F.G. 14
+
+
+                          250
+
+                          2OO -
+                                                                                                                66
+            EXERGY        150
+        CONSUMPTON
+        (kWh/1000 gal)
+                                                             .                                          A
+                                                     e    -                                             A
+                            50 -                                - 68
+                                 62
+                                          A AA                                                          A
+                                                                                               a--
+                                          30         50         70         90        110              2200
+                                                               TOP OPERATING
+                                                              TEMPERATURE (C)
+                                                       F.G. 15
+
+                                                                                US 8,119,007 B2
+
+                                              1.                                                                                                    2
+
+                  WATER DESALINATION USING                                                            m). In general, existing techniques for removing salt from
+
+          DIRECTIONAL SOLVENT EXTRACTION
+                                                                                                      water, some of which have existed for centuries, tend to be
+
+                                                                                                      expensive or complicated or both.
+
+                         RELATED APPLICATION
+
+                                                                                                                                            SUMMARY
+
+    This application claims the benefit of U.S. Provisional
+
+Application No. 61/264.270, filed Nov. 25, 2009, the entire                                               Methods and apparatus for water desalination using direc
+
+content of which is incorporated herein by reference.                                                 tional      solvent extraction are described herein. Various
+
+                                                                                                      embodiments of the apparatus and method may include some
+                                 BACKGROUND                                                      10
+                                                                                                      or all of the elements, features and steps described below.
+
+                                                                                                          Certain solvents, such as edible oils (e.g., soybean oil) and
+    In this century, the shortage of fresh water is expected to
+                                                                                                      Some fatty acids, possess an unusual characteristic of being
+Surpass the shortage of energy as a global concern for human
+                                                                                                      able to directionally dissolve water while not dissolving other
+ity, and these two challenges are inexorably linked. Fresh
+                                                                                                      water-soluble salts, such as sodium chloride, or impurities
+water is one of the most fundamental needs of humans and 15
+                                                                                                      and while being insoluble or almost insoluble in water (i.e.,
+other organisms. Each human needs to consume a minimum
+                                                                                                      water dissolves into the majority directional Solvent phase,
+of about two liters per day in addition to greater fresh-water
+                                                                                                      but the directional solvent does not dissolve into the majority
+demands from farming as well as from industrial processes.
+                                                                                                      water phase by more than trace amounts). This directional
+Meanwhile, techniques for transporting fresh water or for
+                                                                                                      solubility phenomenon is exploited, herein, in a new method
+producing fresh water via desalination tend to be highly
+demanding of increasingly scarce Supplies of affordable                                               of temperature-controlled desalination of a saline solution.
+
+energy.                                                                                                   In an example of the method, a saline Solution (e.g., sea
+
+    The hazards posed by insufficient water Supplies are par                                          water) is brought into contact with a directional solvent. The
+
+ticularly acute. A shortage of freshwater may lead to famine,                                         directional solvent can include a carboxylic acid (i.e., a com
+
+                                                                                                 25
+disease, death, forced mass migration, cross-region conflict/                                         pound that includes a carboxyl group, R-COOH). Such as
+
+war (from Darfur to the American southwest), and collapsed                                            decanoic acid, CH (CH)COOH. The saline solution and
+
+ecosystems. In spite of the criticality of the need for fresh                                         solvent are heated before or after contact to enhance the
+
+water and the profound consequences of shortages, Supplies
+                                                                                                      directional dissolution of water into the solvent and to thereby
+offreshwater are particularly constrained. 97.5% of the water                                         produce distinct phases, a first phase that includes the Solvent
+                                                                                                 30
+on Earth is salty, and about 70% of the remainder is locked up
+                                                                                                      and water from the Saline solution and a second phase that
+as ice (mostly in ice caps and glaciers), leaving only 0.75% of
+                                                                                                      includes a highly concentrated remainder of the saline solu
+all water on Earth as available fresh water.
+                                                                                                      tion. The first phase separates from the second phase and is
+    Moreover, that 0.75% of available freshwater is not evenly
+                                                                                                      extracted. Alternatively, the second phase can be extracted
+distributed. For example, heavily populated developing coun
+                                                                                                      from the first phase. After extraction, the first phase is cooled
+                                                                                                 35
+tries, such as India and China, have many regions that are
+                                                                                                      to precipitate the water from the solvent; and the precipitated
+subject to scarce supplies. Further still, the supply of fresh
+                                                                                                      water is then removed from the solvent. The extracted water
+water is often seasonally inconsistent. Typically confined to
+                                                                                                      can be in the form of Substantially pure water (e.g., Suitable
+regional drainage basins, water is heavy and its transport is
+                                                                                                      for industrial or agricultural use or even meeting drinking
+expensive and energy-intensive.
+                                                                                                40 water standards of purity, such as 99.95% purity).
+    Meanwhile, demands for fresh water are tightening across
+                                                                                                          The methods of this disclosure can use low-quality heat,
+the globe. Reservoirs are drying up; aquifers are falling; rivers
+
+are dying; and glaciers and ice caps are retracting. Rising                                           which can come from terrestrial heat sources, from the ocean,
+
+populations increase demand, as do shifts in farming and                                              from the Sun, or as waste heat from other processes. These
+
+increased industrialization. Climate change poses even more                                           desalination methods can also be easy to use and can offer
+
+threats in many regions. Consequently, the number of people 45 significant energy and economic savings over present desali
+
+facing water shortages is increasing.                                                                 nation methods.
+
+    Massive amounts of energy are typically needed to produce
+
+                                                                                                                BRIEF DESCRIPTION OF THE DRAWINGS
+fresh water from seawater (or to a lesser degree, from brack
+
+ish water), especially for remote locations. Reverse osmosis
+(RO) is currently the leading desalination technology, but it is                                 50       FIG. 1 is a schematic illustration of a directional solvent
+
+energy intensive and still relatively inefficient due to the large                                    extraction desalination process, at lab scale.
+
+pressures required to drive water through semi-permeable                                                  FIG. 2 is an illustration of an initial stage in the process,
+
+membranes and their tendency for fouling. In large-scale                                              wherein saline water is mixed with a directional solvent.
+
+plants, the energy/volume required can be as low as 4 kWh/                                                FIG. 3 is an illustration showing the use of a stirring plate
+
+m at 30% recovery, compared to the theoretical minimum 55 to stir the mixture of the saline water and solvent to create an
+
+around 1 kWh/m, although smaller-scale RO systems (e.g.,                                              emulsion.
+
+aboard ships) have much worse efficiency, by an order of                                                  FIG. 4 is an illustration showing immersion of the emul
+
+magnitude. Another popular method is the multi-stage flash                                            sion in a hot-water bath to raise the temperature of the emul
+
+(MSF) distillation, also an energy and capital intensive pro                                          Sion.
+
+CCSS,                                                                                            60       FIG. 5 is an illustration showing separation of the heated
+
+    Rather than extracting pure water, electrochemical meth                                           emulsion into a top layer of solvent with dissolved water and
+
+ods, such as electrodialysis (ED) and capacitive desalination                                         a bottom layer of highly concentrated saline water.
+
+(CD), extract just enough salt to achieve potable water (<10                                              FIG. 6 is an illustration showing decantation of the top
+
+mM). Current large-scale electrochemical desalination sys                                             layer of solvent and dissolved water into a tube.
+
+tems are less efficient than RO plants at desalinating seawater 65                                        FIG. 7 is an illustration showing the cooling of the decanted
+
+(e.g., 7 kWh/m is the state of the artin ED), but become more                                         solvent and dissolved water to precipitate small droplets of
+
+efficient for brackish water (e.g., CD can achieve 0.6 kWh/                                           water from the solvent.
+
+                                                      US 8,119,007 B2
+
+                               3                                                                    4
+
+  FIG. 8 is an illustration showing the use of dielectrophore        operation in addition to the orientation depicted in the figures.
+
+sis to separate the droplets of water from the solvent, with the     For example, if the apparatus in the figures is turned over,
+                                                                     elements described as “below' or “beneath other elements or
+separated water collecting at the bottom of the tube.
+                                                                     features would then be oriented “above' the other elements or
+  FIG. 9 is an illustration showing the recovery of substan
+tially pure water from the bottom of the tube.                       features. Thus, the exemplary term, “above.” may encompass
+
+  FIG. 10 is an illustration showing the use of a stirring plate     both an orientation of above and below. The apparatus may be
+
+to stir a mixture of saline water and decanoic acid solvent to       otherwise oriented (e.g., rotated 90 degrees or at other orien
+
+create a heated emulsion.                                            tations) and the spatially relative descriptors used herein
+                                                                     interpreted accordingly.
+  FIG. 11 is an illustration showing the separation of the
+                                                                  10    Further still, in this disclosure, when an element is referred
+heated emulsion into a top layer of decanoic acid with dis
+Solved water and a bottom layer of highly concentrated saline        to as being “on.” “connected to’ or “coupled to         another
+
+Water.                                                               element, it may be directly on, connected or coupled to the
+
+  FIG. 12 is an illustration showing decantation of the top          other element or intervening elements may be present unless
+
+layer of solvent and dissolved water into a tube heated in a         otherwise specified.
+bath of hot water.                                                15    The terminology used herein is for the purpose of describ
+
+  FIG. 13 is an illustration showing the use of dielectro            ing particular embodiments and is not intended to be limiting
+
+phoresis in a heated tube to separate the droplets of water          of exemplary embodiments. As used herein, the singular
+
+from the solvent, with the separated water collecting at the         forms “a,” “an and “the are intended to include the plural
+bottom of the tube.                                                  forms as well, unless the context clearly indicates otherwise.
+
+                                                                     Additionally, the terms, “includes,” “including.” “comprises'
+  FIG. 14 is a chart plotting fresh water yield from decanoic
+                                                                     and "comprising specify the presence of the stated elements
+acid solvent as a function of temperature.
+  FIG. 15 is a chart plotting exergy consumption for a desali        or steps but do not preclude the presence or addition of one or
+
+nation process using decanoic acid as a solvent as a function        more other elements or steps.
+
+of temperature.                                                         A batch, lab-scale exemplification of a desalination pro
+                                                                 25
+  In the accompanying drawings, like reference characters            cess is broadly and schematically illustrated in FIG. 1 with
+
+refer to the same or similar parts throughout the different          various stages shown in greater detail in FIGS. 2-9. The
+
+views. The drawings are not necessarily to Scale, emphasis           process can also be carried out on a larger, industrial scale
+instead being placed upon illustrating particular principles,        using larger, automated apparatus. Moreover, the process can
+
+discussed below.                                                     also be conducted in a continuous, staged process, where the
+                                                                 30 saline solution is continuously input and Substantially pure
+
+                DETAILED DESCRIPTION                                 water is continuously output.
+
+                                                                        The process of FIG. 1 commences at stage A with the
+
+  The foregoing and other features and advantages of various         addition of a saline solution 12 and heat, Q, to a directional
+                                                                     solvent 14 in a container 16. The directional solvent 14 and
+aspects of the invention(s) will be apparent from the follow
+ing, more-particular description of various concepts and spe 35
+                                                                     saline solution 12 are mixed 11 to produce an emulsion 22, as
+cific embodiments within the broader bounds of the
+                                                                     shown in stage B. With the addition of more heat, Q, water
+                                                                     from the saline solution then dissolves 13 into the directional
+invention(s). Various aspects of the Subject matter introduced
+
+above and discussed in greater detail below may be imple             solvent through stage C; and the concentrated remainder 30 of
+                                                                     the saline solution settles 15 to the bottom of the container 16
+mented in any of numerous ways, as the Subject matter is not
+limited to    any particular    manner of implementation. 40 into stage D.
+
+Examples of specific implementations and applications are               The container 16 is then removed from the heat source and
+
+provided primarily for illustrative purposes.                        the solution of water in the directional solvent is decanted 17
+
+  Unless otherwise defined, terms (including technical and           from the container into a secondary vessel in stage E and left
+
+Scientific terms) used herein have the same meaning as com           to cool to precipitate 19 water from the solution, as shown in
+monly understood by one of ordinary skill in the art to which 45 stage F. The precipitated water settles 21 to the bottom of the
+
+this invention belongs. It will be further understood that           vessel in stage G and is then recovered 23 as substantially
+
+terms, such as those defined in commonly used dictionaries,          pure water from the bottom of the vessel in stage H. As shown,
+are to be interpreted as having a meaning that is consistent         the directional solvent can then be reused 25 as the process is
+
+with their meaning in the context of the relevantart and are not     repeated with additional saline solution.
+to be interpreted in an idealized or overly formal sense unless 50      Revisiting the steps of this process from the beginning in a
+
+expressly so defined herein. For example, if a particular com        more-specific example, starting with FIG. 2 (stage A in FIG.
+
+position is referenced, practical, imperfect realities may           1), a saline solution 12 is added to a container (e.g., a beaker)
+apply; e.g., the potential presence of at least trace impurities     16 filled with a directional solvent 14 at or near room tem
+
+(e.g., at less than 0.1% by weight or Volume) can be under           perature (e.g., 25-35° C.). The saline solution 12 can be
+stood as being within the scope of the description.              55 naturally occurring     for example, in the form of saline water
+
+  Although the terms, first, second, third, etc., may be used        extracted from the sea. The directional solvent 14 can be, for
+
+herein to describe various elements, these elements are not to       example, an edible oil. Such as Soybean oil, palm oil, rapeseed
+
+be limited by these terms. These terms are simply used to            oil, coconut oil or linseed soil, that includes fatty acids. Alter
+distinguish one element from another. Thus, a first element,         natively, the directional solvent can consist essentially of one
+discussed below, could be termed a second element without 60
+                                                                     or more select fatty acids. Suitable fatty acids can include
+departing from the teachings of the exemplary embodiments.           carbon chains of for example, 6 to 13 carbon atoms. Such as
+
+  Spatially   relative terms, such as       “above.”   “upper.”      decanoic acid, which has a carbon chain length of 10 carbon
+
+“beneath.” “below,” “lower,” and the like, may be used herein        atoms. The fatty acid can also be a solid at room temperature
+
+for ease of description to describe the relationship of one          (e.g., at about 30° C. and/or below). Decanoic acid is consid
+                                                                 65 ered substantially insoluble in water (e.g., dissolving in water
+element to another element, as illustrated in the figures. It will
+be understood that the spatially relative terms are intended to      up to only about 40-50 parts per million); and decanoic acid is
+
+encompass different orientations of the apparatus in use or          relatively harmless to humans, as it is naturally found in milk.
+
+                                                          US 8,119,007 B2
+
+                                 5                                                                         6
+
+In the methods for separating water from a saline Solution, a                In large systems, heat recuperation may be used to improve
+
+hydrophilic hydroxide group from the fatty acid may bind to               the system efficiency. For example, heat released in cooling to
+
+water from the saline solution.
+                                                                          precipitate out pure water can be used for heating up the
+  The container 16 with the combined saline solution 12 and               salt-water-in-oil emulsion.
+
+the directional solvent 14 are then mixed to forman emulsion.
+                                                                            One application for these apparatus and methods is in
+As shown in FIG. 3 (stage B in FIG. 1), in a lab-scale setting,
+                                                                          petroleum oil or natural gas production, wherein the direc
+mixing can be carried out on a magnetic stirring plate 20 with
+                                                                          tional Solvent can be used to separate salts and other compo
+a magnetic stirrer 18 dropped into the container 16. The
+                                                                          nents that are insoluble in the directional solvent from, for
+stirring plate 20 magnetically displaces the magnetic stirrer
+                                                                          example, “produced water” (i.e., water that is produced along
+18 in the container 16 to vigorously mix the solvent 14 and 10
+                                                                          with the oil and gas) or “fracking water” (i.e., water from
+saline solution 12 to produce an emulsion 22 of the two
+                                                                          hydraulic fracturing) that is generated, in particular, when
+liquids. Mixing is conducted until the emulsion 22 appears
+                                                                          extracting oil from tar Sands or when extracting natural gas
+cloudy to the eye (e.g., in this embodiment, for about 30
+                                                                          from shale. The fracking water can have a salt concentration
+seconds).
+                                                                          three times as great as that of typical sea water and can
+  The emulsion 22 in the container 16 is exposed a heat 15
+                                                                          include, for example, benzene and heavy metals. And typi
+Source 24 (e.g., in the form of a hot water bath), as shown in
+                                                                          cally, the produced water or fracking water is transported
+FIG. 4 (stage C in FIG. 1), and preheated up to a preheat
+
+                                                                          offsite for treatment and/or containment in above-ground
+temperature of for example, about 75° C. or, in other embodi
+                                                                          pools.
+ments, only to a temperature as low as about 40°C., with the
+
+elevated temperature reflected by the elevated mercury in the                Both reverse osmosis and multi-stage flash exhibit lower
+
+illustrated thermometer 26. Alternatively, the solvent 14 and/            performance in produced or fracking water treatment, where
+
+or saline Solution 12 can be heated before contact or mixing.             a much higher salinity in the produced or fracking water
+
+The heat can be provided, e.g., by waste heat from another                increases energy consumption and causes increased mem
+
+process or from terrestrial heat sources, from the ocean, or              brane fouling. By instead mixing the produced water with the
+                                                                      25
+from simple Solar heating from the Sun. The emulsion 22                   directional solvent, most of the water can be extracted in
+
+remains subjected to the heat Source to maintain the preheat              Substantially pure form using relatively low energy and heat
+
+temperature (e.g., for a day) to allow water from the saline              inputs and at a reasonable cost, leaving a much more concen
+
+solution droplets in the emulsion 22 to dissolve into the direc           trated and lower Volume waste product and allowing the
+tional Solvent.
+                                                                          extracted water to be reused in the oil extraction process,
+  The solution 28 of the solvent with the dissolved water 30
+                                                                          thereby offering substantial environmental benefits in terms
+
+rises to the top of the container 16 and appears clear to the eye,        of waste containment, lower water demands, less environ
+
+while the concentrated remainder 30 of the saline solution                mental pollution and greater efficiency.
+
+separates to the bottom of the container 16, as shown in FIG.
+
+5 (stage D in FIG. 1).                                                                            Exemplification 1
+
+  The container 16 is then removed from the heat source 24 35
+
+and the solution 28 including the solvent and the dissolved                           Materials, Methods, and Observations
+
+water is decanted from the container 16 into secondary ves
+
+sels 32 (e.g., in the form of conical tubes), as shown in FIG. 6             In a first experiment, soybean oil was used as the direc
+
+(stage E in FIG. 1), and left to cool (e.g., in ambient air) back         tional solvent. Soybean oil has a water saturation limit of
+to room temperature, as shown in FIG. 7 (stage F in FIG. 1). 40
+                                                                          0.3% by volume at 25°C., and this saturation limit is expected
+
+As the solution 28 cools, the solution 28 turns cloudy, indi              to nearly double at 60° C. Soybean oil is inexpensive and
+
+cating the precipitation of Small droplets of water to form an            readily available.
+
+emulsion 34.
+                                                                            An aqueous solution of sodium chloride was prepared to
+  Optionally, to expedite separation of the precipitated water            simulate sea water. The salt content of this solution was
+
+                                                                      45
+and separation of the water from the solvent, the emulsion 34             measured using a Horiba Salt Meter and was found to be
+                                                                          3.367%0.1.15%.
+of the precipitated water and solvent, while held in the tube 32
+in a stand 33, can be subject to dielectrophoresis, as shown in             About 6 ml of this salt solution were added to about 300 ml
+
+FIG. 8 (stage G in FIG. 1). As shown, a power supply 40 is                of soybean oil and mixed vigorously in a container on a
+
+coupled via conductive wires 38 to a pair of electrodes 35 and            stirring plate to produce an emulsion of Salt Solution in oil.
+
+36 positioned at the bottom and top of the vessel 32. The 50 The mixture was stirred for about 30 seconds until the con
+
+power Supply 40 produces a potential difference across the                tents of the container appeared cloudy to the eye.
+
+electrodes 35 and 36, wherein the non-uniformity of the elec                This emulsion container was then placed in a hot water bath
+
+trode shape (e.g., a flat plate at one end and a needle at the            preheated to 75° C. The emulsion was left in the hot water
+
+other end) produces a non-uniform electric field that acts on             bath for 24 hours (this incubation period may readily be
+
+the water droplets to separate them from the solvent. Conse 55 decreased or increased to optimize processing speed or out
+
+quently, Substantially pure water 42, which has a greater                 put) to allow some water from the emulsion droplets to dis
+
+                                                                          solve into the oil. This directional dissolution of water into the
+density than the solvent, is collected at the bottom of the
+vessel 32 and removed via a hole in the bottom of the vessel              oil is expected to render the remaining droplets highly con
+
+and collected in a water reservoir 44 (in this embodiment, in             centrated with salt, and these droplets are expected to separate
+
+                                                                      60 undergravity to the bottom of a container.
+the form of a beaker), as shown in FIG. 9 (stage H in FIG. 1).
+
+  The substantially pure water 42 can have a weight-to                      After 24 hours of incubation, the emulsion container was
+
+weight salt content of, e.g., less than 1.5%, less than 0.14%, or         taken out of the hot water bath. As expected, a significant
+
+less than 0.05%. Optionally, an additional desalination can be            amount of the salt solution had separated to the bottom of the
+
+employed after the above-described water-separation meth                  container, and the oil above appeared clear to the eye. This
+
+ods to reach a higher level of water purity. For example, a 65 change from cloudy to clear indicates that the emulsion drop
+
+second stage of desalination can be in the form of reverse                lets either dissolved, or separated to the bottom of the con
+
+osmosis or flash distillation.                                            tainer.
+
+                                                                US 8,119,007 B2
+
+                                     7                                                                                 8
+
+   The oil above the separated salt solution was decanted into                    water solution 28 from the highly concentrated remainder of
+
+six different 50 ml conical tubes and left to cool in air at room
+                                                                                  the saline solution 30, as shown in FIG. 11.
+
+temperature. As expected, after several hours of cooling                             Thereafter, the phase containing decanoic acid and dis
+
+down, the oil appeared to turn cloudy again, indicating the                       solved water solution 28 was transferred to conical tubes 32
+
+precipitation of small droplets of water.                                         placed in a water bath 48, as shown in FIG. 12, where the
+
+   To expedite the process of separation of this precipitated                     contents were allowed to cool and stand for several hours
+
+water and its separation from oil, the emulsions were Sub
+                                                                                  before final separation of substantially pure water. Next, as
+jected to dielectrophoresis. In the dielectrophoresis process, a
+                                                                                  shown in FIG. 13, heating was provided via a resistive heating
+
+non-uniform electric field was used to separate particulates
+                                                                                  coil 46 during dielectrophoresis to keep the decanoic acid
+                                                                              10
+(here, water droplets) from a host fluid (here, oil). Specifi
+                                                                                  above 30° C. to prevent solidification. Finally, the substan
+cally, the mixture was subjected to an electric field of about 2
+                                                                                  tially pure water 42, which has a greater density than the
+kV/cm for about 5 minutes. Significant separation of water
+                                                                                  decanoic acid, is collected at the bottom of the vessel 32 and
+from oil was observed. This separated and seemingly desali
+                                                                                  removed via a hole in the bottom of the vessel 32 and col
+nated water was removed by a hole in the bottom of the
+                                                                                  lected in a water reservoir 44, as shown in FIG.9. This second
+conical tubes. About 1.5 ml of water was recovered.                           15
+
+                                                                                  experiment included experimental runs in which emulsion
+   The recovered water was also tested using the Horiba Salt
+                                                                                  was heated to temperatures of 40, 45, 50, 55, 60, 65, 70, 75,
+Meter and        the   final   salt   content     was found to          be
+
+                                                                                  and 80° C. Starting with an initial salt content of 3.5% weight
+O5833%O.O68.1%.
+
+   Discussion:                                                                    in weight (w/w), the desalinated water contained between
+
+                                                                                  0.06% and 0.11% salt with a yield between 0.4% w/w and 2%
+   As expected, the salt content of the initial Salt solution was
+
+significantly reduced using the demonstrated process.                             w/w of desalinated water from the emulsion (whereinyield is
+
+   Even though the final Salt concentration was significantly                     the weight of water recovered divided by the unit weight of
+
+less than the initial concentration, it is not at drinking stan                   Solvent used), depending on the top operating temperature.
+
+dards of 0.05%. The remaining salt in the recovered water is                      Thus, not only is this solvent considerably more efficient
+                                                                             25
+attributed to the possibility that not all the undissolved water                  (than Soybean oil, as used in the first experiment), the salt
+
+that contained salt was separated before decantation and                          removal is also much more effective with decanoic acid. The
+
+eventually mixed with the pure water. The salt content can be                     salinity of the recovered water is in the range of agricultural
+
+reduced by subjecting the mixture to dielectrophoresis before
+                                                                                  and drinking water standards. FIG. 14 Summarizes the results,
+cooling to enhance the separation of micro-droplets of emul
+                                                                                  wherein the yields (circles) 49 and recovered water salinities
+                                                                             30
+sified highly salty water and thus reduce further the final salt
+                                                                                  (triangles) 50 from different experimental runs are plotted.
+
+concentration of the recovered water. Alternatively, even with
+                                                                                  Also plotted are experimental yields (squares) 52 when pure
+such a salt content, this process can be used as a first (pre
+                                                                                  water was dissolved into decanoic acid. The dashed line 54
+
+treatment) stage of desalination, in combination with, for
+                                                                                  reflects calculated yield from solubility data from C. Hoerr, et
+example, the use of membrane-based water-separation tech
+                                                                                  al., “The Effect of Water on Solidification Points of Fatty
+                                                                             35
+nology in a Subsequent second stage. In this context, this
+                                                                                  Acids.” Journal of the American Oil Chemists' Society, Vol.
+first-stage desalination process reduces the energy and cost
+                                                                                  19, 126-128 (1942). Finally, the EPA salinity limit is shown as
+needed for producing high-purity water in the second-stage
+                                                                                  the dot-dash line 56 at the bottom of the chart, with the WHO
+process.
+                                                                                  salinity plotted as a second dot-dash line 58 just above it.
+   Another area for improvement was the small volume of
+                                                                             40      Additionally, another benefit of using decanoic acid as a
+pure water that was recovered; the recovered pure water was
+
+                                                                                  solvent is that decanoic acid is a solid below 30°C., and thus
+only about 0.5% of the volume of oil used. This limited
+
+recovery could make the process energy inefficient as well as                     if any solvent is left behind in the recovered water as an
+
+                                                                                  impurity, it may be easily removed by cooling the mixture
+size inefficient. To address this concern, other directional
+
+Solvents, such as decanoic acid, that are capable of dissolving                   below 30° C. and separating the water from the solid impu
+
+                                                                             45 rities.
+larger amounts of water can be used.
+
+   Despite these areas that may be targeted for improvement,                         Exergy consumption was calculated for an industrial
+
+the results of this experiment were viewed as being extremely                     desalination process using decanoic acid as the directional
+
+promising; and it was believed that this method with the                          solvent and is summarized in FIG. 15, where exergy con
+
+contemplated modifications could yield pure water while still                     sumption from experimental results (circles) 60 at the preheat
+
+                                                                             50
+maintaining energy and size efficiencies.                                         temperatures of 40, 45,50, 55,60, 65, C., 70° C., 75, and 80°
+
+                                                                                  C., are compared with literature values for exergy consump
+
+                          Exemplification 2                                       tion of reverse osmosis (hollow triangles) 62 and multi-stage
+
+                                                                                  flash (diamonds) 64. These plots of exergy consumption rep
+
+   In an attempt to discover a more efficient process, a second                   resent the maximum amount of electric work equivalent used
+
+                                                                             55
+experiment was conducted, wherein the above-described                             to remove the salt from seawater. Also depicted is the actual
+
+experiments were repeated using decanoic acid as the solvent.                     Source temperature exergy consumption of reverse osmosis
+
+Decanoic acid dissolves about 3.4% water (i.e., such that the                     (filled triangles) 66 given that the electricity is derived from a
+
+                                                                                  power plant at high temperatures. To extrapolate experimen
+solution includes about 3.4% dissolved water) at 33°C. and
+
+about 5.1% water at 62°C. Pure decanoic acid is a solid below                     tal results to numbers for a continuous industrial process, a
+
+30° C.                                                                       60 heat exchanger efficiency of 80% was assumed. The energy to
+
+   The decanoic acid was initially heated slightly (to about                      work conversion for the proposed process was done at Carnot
+
+30°C.) to melt it before the saline solution was added, and the                   efficiency, which is the theoretical maximum achievable
+
+stirring plate 20 was heated to heat the mixture (as shown by                     using aheat engine. In reality, no heat engine is effective at the
+
+thermometer 26 reflecting an elevated temperature) when                           low operating temperatures used here, and the actual electric
+
+forming the emulsion 22, as shown in FIG. 10. After stirring, 65 work equivalents would be much lower than those calculated.
+
+the emulsion was allowed to stand on the heating/stirring                         The dashed line 68 again is based on exergy consumption
+
+plate 20 to allow for separation of the solvent and dissolved                     calculated from the solubility data from C. Hoerr, et al., “The
+
+                                                          US 8,119,007 B2
+
+
+                                                                                                           10
+
+Effect of Water on Solidification Points of Fatty Acids.” Jour                  precipitated, wherein the water is precipitated with a salt
+
+nal of the American Oil Chemists' Society, Vol. 19, 126-128                     concentration Substantially less than the initial salt con
+
+                                                                                centration of the saline solution, and wherein the con
+(1942).
+                                                                                centration of water that dissolves in the directional sol
+   In describing embodiments of the invention, specific ter
+
+minology is used for the sake of clarity. For the purpose of 5                  vent is at least 10 times greater than the concentration of
+
+description, specific terms are intended to at least include                    the directional solvent in the precipitated water; and
+
+                                                                             removing the precipitated water from the directional sol
+technical and functional equivalents that operate in a similar
+                                                                                Vent.
+manner to accomplish a similar result. Additionally, in some
+
+instances where a particular embodiment of the invention                     2. The method of claim 1, wherein the fatty acid includes a
+
+includes a plurality of system elements or method steps, those             carbon chain with a length from 6 to 13 carbon atoms.
+                                                                       10
+elements or steps may be replaced with a single element or                   3. The method of claim 1, wherein the directional solventis
+
+                                                                           a solid attemperatures of 30° C. and below.
+step; likewise, a single element or step may be replaced with
+
+a plurality of elements or steps that serve the same purpose.                4. The method of claim 1, further comprising mixing the
+
+Further, where parameters for various properties are specified             directional solvent and the saline solution to produce the
+
+                                                                           emulsion before heating the directional Solvent and saline
+herein for embodiments of the invention, those parameters
+                                                                       15
+                                                                           Solution.
+can be adjusted up or down by 1/100", /so", /20", /10", /s',
+
+                                                                             5. The method of claim 1, further comprising mixing the
+'4", /2, 34", etc. (or up by a factor of 2, 5, 10, etc.), or by
+
+rounded-off approximations thereof, unless otherwise speci                 directional solvent and the saline solution to produce the
+
+fied. Moreover, while this invention has been shown and                    emulsion after heating the directional solvent.
+
+                                                                              6. The method of claim 1, further comprising using dielec
+described with references to particular embodiments thereof,
+
+those skilled in the art will understand that various substitu            trophoresis to separate the precipitated water from the direc
+
+                                                                          tional Solvent.
+tions and alterations in form and details may be made therein
+
+without departing from the scope of the invention. Further                   7. The method of claim 1, wherein the directional solventis
+
+                                                                          heated usingenergy from a mid-temperature heat Source of no
+still, other aspects, functions and advantages are also within
+
+                                                                           greater than 75° C.
+the scope of the invention; and all embodiments of the inven
+
+tion need not necessarily achieve all of the advantages or 25                8. The method of claim 1, wherein the directional solventis
+
+                                                                          heated using energy from a low-temperature heat source of no
+possess all of the characteristics described above. Addition
+
+                                                                           greater than 40°C.
+ally, steps, elements and features discussed herein in connec
+
+tion with one embodiment can likewise be used in conjunc                     9. The method of claim 1, wherein the directional solvent
+
+                                                                           and the saline Solution are heated using heat from another
+tion with other embodiments. The contents of references,
+
+including reference texts, journal articles, patents, patent               process or using terrestrial or Solar heat.
+                                                                      30
+applications, etc., cited throughout the text are hereby incor                10. The method of claim 1, wherein the extracted precipi
+
+porated by reference in their entirety; and appropriate com               tated water has a weight-to-weight salt content of less than
+
+                                                                           1.5%.
+ponents, steps, and characterizations from these references
+
+optionally may or may not be included in embodiments of this                  11. The method of claim 1, wherein the extracted precipi
+
+                                                                          tated water has a weight-to-weight salt content of less than
+invention. Still further, the components and steps identified in
+                                                                      35
+                                                                           O.14%
+the Background section are integral to this disclosure and can
+
+be used in conjunction with or Substituted for components                     12. The method of claim 1, wherein the extracted precipi
+
+                                                                          tated water has a weight-to-weight salt content of less than
+and steps described elsewhere in the disclosure within the
+                                                                           O.05%.
+Scope of the invention. In method claims, where stages are
+
+recited in a particular order—with or without sequenced pref                  13. The method of claim 1, wherein separation of the water
+
+                                                                      40 from the saline solution using the directional Solvent is a first
+acing characters added for ease of reference—the stages are
+
+                                                                           stage in a multi-stage desalination process, the method further
+not to be interpreted as being temporally limited to the order
+
+                                                                           comprising Subjecting the precipitated water, after extraction,
+in which they are recited unless otherwise specified or
+
+implied by the terms and phrasing.                                        to a second stage of desalination to reach a higher level of
+
+                                                                           purity.
+   What is claimed is:
+                                                                      45      14. The method of claim 13, wherein the second stage of
+   1. A method for separating water from a saline Solution
+                                                                           desalination includes reverse osmosis or flash distillation.
+
+using a directional Solvent, the method comprising:
+                                                                              15. The method of claim 1, further comprising reusing the
+   providing a directional solvent comprising a fatty acid and
+                                                                           directional Solvent to repeat the method of separating water
+     providing a saline Solution comprising water and at least
+                                                                           from saline Solution.
+
+     one salt at an initial salt concentration;
+                                                                             16. The method of claim 1, wherein the water from the
+                                                                      50
+   making an emulsion of the saline solution in the directional
+                                                                           saline solution dissolves into the directional Solvent at a con
+
+     Solvent in liquid form;
+                                                                           centration of at least about 1 volume-% of the directional
+
+  heating the directional solvent before or after contact with
+                                                                           solvent.
+
+     the saline Solution to produce a first phase that includes
+                                                                              17. The method of claim 1, wherein the water is precipi
+     the directional solvent and a concentration of water from
+                                                                          tated from the directional solventata volume of at least about
+
+     the saline solution dissolved in the directional solvent, 55 0.5% of the volume of the directional solvent.
+
+     and a second phase that includes a highly concentrated
+                                                                             18. The method of claim 1, wherein the salt concentration
+     remainder of the Saline solution;
+                                                                           in the precipitated water is less than half of the initial salt
+   allowing the first phase to separate from the second phase;
+                                                                           concentration.
+
+   extracting the first phase including the directional Solvent
+                                                                             19. The method of claim 1, wherein the salt concentration
+     and the dissolved water from the highly concentrated
+                                                                       60 in the precipitated water is less than a fifth of the initial salt
+     remainder of the saline solution or extracting the highly
+                                                                           concentration.
+     concentrated remainder of the saline solution from the
+                                                                             20. The method of claim 1, wherein the water is precipi
+     first phase;
+                                                                          tated with a directional-solvent content of 0 to about 0.3
+
+   cooling the first phase after extraction to precipitate the
+                                                                           Volume 96.
+
+     water from the directional solvent, wherein the direc
+
+     tional Solvent is maintained in liquid form as the water is
+

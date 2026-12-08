@@ -1,0 +1,749 @@
+
+UNIVERSIDAD NACIONAL DEL CALLAO
+FACULTAD DE INGENIERIA QUÍMICA
+ESCUELA PROFESIONAL DE INGENIERIA QUÍMICA
+
+
+
+PROYECTO DE TESIS
+“FORMULACIÓN DE ABONO A BASE DE ALGAS Y RESIDUOS MARINOS DE PUCUSANA PARA AUMENTAR LA TALLA DE LAS RAICES DE LA PLANTA DE TOMATE”
+PARA OBTAR EL TÍTULO PROFESIONAL DE:
+INGENIERO QUÍMICO
+JUAN CARLOS LARA PECHO
+ANDY ALBERTO TORRES ANAYA
+JOHAN ALEXIS VARGAS ARTEAGA
+
+CALLAO, JULIO, 2014
+PERÚ
+INDICE
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+INTRODUCCIÓN
+
+En el distrito Limeño de Pucusana, los residuos marinos provenientes de la actividad pesquera  generalmente se depositan al aire libre provocando malos olores, producidos por el desprendimiento de gases, además facilitan el desarrollo de insectos (zancudos, moscas, cucarachas) que provocan diferentes enfermedades, contaminan el ambiente y deterioran el paisaje. 
+Las algas presentes en la bahía de Pucusana actualmente presentan problemas de superpoblación teniendo estas como destino final su desprendimiento y posterior desecho hacia basureros.
+Tomando como base lo anterior, se puede concluir que, cada día se hace más necesario buscar  alternativas para  el aprovechamiento de los  desechos sólidos,  ya  que éstos  contribuyen con el deterioro del medio ambiente, así como también, representan una fuente disponible de una gran  cantidad  de  materia  prima  con  un  alto  potencial  para  reutilizarse  con  beneficios  para  la sociedad.
+Las algas y sus derivados mejoran el suelo y vigorizan las plantas, incrementando los rendimientos y la calidad de las cosechas, por lo que en la medida que esta práctica se extienda irá sustituyendo el uso de los productos químicos de síntesis por orgánicos, favoreciendo así una agricultura sostenible. 
+Los restos de pescado que se reciclan para su reutilización como fertilizante son muy ricos en Fósforo y también Nitrógeno los cuales son completamente asimilados por las raíces de las plantas, al ser sus componentes  totalmente naturales. Enriquecen las hortalizas y las frutas en azúcares y vitaminas, aumentando su sabor y calidad sin ningún aditivo químico.
+La técnica de compostaje permite tratar de una manera racional los residuos orgánicos y conservar los nutrientes que se encuentran en estos residuos, para luego utilizarlos en la agricultura. Consiste en la descomposición biológica, en condiciones controladas aerobias y termófilas para poder obtener un compost maduro en el tiempo requerido a través del uso de los residuos orgánicos.
+El  producto  del  compostaje,  el  abono  orgánico,  representa  una  opción  alternativa  a  la  quema, y por consiguiente, a la emisión de contaminantes atmosféricos y a la pérdida de materia orgánica para los suelos.  A su vez, esta opción, implica una disminución drástica de la cantidad  de  materia  orgánica  en  los  rellenos  sanitarios,  fuente  de  generación  de  olores,  atracción  de  vectores  de enfermedades (como insectos y roedores) y producción de gases.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+PLANTEAMIENTO DEL PROBLEMA
+
+Determinación del problema
+El mar provee de una gran cantidad de recursos, uno de los cuales lo constituyen las algas que, arrastradas por las mareas y la acción del viento, arriban a las costas. 
+Las algas han sido empleadas durante siglos como abono natural en numerosas regiones costeras de todo el mundo (Zemke-White &Ohno, 1999; McHugh, 2003), debido a su capacidad fertilizante, a la mejora que producen en la estructura del suelo y al aporte de micronutrientes y activadores del crecimiento.
+Al igual que las algas, en las zonas de costa, los restos de pescado también han sido utilizados tradicionalmente como abono, dada su riqueza en elementos nutritivos (nitrógeno y fósforo, fundamentalmente) y su rápida descomposición.
+El pescado tiene un 20% o 25% de carne comestible y, el resto, entre un 75% a 80%, es material residual recuperable, como cabezas, vísceras, huesos, piel y escamas. Algunos de estos restos se utilizan en productos como harina de pescado o fertilizantes. Sin embargo, la mayoría se desecha, lo que produce, por un lado, contaminación ambiental y, por otro, la pérdida de subproductos que proporcionen un valor agregado al producto.
+El 40 % de los suelos de la costa peruana sufren el problema de la salinización, la salinidad afecta de diversas maneras a las plantas de tomate. La mayoría de los efectos son adversos. 
+El efecto de las sales en las raíces de las plantas de tomate siempre resulta en un menor crecimiento de estos órganos, hecho que puede afectar el crecimiento general de la planta al reducirse el volumen de suelo que pueden explorar sus raíces (Almasoum, 2000).
+Para atenuar el efecto adverso de las sales en el rendimiento del cultivo del tomate existe una serie de prácticas agronómicas posibles de implementar, una de ellas es aplicación de fertilizantes.
+Por otro lado hoy en día la utilización indiscriminada de fertilizantes químicos está causando graves daños sobre el medio ambiente y su entorno, presentándose efectos negativos en el hombre y los animales. Para minimizar el problema una alternativa viable es utilizar la agricultura orgánica como medio de producción, lo que reduciría notablemente el impacto ambiental producido por los productos químicos agropecuarios.
+Por tanto es necesario considerar nuevas tecnologías que contemplen el aprovechamiento de los residuos. Es el caso del compostaje, biotecnología que permite tratar de una manera racional los residuos orgánicos y conservar los nutrientes que se encuentran en estos residuos para la obtención de abonos orgánicos.
+En el distrito Limeño de Pucusana, los residuos marinos provenientes de la actividad pesquera  generalmente se depositan al aire libre provocando malos olores, producidos por el desprendimiento de gases, además facilitan el desarrollo de insectos que provocan diferentes enfermedades, contaminan el ambiente y deterioran el paisaje. Por estas razones se ha buscado por mucho tiempo la forma de degradarlos adecuadamente.
+De igual manera las algas rojas presentes en la bahía de Pucusana actualmente presentan problemas de superpoblación teniendo estas como destino final su desprendimiento y posterior desecho hacia basureros.
+Por lo expuesto anteriormente existe la necesidad de formular un abono a base de algas rojas y residuos marinos para aumentar la talla de las raíces de la planta del tomate.
+		
+
+
+
+
+
+Formulación de problemas
+Problema general
+¿Cuál debe ser la formulación del abono a base de algas rojas y residuos marinos para aumentar la talla de las raíces de la planta de tomate?
+Problemas específicos
+¿Cuál es la composición en nutrientes de las algas rojas necesarios para aumentar la talla de las raíces de la planta de tomate?
+¿Cuál es la composición en nutrientes de los residuos marinos necesarios para aumentar la talla de las raíces de la planta de tomate?
+¿Qué parámetros fisicoquímicos se deben considerar para obtener la formulación del abono a base de algas rojas y residuos marinos?
+Objetivos de la investigación
+Objetivo General
+Formular un abono a base de algas rojas y residuos marinos para aumentar la talla de las raíces de la planta de tomate.
+Objetivos Específicos
+Identificar la composición en nutrientes en las algas rojas presentes en la bahía de Pucusana necesarios para aumentar la talla de las raíces de la planta de tomate.
+Identificar la composición en nutrientes en los residuos marinos presentes en la bahía de Pucusana necesarios para aumentar la talla de las raíces de la planta de tomate.
+Identificar los parámetros fisicoquímicos que deben ser considerados para obtener la formulación del abono a base de algas rojas y residuos marinos.
+
+
+
+
+
+Justificación
+La investigación concluida servirá como:
+Un aporte socio-económico  (oportunidad de negocio) de los pobladores del distrito de Pucusana que muy a menudo desechan sus restos marinos a los rellenos sanitarios.
+Técnica para reducir el impacto ambiental negativo (malos olores, gases y deterioro del paisaje) que los residuos de pesado generan.
+Patrón de valiosa referencia para elaborar en un futuro abonos orgánicos compuestos de algas y residuos de pescado.
+Documento guía para la gestión de residuos sólidos de municipios que poseen puertos artesanales.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+MARCO TEÓRICO
+
+Antecedentes del Estudio
+Santos Ordoñez,  Adriana P.  (2007) realizo la “Evaluación de biofertilizantes foliares en el cultivo de arroz orgánico variedad F-50 en la zona de Daule, provincia de Guayas”. Siendo el cultivo de arroz de gran importancia en el consumo de la sociedad es necesario que este sea sostenible, esto se logra mediante la producción de cultivos de arroz orgánico, utilizando abonos y fertilizantes orgánicos libres de químicos. Para lograr un manejo del cultivo de arroz tenemos que tener en cuenta que el suelo sea limpio. Asimismo continuar con la ayuda de bioles o bioestimulantes foliares que nutran a la planta lo necesario para su desarrollo. Y convertir  de esta manera en un producto rentable y sobre todo importante para el consumo nacional  (Ecuador).
+
+Lovo Miranda, Wendy  C. (2008) realizo “Estudio de Factibilidad Técnica Financiera para la Instalación de una Planta Procesadora de Abono Orgánico, a partir de Basura Vegetal”. En El Salvador, la generación de basura constituye uno de los principales problemas, especialmente las basuras orgánicas, provenientes en su mayoría de los mercados municipales, viviendas domiciliarias e industria. Es importante conocer la aceptación del abono en zonas agrícolas, donde el consumo de abonos es mucho mayor que en zonas urbanas, por lo cual se ampliará la investigación a ciertos sectores del país donde se localizan grandes cooperativas que en conjunto representan un mercado potencial para comercializar el abono orgánico.
+El proceso de transformación se analizó desde la recolección de la basura vegetal, pasando por todos los procesos, hasta el momento de obtención del abono orgánico, utilizado mayormente en el sector agrícola. El estudio de factibilidad desarrollado comprende las siguientes etapas: Estudio de mercado, estudio técnico, estudio y evaluación financiera para la planta procesadora de abono orgánico, a partir de basura vegetal.
+El producto del compostaje, el abono orgánico, representa una opción alternativa a la quema, principalmente de residuos agrícolas y forestales y por consiguiente, a la emisión de contaminantes atmosféricos y a la pérdida de materia orgánica para los suelos. A su vez, esta opción, implica una disminución drástica de la cantidad de materia orgánica en los rellenos sanitarios, fuente de generación de olores, atracción de vectores de enfermedades (como insectos y roedores) y producción de gases.
+
+Regalado Yépez, Diego Andrés (2009) realizo el “Estudio de la Generación de Biogás y Fertilizante Orgánico Utilizando Desechos Orgánicos”. Este estudio de generación de biogás y fertilizante orgánico utilizando desechos orgánicos utiliza la tecnología de la descomposición anaeróbica de compuestos orgánicos a baja concentración en el tratamiento de desechos orgánicos sólidos generados en el sector agrícola. Para realizar este tratamiento se diluye los desechos orgánicos en agua y se opera el reactor en fase líquida bajo condiciones anaeróbicas. En la primera parte del estudio se analiza los parámetros de control en un reactor automático de escala laboratorio. Este reactor se opera por el lapso de cuatro meses con el fin de describir el comportamiento de un reactor anaeróbico convencional en sus fases de llenado, arranque, estabilización y optimización. En la segunda parte del estudio se compara la capacidad de generación de biogás y la capacidad de estabilización de desechos orgánicos, en reactores tipo botellón, para diferentes mezclas de desechos.
+
+Ramírez Castro Gloria (2011)  realizo “Abono orgánico a base del alga Ulva lactuca de la playa de Ballenita para cultivos de ají Capsicumsp. Y pimiento Capsicum annum sp. Esta investigación se enfoca en el estudio y análisis de los parámetros que contribuyen al desarrollo y producción de las plantas de ají y pimiento, durante el proceso de cultivo con el abono orgánico del alga Ulva lactuca. El cultivo de plantas trata de la siembra y cuidados, destinados a la fructificación y desarrollo de las mismas, para esto se siguió una serie de pasos:
+Elaboración del biofertilizante a base del alga Ulva lactuca. Preparación del suelo, franco arenoso, la misma que fue colocada en fundas de sembrar; la tierra tiene que estar suelta y aireada, y permita a las raíces de las nuevas plantas desarrollarse sin dificultades y culminar con la cosecha de frutos. Durante la siembra no se utilizó fertilizantes químicos, para este cultivo se empleó el abono natural orgánico o compost del alga Ulva lactuca, cuando las plantas tuvieron una edad adecuada. Adicionalmente, podemos mencionar que los resultados obtenido no fueron los esperados debido a varios factores físico como; clima y suelo; Químicos como líquido, salinidad y pH así, también los biológicos como; bacterias, virus, parásitos y toxinas que intervinieron directa e indirectamente en el cultivo de ají (Capsicumsp.) y pimiento (Capsicum annum sp.) durante su siembra y desarrollo.
+
+Benito Canales López, Benito (2005) realizo “Enzimas-Algas: Posibilidades de su Uso para Estimular la  Producción Agrícola y Mejorar los Suelos”.De los estudios hechos en la Universidad Autónoma Agraria Antonio Narro, y de las pruebas de campo llevadas a cabo con agricultores cooperantes, se reporta que se han alcanzado rendimientos extras de 1 a 3 t ha-1 de maíz, trigo y arroz, los básicos más importantes, cuando se les ha aplicado de 1 a 3 L de que es un extracto de algas marinas hecho en México. México cuenta con extensos litorales con plataforma marina donde proliferan las algas, aun no se ha cuantificado esta producción, pero al juzgar por las  cantidades súper industriales que el mar arroja a las playas y que ahí se pudren es muy probable que, al utilizarlas, haya algas suficientes como materia prima para tratar los 12 millones de hectáreas de tierra que México tiene de riego y buen temporal. De organizarnos para llevar a cabo esta  práctica es factible, desde el punto de vista agronómico, que al aplicar la técnica propuesta y con la misma superficie ya en cultivo, México deje de importar básicos al incrementar rendimientos a bajo costo y además mejorar o rehabilitar los suelos como subproducto.
+
+
+
+
+
+
+Marco Teórico
+Capacidad fertilizante de las algas rojas
+
+El mar provee de una gran cantidad de recursos, uno de los cuales lo constituyen las algas que, arrastradas por las mareas y la acción del viento, arriban a las costas. Al conjunto de algas depositadas en las playas se les denomina "arribazón" o "arribazones". Las algas han sido clasificadas de acuerdo a su filogenia (Figura2.2). También han sido empleadas durante siglos como abono natural en numerosas regiones costeras de todo el mundo, debido a su capacidad fertilizante, a la mejora que producen en la estructura del suelo y al aporte de micronutrientes y activadores del crecimiento. 
+Las algas rojas (véase figura 2.1) presentan un elevado contenido en carbonatos, y se usan además de como acondicionadores de suelo, para corregir el pH en suelos ácidos, aportando a su vez, numerosos elementos traza.
+Las algas y sus derivados mejoran el suelo y vigorizan las plantas, incrementando los rendimientos y la calidad de las cosechas, por lo que en la medida que esta práctica se extienda irá sustituyendo el uso de los productos químicos de síntesis por orgánicos, favoreciendo así una agricultura sostenible.
+Figura 2.1
+Alga roja
+
+Fuente: Infoagro.com
+Figura 2.2
+
+FILOGENIA DE LAS ALGAS
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+FUENTE: AGROPERU.COM
+Capacidad fertilizante de los residuos marinos
+
+En las zonas de costa, los restos de pescado también han sido utilizados tradicionalmente como abono, dada su riqueza en elementos nutritivos (nitrógeno y fósforo, fundamentalmente) y su rápida descomposición. Hoy en día, existen en el mercado distintos fertilizantes cuya materia prima son harinas de pescado, productos autorizados con carácter excepcional para ser utilizados en agricultura ecológica.
+Los restos de pescado que se reciclan para su reutilización como fertilizante son muy ricos en Fósforo y también Nitrógeno los cuales son completamente asimilados por las raíces de las plantas, al ser sus componentes  totalmente naturales. Enriquecen las hortalizas y las frutas en azúcares y vitaminas, aumentando su sabor y calidad sin ningún aditivo químico.
+Valor Económico de las Algas y Los Residuos Marinos
+El valor que tienen las algas en la parte económica es muy diverso: agrícolas, industriales, terapéuticos, y, principalmente, alimenticios. En el norte de Europa se recolectan muchas especies para utilizarlas como abonos y para extraer los productos minerales que contienen. Algunos tipos (goomen) se utilizan en la confección de colchones, y también en preparados industriales, culinarios, cosméticos o farmacéuticos. 
+Las propiedades que poseen ciertas algas de aumentar el volumen en el agua se ha utilizado en cirugía. En Japón forman parte de algunos platos (kanten). Algunas algas (agar-agar) intervienen en la preparación de sustancias gelatinosas utilizadas para el cultivo de bacterias y hongos, como agentes gelificantes para postres y confituras, como ingredientes en cosmética, dentífricos, etc. De algas marinas se extrae yodo y la combustión de algas origina cenizas ricas en minerales para fertilizar los suelos.
+Por lo general, todas estas especies se pueden ver a lo largo de las orillas rocosas de los mares septentrionales durante la bajamar. Las algas marinas se diferencian de las plantas superiores porque carecen de tallos, hojas, raíces y sistemas vasculares verdaderos. En lugar de esto, se anclan a objetos sólidos mediante un órgano llamado hapterio o háptero y absorben los nutrientes directamente del agua, fabricando su alimento a través de la fotosíntesis. 
+Los pigmentos de las algas pardas y rojas enmascaran la clorofila, el pigmento fotosintético predominante de color verde. Es probable que los primeros colaboren en el metabolismo fotosintético absorbiendo y transfiriendo la energía de la luz a la clorofila.
+Las algas marinas son un recurso alimentario de importancia económica, sobre todo en Japón, donde se llama nori. Éste se obtiene de un alga roja cultivada en los tamices de bambú sumergidos en los estuarios. El agar, que también procede de un alga roja, se consume en Asia como un manjar y se usa como medio de cultivo para los microorganismos en el laboratorio. Sin embargo, las algas rojas no tienen otro valor nutritivo para los seres humanos que su reducido contenido en proteínas, vitaminas y minerales (en especial yodo). 
+Las algas pardas se utilizan como fertilizante y como un ingrediente del alimento del ganado. 
+El ácido algínico encontrado en las laminarias (genero de alga parda) tiene muchos usos industriales. Puede prepararse como una fibra parecida a la seda o como un material plástico, insoluble en agua, utilizado para fabricar películas, geles, gomas y linóleo. También puede utilizarse como un coloide en la fabricación de cosméticos, pinturas y lacas para los automóviles. Los derivados orgánicos de los alginatos se usan como resinas de los alimentos en la elaboración de helados, pudines y quesos tratados.
+En el caso de la industria pesquera, los científicos explican que el pescado tiene un 20% o 25% de carne comestible y, el resto, entre un 75% a 80%, es material residual recuperable, como cabezas, vísceras, huesos, piel y escamas. Algunos de estos restos se utilizan en productos como harina de pescado o fertilizantes.
+Estos restos normalmente son recogidos por gestores de residuos que los destinan fundamentalmente a la fabricación de harinas de pescado. Otros aprovechamientos que permiten valorizarlos es extraer de ellos las partes con valor comercial. Por ejemplo, pueden ser utilizados para elaborar gelatinas y patés, cebos artificiales para palangres automáticos o para aprovechar sus proteínas o aceites. Pero, debido al -incremento en el coste de estos procesos, las empresas que generan estos residuos buscan alternativas para la valorización de sus residuos, y técnicas de tratamiento menos costosas.
+En la figura 2.3 mostramos la distribución geográfica de algunos tipos de algas que contienen sustancias aprovechables que pueden tener destino de abono tranquilamente, previo estudio.
+Figura 2.3
+Distribución Geográfica de algunos tipos de algas que contienen sustancias aprovechables
+
+
+Fuente:biogeografialgas.blogspot.com
+
+
+
+
+Las algas y los residuos marinos en el litoral peruano como actividad económica
+
+Las primeras colecciones de la flora algal peruana, pertenecen a Coker (1903-1906) y fueron estudiadas por Howe quien en 1914 publicó "The marine algae of Perú", reconociendo un total de 96 especies para nuestra costa. Colecciones posteriores que incluyen a Ecuador, Perú y Chile han contribuido en el conocimiento de la riqueza florística de la costa temperada del Pacífico Sur. Para el Perú, es importante citar los trabajos realizados por Dawson et al., (1964) y Acleto (1973; 1980). 
+Santelices (1980) en su trabajo sobre la fitogeografía de la costa templada del Pacífico sur, concluye que esta flora incluye 380 especies de algas rojas, pardas y verdes las cuales son de influencia principalmente subantártica. Ramírez &Santelices (1991) en una recopilación de toda la información bibliográfica de la costa templada del Pacífico sur, mencionan un total de 746 especies de algas, de las cuales 469 son Rhodophyta, 149 Phaeophyta y 128 Chlorophyta. Acleto (1988) menciona para el Perú un aproximado de 225 especies, de las cuales 160 son rojas, 31 pardas y 37 verdes.
+Las algas rojas, comprenden el grupo más grande de las algas marinas con alrededor de 4000 especies (Lee, 1992). Dentro de este grupo, la familia Gigartinaceae ha presentado siempre problemas en su taxonomía debido a la extrema variabilidad morfológica de la mayoría de sus miembros (Hommersand et al., 1993). La importancia económica de este grupo, con especies productoras de carragenano, motivó el interés de diversos investigadores a fin de esclarecer la identidad de sus miembros.
+Hommersand et al. (1993) presentaron un nuevo sistema de clasificación de las Gigartinaceae, teniendo en cuenta las características morfológicas y de desarrollo de las estructuras reproductivas, y propusieron la inclusión de 7 géneros para esta familia, restableciendo el género ChondracanthusKützing independiente del género GigartinaStackhouse.
+Chondracanthuschamissoi (C.Agardh) Kützing fue descrita en 1843 en base a material recolectado en Chile por Chamisso, material depositado en el Herbario Agardh, Lund, Suecia (Dawson et al., 1964). Esta especie se caracteriza por presentar un talo membranáceo de 6 a 45 cm de altura. Su color varía de un verde oscuro a un marrón rojizo, o casi negro. Está constituido generalmente por varios ejes axiales cilíndricos en la base y divididos subdicotómicamente, que derivan de un disco basal pequeño. Las ramificaciones son dísticas o pinnadas, abundantes, las ramas laterales son de diferente tamaño y longitud. Los cistocarpos esféricos, se desarrollan en forma notoria y más o menos aglomerados a lo largo del margen de las ramas (Acleto, 1986a).
+El área de distribución de C. chamissoi abarca las localidades de Callao, Barranco, Isla San Lorenzo, Talara, Chimbote, Paracas, Ancón, San Bartolo, Pucusana, Pisco, Bahía Independencia e Islas Chincha. En 1986, Acleto incluye en esta relación, al departamento de La Libertad. Ramírez &Santelices (1991) en una revisión bastante extensa de las algas marinas de la costa de Sudamérica, señalan como área de distribución de C. chamissoi a Perú y Chile y en 1997, Hoffmann&Santelices, la señalan como una especie endémica de Perú y Chile que se distribuye desde Piura (Perú) hasta Chiloé (Chile).
+Las algas y los residuos marinos en la costa sur del departamento de Lima
+En la zona sur del litoral peruano se encuentran tres especies de algas pardas que vienen siendo extraídas regularmente, tales como: Macrocystispyrifera, “sargazos” Lessoniatrabeculata (“aracanto”, “palo”) y Lessonianigrescens (“aracanto”, “negra”) las cuales forman bosques y cinturones densos, y en muchos de los casos de regular extensión, en ambientes inter y submareales. En la actualidad se evalúa la distribución, concentración y estado de los indicadores poblacionales y pesqueros, de las principales especies de macro algas en el litoral del Perú, así como se investiga el impacto de eventos naturales y acción antrópica, mediante la evaluación de la biodiversidad asociada a estas poblaciones, a fin de establecer estrategias de ordenamiento pesquero para la sostenibilidad de estos recursos. En la figura 2.4 se hace mención a las principales tipos de algas presentes en el litoral peruano.
+Figura 2.4
+Principales tipos de algas en el litoral peruano
+
+
+
+
+
+
+
+
+
+
+
+Fuente: AGROPERU
+
+Importancia de los Abonos Orgánicos
+En la naturaleza, nada se desecha, todo se recicla. Lo que sale de la tierra vuelve a ella en forma de excremento. Aprendiendo de la naturaleza la sabiduría secular ha respetado estos ciclos manteniendo la fertilidad de la tierra a base de abonados orgánicos precedentes de materiales orgánicos.
+En este contexto se pudo dar una sencilla definición de lo que es el abono orgánico diciendo que “es la recuperación de la materia orgánica de producto de las actividades humanas que se le considera sin valor, para su transformación en abono”. Esto es indudablemente una forma de reciclar, evitar contaminación y aportar materia orgánica y fertilidad a la tierra, ya que estos residuos suponen la mitad de los residuos urbanos.
+Esta situación no puede ser más ilógica: mientras las tierras necesitan grandes cantidades de materia orgánica, cada día millones de toneladas de residuos orgánicos, en lugar de volver a la tierra dándole fertilidad, van a contaminar el entorno. (Figura 2.5)
+La importancia de la materia orgánica en la tierra es grande y no solo mejora las propiedades físicas y químicas de la tierra sino también de los cultivos. 
+Figura 2.5
+Ingredientes comunes en un compost
+
+Fuente: ENRIQUE GUZMAN, MANUAL DE COMPOSTAJE (2008)
+
+Importancia económica del tomate en el consumo peruano
+En la actualidad, el tomate es la hortaliza de mayor consumo en el mundo, ya que su producción total al año alcanza los 130 millones de toneladas. La demanda ha ido aumentando significativamente por el creciente reconocimiento de su valor nutritivo, representado por el licopeno, entre otros. De hecho, la industria del tomate está generalmente concentrada en el área llamada la faja del tomate, situada en la zona semitropical, entre los 30 y 40° de latitud norte y los 30 y 40 grados de latitud sur.
+Al cierre de 2008, las ventas al exterior del tomate peruano superan los 12 millones de dólares, monto que representa un crecimiento de 51.8% respecto a las exportaciones del año pasado, informó el Ministerio de Agricultura (Minag).
+Este crecimiento sostenido se debe a la calidad y competitividad de este producto, cualidad ampliamente conocida por los importadores del mundo, señala un reporte de la Dirección General de Información Agraria del Minag.
+Teniendo en cuenta que a noviembre del presente año ya se había superado en más de US$ 2.7 millones las exportaciones totales de tomate del 2007, se espera que los envíos al exterior para el presente año sobrepasen los US$ 12 millones.
+La producción de tomate se concentra en la costa, con más del 84% de la producción nacional, siendo Ica la principal región productora. Dicha región costeña tiene, a noviembre del 2008, el 44.4% de la producción nacional. Actualmente es la mayor zona productora de pasta de tomate para exportación.
+El año pasado, la producción nacional de tomates, alcanzó las 173.3 mil toneladas, siendo Ica el mayor productor (51.1%), seguida de Lima (19.5%), Arequipa (7.0%) y La Libertad (4.7%). En conjunto concentraron el 82.3% de la producción nacional.
+A noviembre de ese año, la producción en Ica alcanzó los 78.8 mil toneladas, subiendo 24.3% en relación con el mismo periodo del 2007. Asimismo, Lima y La Libertad aumentaron su producción en 34.3% y 21.5%, respectivamente. En la figura 2.6 presentamos este crecimiento de las ventas del tomate al exterior.
+Figura 2.6
+Las ventas al exterior del tomate peruano
+
+
+Fuente: MINAG
+Técnicas para la Elaboración del Abono Orgánico
+Compostaje
+El compostaje es el proceso biológico aeróbico, mediante el cual los microorganismos actúan sobre la materia rápidamente biodegradable (restos de cosecha, excrementos de animales y residuos urbanos), permitiendo obtener “compost”. Compost o mantillo se puede definir como el resultado de un proceso de humificación de la materia orgánica, bajo condiciones controladas y en ausencia de suelo. El compost es un nutriente para el suelo que mejora la estructura y ayuda a reducir la erosión e incrementa la absorción de agua y nutrientes por parte de las plantas. La figura 2.7 muestra el proceso de biorremediación con compostaje.
+Figura 2.7
+
+
+
+
+
+FUENTFUENTFuente: sol.agua.tierra.blogspot.com
+
+
+
+Estiércoles
+Estiércol sólido
+Se compone fundamentalmente de excrementos de animales domésticos y una pequeña cantidad de orina y paja. Contiene N orgánico y amoniacal, fósforo, potasio y micronutrientes como Cu, Zn, Fe y Mn.
+Estiércol líquido, purines
+Está constituido por orina fermentada de los animales domésticos, mezclada con partículas de excrementos, jugos que fluyen del estiércol y agua de lluvia. Por su importante contenido en sales potásicas el purín es considerado como un abono N-K.
+Es un abono de efecto rápido, ya que los nutrientes que contiene se encuentran en su mayor parte en forma fácilmente disponible. La aplicación en dosis elevadas de residuos líquidos puede conducir a la salinización del suelo.
+Estiércol semi-líquido
+Se trata de una mezcla de excrementos y orina, a la que se le añade agua para facilitar su transporte y distribución. 
+Abono Liquido
+Es un cultivo de cobertera o una planta que cubre la tierra y se siembra para alimentar a la tierra, no para cosecharse. Las leguminosas son las plantas más utilizadas para abonos verdes porque toman el nitrógeno del aire y lo llevan a la tierra. Un abono orgánico da vida a la tierra y mejora la producción de las cosechas.
+Abono Verde (PURIN)
+Este abono se origina de los excrementos líquidos de los animales que se retiene en recipientes especiales. En el mejor de los casos suponen orina sin diluir, fermentada. Por cada animal mayor se precisan hasta 3 m. para poder almacenar los líquidos producidos durante 4 a 6 meses, es muy importante que el pozo del líquido sea vaciado dentro de pocos días (que se disponga de una bomba útil, un número suficiente de tanques o recipientes desmontables de un tamaño apropiado). 
+El contenido en materias orgánicas de los abonos líquidos es reducido (un 0,5 %). Su valor principal radica en el contenido de materias nutritivas para las plantas. Es posible también que las cantidades de agua que se introducen con el líquido en el suelo, favorezcan el desarrollo de las plantas.
+El contenido de materias nutritivas oscila aún más que en el caso del estiércol, por tanto, no es posible dar cifras que puedan orientar en un caso concreto. Es conveniente sin embargo, emplear un hidrómetro para determinar, aproximadamente, el contenido en nitrógeno del líquido. Investigaciones sobre 206 muestras de abono líquido. Se obtuvieron los siguientes valores extremos:
+Nitrógeno 		0,41 a 4,07 g
+Ácido fosfórico 	0,034 a 0,62 g
+Potasa 		1,56 a 11,78 g
+	Si el abono líquido contiene 0,2 % de N y 0,5 % de K se suministran al suelo con cada 10.000 litros de líquido unos 20 Kg. de N y 50 Kg. de K. Como soporte para materias nutritivas, el abono líquido tiene la desventaja, en comparación con el estiércol, que no es tan polivalente. Su contenido en ácido fosfórico en general es muy reducido, de manera que es necesario, completarlo con un abonado fosfórico mineral. El abono líquido contiene relativamente mucha cantidad de potasa. 
+Bocashi
+La elaboración del abono tipo Bocashi se basa en procesos de descomposición aeróbica de los residuos orgánicos y temperaturas controladas orgánicos a través de poblaciones de microorganismos existentes en los propios residuos, que en condiciones favorables producen un material parcialmente estable de lenta descomposición.
+En el proceso de elaboración del Bocashi hay dos etapas bien definidas: La primera etapa es la fermentación de los componentes del abono cuando la temperatura puede alcanzar hasta 70-75° C por el incremento de la actividad microbiana.
+Posteriormente, la temperatura del abono empieza a bajar por agotamiento o disminución de la fuente energética. La segunda etapa es el momento cuando el abono pasa a un proceso de estabilización y solamente sobresalen los materiales que presentan mayor dificultad para degradarse a corto plazo para luego llegar a su estado ideal para su inmediata utilización.
+Lombriabono
+El lombriabono es un tipo de abono orgánico que producen lombrices de tierras cultivadas para este fin. El abono surge del desecho que expelen las lombrices luego de consumir insumos específicos para este fin, es el caso de estiércol de ganado o forraje. 
+Extractos Húmicos
+
+Su uso en horticultura intensiva va en aumento, pero a nivel de jardines se emplea muy poco. Es una sustancia muy buena para al suelo, desbloquean minerales, fijan nutrientes para que no se laven, activan la flora microbiana con lo que aumenta la mineralización y favorecen el desarrollo radicular.
+En esencia, se trata de ácidos húmicos y fúlvicos extraídos de sustancias orgánicas. Es, decir la parte más selecta, lo que tiene mejores cualidades de la materia orgánica.
+Los fertilizantes o abonos de origen orgánico (estiércol, turba, compost.) son lentos porque los nutrientes, como, Nitrógeno, se tienen que ir liberando a medida que los microorganismos los descomponen para ponerlos a disposición de las raíces. Los microorganismos actúan mejor en suelos calientes, pH neutro o alcalino, con humedad y muy aireado. Ahí aumenta la descomposición.
+
+
+
+
+Técnicas de Identificación  de Nutrientes en el abono
+Método convencional.
+Kjeldahl para nitrógeno Se pesa 0,1 gramo de material seco, en un balón Kjeldahl de 100 cm3; se adicionan dos gramos de catalizador (oxido de mercurio y sulfato de potasio) y 3 cm3  de ácido sulfúrico concentrado; luego se somete el balón a la acción lenta del calor en el digestor. Esta digestión tiene una duración promedia de 45 minutos a una hora y se considera que ha terminado cuando la solución toma un color verde claro.
+Método  vía húmeda para P-Ca-Mg. Pre digestión con ácido nítrico. En un balón Kjeldahl de 50 cm3 se pesan 0,2 gramos de muestras, se agrega 1 cm3 de ácido nítrico concentrado y se deja en reposo durante una noche. Luego se somete a digestión hasta que se vayan los vapores nitrosos y el volumen se reduzca a la mitad. 
+Digestión con mezcla ternaria. Se deja enfriar el balón y se agrega 2 cm3 de mezcla ternaria, se somete a digestión hasta obtener una solución clara, se enfría y se agrega uno a 2 cm3 de ácido clorhídrico concentrado; se calienta suavemente, se enfría nuevamente y se agrega agua destilada hasta la señal de enrase. En esta solución se determina P-K-Ca-Mg y se denomina solución A.
+Digestión vía húmeda para N-P-K-Ca-Mg.
+Mezcla catalizadora: Sulfato de sodio y selenio. A 0,4 gramos de la muestra se añade 1,2 gramos de catalizador y 6 cm3  de ácido sulfúrico concentrado en balones Kjeldahl de 100 cm3. Se somete a digestión hasta obtener una soluci6n clara, teniendo en cuenta que el cuello del balón esté libre de partículas de selenio las cuales pueden interferir en Ia determinación de magnesio. Esta solución se llama solución B.
+Cultivo Hidropónico del tomate
+En América, el consumo de tomates (y de productos derivados de la hidroponía) ha aumentado de forma considerable en los últimos 20 años debido al cambio de mentalidad del americano promedio de consumir productos "más sanos", "más orgánicos", con "menos aditivos" sin embargo, la realidad es que en el cultivo hidropónico también se usan diferentes insecticidas, bactericidas y otros, solo que son más fáciles de controlar sus concentraciones y se usan en menos oportunidades debido al aislamiento relativo que mejora el control de plagas del cultivo hidropónico.
+Mientras el tomate crece de forma natural en los países con climas tropicales y subtropicales, en países con climas templados, el cultivo se realiza en invernaderos de cultivo hidropónico (ver figura 2.8) que pueden ser de sustrato o de raíz flotante (se prefiere el sustrato).
+La ventaja de cultivar el tomate en un cultivo hidropónico en ambiente controlado (en invernadero) es la capacidad de modificar todos los factores relacionados con su desarrollo de forma más minuciosa como cultivar en áreas con suelos no aptos (si se hace con técnica de hidroponía), evitar las pérdidas excesivas de agua por evaporación, control estricto de la temperatura, riego más efectivo, control de los efectos del viento y de la exposición directa a la luz solar  y la capacidad de "aislarlo" de las posibles plagas (esto no es totalmente cierto dado que algunas plagas logran ingresar a los invernaderos y requieren acciones más específicas). Pero, sobre todo la ventaja es poder aislarlo del suelo ya que éste puede aportar salinidad, concentraciones inadecuadas de nitratos y otros minerales, humedad inadecuada, oxigenación pobre de las raíces y enfermedades.
+Figura 2.8
+Cultivo hidropónico del tomate en invernadero
+
+
+
+
+
+
+Fuente: http://www.navarraagraria.com/n140/arthidro.pdf
+Definición de términos básicos
+Abonos orgánicos: Es todo material que se obtiene de la degradación y mineralización de materiales orgánicos que provienen directa o indirectamente de las plantas y/o animales. 
+Compostaje: Podemos definir el compostaje, como un proceso dirigido y controlado de mineralización y pre-humificación de la materia orgánica, a través de un conjunto de técnicas que permiten el manejo de las variables del proceso; y que tienen como objetivo la obtención de un abono orgánico de alta calidad.
+Desechos sólidos: Sustancias, productos o subproductos en estado sólido o semisólido de los que su generador dispone, o está obligado a disponer, en virtud de lo establecido en la normatividad nacional o de los riesgos que causan a la salud y el ambiente. O podríamos decir que son aquellos residuos que se producen por las actividades del hombre o por los animales, que normalmente son sólidos y que son desechados como inútiles o superfluos. En resumen, son aquellos materiales no peligrosos, que son descartados por la actividad del ser humano o generados por la naturaleza, y que no teniendo una utilidad inmediata para su actual poseedor, se transforman en indeseables.
+Hortalizas: El término hortalizas nombra a un conjunto de plantas cultivadas generalmente en huertas o regadíos, que se consumen como alimento, ya sea de forma cruda o preparada culinariamente, y que incluye las verduras y las legumbres verdes (las habas y los guisantes). Las hortalizas no incluyen las frutas ni los cereales.
+Descomposición aeróbica: Aeróbica implica presencia de aire y más concretamente de oxígeno, la descomposición se da por la acción de las bacterias que destruyen la materia orgánica a descomponer implica una renovación de oxígeno para que dichas bacterias se multipliquen.
+Termófilos: El término termófilo se aplica a organismos vivos que pueden soportar condiciones extremas de temperatura relativamente altas, por encima de los 45ºC. Es un subtipo de vida extremófila. Muchos termófilos pertenecen al dominio Archaea. Estos organismos tienen una tasa de crecimiento rápido pero de corta duración. Ejemplos de este tipo son los organismos vivos que se desarrollan al lado de las fumarolas o chimeneas hidrotermales en las profundidades del océano. Como el anélido Riftiapachyptila y también algunos microorganismos como las bacterias metanógenas que se desarrollan en las mismas condiciones.
+Nutriente para plantas: Denominamos nutrientes a aquellos elementos químicos que las plantas necesitan para poder crecer, mantenerse,  producir frutos y semillas. Existen 16 nutrientes que son imprescindibles para la vida de las plantas y se denominan nutrientes esenciales.
+Fitogeografía: La fitogeografía es la rama de la biogeografía responsable de estudiar el origen, distribución, adaptación y asociación de las plantas sudamericanas, de acuerdo con la localización geográfica y su evolución. Se emplean para ello información del subcontinente brindada por la fitoecología, la fitosociología, la fitocorología, y la paleofitogeografía, o fitogeografía histórica.
+Leguminosas: En agricultura se incluye bajo este vocablo a un grupo de plantas cultivadas pertenecientes a la familia del mismo nombre, que se usan preferentemente para alimentación de los animales y del hombre. Pueden ser de grano (judía, soja, haba, lenteja, garbanzo, guisante, algarroba, altramuz, cacahuete, etc.) o forrajeras (alfalfas, tréboles, vezas, etc.)
+Fermentación: El proceso de fermentación es anaeróbico ya que se produce en ausencia de oxígeno; ello significa que el aceptor final de los electrones del NADH producido en la glucólisis no es el oxígeno, sino un compuesto orgánico que se reducirá para poder reoxidar el NADH a NAD+. El compuesto orgánico que se reduce (acetaldehído, piruvato,...) es un derivado del sustrato que se ha oxidado anteriormente.
+Horticultura: La horticultura es la ciencia, la tecnología y los negocios envueltos en la producción de hortalizas (es decir, de plantas herbáceas) con destino al consumo. Se distingue de la fruticultura, es decir, de la producción y manejo de especies leñosas y semileñosas productoras de frutas. Ambas disciplinas se distinguen tanto en el tipo de materiales usados, de prácticas, de manejos y de requerimientos. La horticultura es la técnica del cultivo de plantas que se desarrollan en huerto.
+VARIABLES E HIPÓTESIS
+
+Definición de las variables
+
+
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Operacionalización de variables
+
+
+Hipótesis general e Hipótesis específicas
+
+Hipótesis General
+Mediante el estudio de los parámetros que contribuyen al desarrollo y producción de las plantas de tomate, así como una adecuada composición de algas rojas, pardas y residuos marinos, y otros materiales orgánicos se logrará obtener un abono con propiedades de aumentar la talla de sus raíces.
+Hipótesis especificas
+Las algas rojas y pardas presentes en el  distrito de Pucusana pertenecen a la familia de las Gracilaria Peruana, Gracilariopsis y Gigartina y son ricas en nitrógeno, sulfatos y calcio.
+Los residuos marinos del distrito de Pucusana incluyen a las vísceras y piel de pescados tales como corvina, bonito y cojinova principalmente y son ricas en nitrógeno, fosforo y potasio.
+Para formular abono a base de algas y residuos marinos se controlan parámetros tales como temperatura, aireación, pH del medio y humedad.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+METODOLOGÍA 
+
+Tipo de Investigación
+Los tipos de investigación que se realizaran en el presente trabajo de tesis son:
+Por su finalidad es del tipo aplicada, puesto que sus resultados sirven para aplicarlos en la práctica.
+Por su diseño interpretativo es experimental, porque en la investigación del trabajo de tesis, el estudio se realiza mediante la observación, registro y análisis de las variables intervinientes.
+Por el énfasis de la naturaleza de los datos manejados es del tipo cuantitativo, porque las variables de la investigación son cuantitativas.
+
+Diseño de la Investigación
+El diseño de la presente investigación ha considerado tres momentos, los cuales se muestran en la figura 4.1.
+
+
+
+
+
+
+
+
+
+Figura 4.1
+DISEÑO DE LA INVESTIGACIÓN
+
+
+
+
+
+
+
+
+
+
+
+	
+
+Población y muestra
+
+La investigación empleará como población algas rojas y pardas de la bahía del distrito limeño de  Pucusana, residuos de pescado ubicados en el malecón “San Martín” del mismo distrito y  suelo de Pucusana.
+Se tomara muestras de 3 kg de algas pardas, y 3 kg de residuos de pescados recolectados del área de limpieza y viscerado del pescado ubicado en el muelle antes mencionado.
+También se recolectara 2 kilos de muestra de suelo agrícola de Pucusana.
+Técnica e instrumentos de recolección de datos
+
+A) Técnicas 
+Entrevistas.
+Análisis de documentos.
+Observación directa.
+Análisis fisicoquímicos a muestras
+B) Instrumentos
+Guía de entrevista
+Cuestionarios.
+Test.
+Fichas bibliográficas.
+Guía de observación.
+
+
+
+
+
+
+
+
+
+
+Plan de análisis estadístico de datos
+
+Para el análisis estadístico de datos se empleará:
+Prueba de Tukey
+Gráficas y tablas de talla de raíz de tomate Vs tiempo.
+Gráficas y tablas de tipo de abono Vs talla de raíz de tomate. (rendimiento)
+Gráficas y tablas de temperatura Vs velocidad de madurez de compost.
+Gráficas y tablas de tipos de compost vs tiempo de madurez
+
+
+	
+
+
+
+
+CRONOGRAMA DE ACTIVIDADES
+
+PRESUPUESTO
+
+
+
+REFERENCIALES
+
+USAID. Abonos orgánicos Protegen el suelo y garantizan alimentación sana Manual para elaborar y aplicar abonos y plaguicidas orgánicos. Estados Unidos de América. 2010.
+Bióloga XELHUANTZI CARMONA, Dr. SALAZAR GUTIERREZ, M.C. DOMINGUEZ ARAUJO, M.C ARIAS CHAVEZ, M.C CHAVEZ DURAN, M.C GALINDO BARBOZA. Manual para la elaboración de abonos orgánicos a partir de técnicas como la composta y lombricomposta. México. Instituto Nacional de Investigaciones forestales, agrícolas y pecuarias – Centro de Investigación Regional del Pacifico Centro – Campo Experimental Centro – Altos de Jalisco. Folleto técnico número 2. 2012.
+SECRETARIA DE AGRICULTURA, GANADERIA, DESARROLLO RURAL PESCA Y ALIMENTACION. Abonos orgánicos. Mexico. 2008.
+BIOHUERTO UC. Reciclaje de nutrientes – técnicas de manejo – Residuos orgánicos – Compostaje y Lombricultura. Chile. 2011.
+Br. FRANCISCO NEFTALÍ ROJAS PÉREZ - Br. EFRAÍN ALBERTO ZELEDÓN VÍLCHEZ. Efecto de diferentes residuos de origen vegetal y animal en algunas características física, química y biológica del compost. Hacienda las Mercedes, Managua. Tesis Doctoral. Nicaragua. Universidad Nacional Agraria. 2007.
+PYMERURAL  y  PRONAGRO. Abonos Orgánicos. Honduras. 2011
+FANEGO CONCEPCIÓN BLANCO.Procedimiento de elaboración de abono ecológico a base de algas, restos de pescado y material lignocelulósico. España. 2009.
+ALNICOLSA DEL PERU S.A.C. Las Algas. http://taninos.tripod.com/algas.htm. Consultada 5 de junio del 2013.
+GOMEZ TEQUIA, Adriana Nathalia y TOVAR GIL, Ximena del Pilar. Elaboración de un abono orgánico fermentado a partir de flores(pétalos de rosa) y su caracterización para uso en la producción de albahaca. Trabajo para optar el título de Microbióloga Agrícola y Veterinaria. Colombia. Pontificia Universidad Javeriana.2008.
+ANDRADE GARCIA, Esteban David. Reciclaje: Utilización de desechos orgánicos para obtener abono orgánico. Tesis para optar el Título de Ingeniero Ambiental. Ecuador. Universidad de San Francisco de Quito. 2008.
+LOPEZ JERVES, Daniela Nataly. Aprovechamiento del Leguchín (“EICHHORNIA CRASSIPES”) para la generación de abono orgánico mediante la utilización de tres diseños diferentes de biodigestores. Tesis para optar el Título de Ingeniero Ambiental. Ecuador. Universidad Politécnica Salesiana Sede Cuenca. 2012.
+GALEANO FERNANDEZ, Juan Carlos. Evaluación de tres formas de preparación y cuatro proporciones de pulpa de café para la elaboración de abono orgánico tipo Bocashi, para la región cafetalera del municipio de Palin, Escuintla. Guatemala. Tesis doctoral. Universidad San Carlos de Guatemala.2000.
+LOVO MIRANDA, Wendy Carolina. Estudio de factibilidad técnica financiera para la instalación de una planta procesadora de abono orgánico, a partir de basura vegetal. Tesis de graduación. El Salvador. Universidad Dr. José Matías Delgado.2008.
+PAZOS RENZA, Jairo Enrique. Optimización del manejo de los residuos orgánicos para elaborar bioabono en la planta de tratamiento de residuos sólidos del valle de Sibundoy. Colombia. Tesis doctoral. Escuela Superior de Administración Pública.2008.
+INSTITUTO DEL MAR DEL PERU (IMARPE). Estudios de Poblaciones de Macroalgas. Perú. Dirección de Investigaciones en recursos Demersales y Litorales - Unidad de Investigaciones en Biodiversidad. 2013.
+JOSE M. ALVAREZ DE LA PUENTE. Compostaje para la agricultura ecológica. Junta de Andalucía. España. 2011.
+INSTITUTO NACIONAL DE INVESTIGACION AGRARIA (INIA). Preparación y uso del compost: Folleto. Perú. 2008.
+VITELIO GOYKOVIC CORTÉS Y GABRIEL SAAVEDRA DEL REAL. Algunos efectos de la salinidad en el cultivo del tomate y prácticas agronómicas de su manejo. Vol. 25: 47 a 58. Diciembre 2007.
+
+	
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ANEXOS
+MATRIZ DE CONSISTENCIA COMPLETA
+Formulación de un abono a base de algas y residuos marinos de Pucusana para aumentar la talla de las raíces de la planta de tomate
+RELACIÓN DE VARIABLES:     Y = f (X, Z, W)
+Y = Formulación de un abono a base de algas y residuos marinos.
+X = Características de los nutrientes de las algas presentes en la bahía de Pucusana.
+Z= Características de los nutrientes de los residuos marinos presentes en  la bahía de Pucusana.
+W = Parámetros fisicoquímicos a considerar para la formulación del abono.
+ESQUEMA TENTATIVO DE LA TESIS
+
+ÍNDICE
+PROLOGO
+RESUMEN 
+ABSTRACT
+
+PLANTEAMIENTO DEL PROBLEMA
+Determinación del Problema
+Formulación del Problema
+Objetivos de la investigación
+Justificación
+
+MARCO TEÓRICO
+Antecedentes del Estudio
+Marco Teórico
+Capacidad fertilizante de las algas rojas.
+Capacidad fertilizante de los residuos marinos.
+Valor Económico de las Algas y Los Residuos Marinos.
+Las Algas y Los Residuos marinos en el litoral peruano como actividad económica.
+Las Algas Rojas y Residuos Marinos en la costa sur del departamento de Lima.
+Importancia del Abono Orgánico.
+Importancia Económica del Tomate en el consumo Peruano.
+Técnicas para la Elaboración de Abono.
+Técnicas para la Determinación de nutrientes en el abono   orgánico.
+Cultivo hidropónico del tomate.
+Definición de Términos Básicos.
+
+METODOLOGÍA
+Tipo de Investigación
+Diseño de la Investigación
+Población y muestra
+Técnica e instrumentos de recolección de datos
+Plan de análisis estadístico de datos
+Etapa de Experimentación
+
+RESULTADOS Y DISCUSIÓN DE RESULTADOS
+CONCLUSIONES
+RECOMENDACIONES
+REFERENCIALES
+
+ANEXOS
+Matriz de Consistencia.
+Otros anexos.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+VARIABLE DEPENDIENTE | DIMENSIONES | INDICADORES  | MÉTODO
+
+
+Y= Formulación de abono a base de algas y residuos marinos. | 
+Materiales
+
+Equipos
+
+Procedimientos
+
+ | 
+Porcentaje en peso.
+
+Características.
+
+Características. | 
+Ensayos experimentales
+
+Mediciones
+
+
+VARIABLES INDEPENDIENTES | DIMENSIONES | INDICADORES | MÉTODO
+
+X= Composición en nutrientes de las algas presentes en la bahía de Pucusana. | 
+Tipo de alga roja y parda.
+
+Nutrientes de las algas rojas y pardas. | 
+Características.
+
+Porcentaje en peso. | 
+Análisis de muestras.
+Entrevistas
+Revisión de publicaciones.
+
+Z= Composición en nutrientes de los residuos marinos presentes en  la bahía de Pucusana.
+ | 
+Tipos de residuos marinos.
+
+Nutrientes de los residuos marinos. | 
+Características.
+
+Porcentaje en peso. | 
+Análisis de muestras.
+Entrevistas
+Revisión de Publicaciones.
+
+
+W= Parámetros fisicoquímicos a considerar para la formulación del abono. | 
+Actividad metabólica de microorganismos
+Humedad
+pH del medio
+Aireación | Temperatura
+% de humedad
+pH
+Nivel de aireación | Mediciones
+Ensayos
+Revisión de Publicaciones
+Entrevistas
+ACTIVIDADES | MES 1 | MES 1 | MES 1 | MES 1 | MES 2 | MES 2 | MES 2 | MES 2 | MES 3 | MES 3 | MES 3 | MES 3 | MES 4 | MES 4 | MES 4 | MES 4 | MES 5 | MES 5 | MES 5 | MES 5
+ACTIVIDADES | MES 1 | MES 1 | MES 1 | MES 1 | MES 2 | MES 2 | MES 2 | MES 2 | MES 3 | MES 3 | MES 3 | MES 3 | MES 4 | MES 4 | MES 4 | MES 4 | MES 5 | MES 5 | MES 5 | MES 5
+SEMANAS | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20
+RECOLECCIÓN DE INFORMACIÓN | X | X | X | X | X |   |   |  
+  |   |   |   |  
+  |   |   |   |  
+  |   |   |   |  
+ 
+RECOLECCIÓN DE INFORMACIÓN | X | X | X | X | X |   |   |  
+  |   |   |   |  
+  |   |   |   |  
+  |   |   |   |  
+ 
+DETERMINACION DEL TERRENO |   |   |   |  
+  |   | X |  |  |   |   |   |  
+  |   |   |   |  
+ 
+  |   |   |   |  
+ 
+DETERMINACION DEL TERRENO |   |   |   |  
+  |   | X |  |  |   |   |   |  
+  |   |   |   |  
+ 
+  |   |   |   |  
+ 
+RECOLECCION DE LA MATERIA PRIMA EN EL DISTRITO DE PUCUSANA ( ALGAS ROJAS, VICERAS  Y PIEL DE PESCADO)  |   |   |   |  
+  |   |   | X  |  
+X
+  |  |  |   |  
+  |   |   |   |  
+  |   |   |   |  
+ 
+ANALISIS QUIMICOS A MUESTRAS |  |  |  |  |  |  |  |  | X |  |  |  |  |  |  |  |  |  |  | 
+EXPERIMENTACION |   |   |   |  
+  |   |   |   |  
+  |   | X  | X  | X | X |   |   |  
+  |   |   |   |  
+ 
+PRUEBAS FISICAS  DEL ABONO ELABORADO |   |   |   |  
+  |   |   |   |  
+  |   |   |   |  
+  |   | X | X |  |  |  |  | 
+
+PRUEBA DEL ABONO EN LA PLANTA DE TOMATE (HIDROPONIA) |   |   |   |  
+  |   |   |   |  
+  |   |   |   |  
+  |   |  | X | X | X | X |  | 
+CONTRASTACIÓN DE RESULTADOS |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | X |  | 
+ORDEN Y REDACCIÓN DEL INFORME FINAL |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | X | X | 
+IMPRESIÓN Y PRESENTACIÓN DEL INFORME FINAL |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  | X
+RECURSO | SOLES (S./)
+MATERIA ORGÁNICA | 0
+ALGAS ROJAS Y PARDAS | 0
+RESIDUOS MARINOS (PIEL Y VÍSCERAS) | 40
+CILINDRO  PLÁSTICO y TAPA | 150
+AGUA | 100
+RECIPIENTE DE VIDRIO | 50
+SEMILLAS DE TOMATE | 15
+TRANSPORTE | 100
+FOTOCOPIAS, IMPRESIONES | 150
+ASESORIA DE PROFESIONALES | 500
+ANALISIS DE MIUESTRAS | 400
+TOTAL | S/. 1505
+PROBLEMA | OBJETIVO | HIPÓTESIS GENERAL | VARIABLE DEPENDIENTE | DIMENSIONES | INDICADORES | MÉTODO
+¿Cuál debe ser la formulación del abono a base de algas rojas, pardas  y residuos marinos para aumentar la talla de las raíces de la planta de tomate? | Formular un abono a base de algas rojas y residuos marinos para aumentar la talla de las raíces de la planta de tomate. | Mediante el estudio de los parámetros que contribuyen al desarrollo y producción de las plantas de tomate, así como una adecuada composición de algas rojas, pardas y residuos marinos, y otros materiales orgánicos se logrará obtener un abono con propiedades de aumentar la talla de sus raíces. | Y= Formulación de un abono a base de algas y residuos marinos. | Materiales
+
+Equipos
+
+Procedimientos
+
+ | Porcentaje en peso.
+
+Características.
+
+Características.
+
+ | Ensayos experimentales
+Mediciones
+
+
+PROBLEMAS ESPECÍFICOS | OBJETIVOS ESPECÍFICOS | HIPÓTESIS ESPECIFICAS | VARIABLES INDEPENDIENTES | DIMENSIONES | INDICADORES | MÉTODO
+¿Cuál es la composición de nutrientes de las algas rojas y pardas necesarios para aumentar la talla de las raíces? | Identificar los porcentajes de los nutrientes en las algas rojas y pardas presentes en la bahía de Pucusana necesarios para  aumentar la talla de las raíces de la planta de tomate. | Las algas rojas y pardas presentes en el  distrito de Pucusana pertenecen a la familia de las Gracilaria Peruana, Gracilariopsis y Gigartina y son ricas en nitrógeno, sulfatos y calcio. | X=Porcentaje de los nutrientes de las algas presentes en la bahía de Pucusana. | Tipos de algas rojas y pardas.
+
+Nutrientes de las algas rojas y pardas.
+
+ | Características.
+
+Porcentaje en peso.
+
+ | Análisis de muestras
+Entrevistas
+
+Revisión de publicaciones.
+¿Cuál es la composición de  nutrientes de los residuos marinos necesarios para aumentar la talla de las raíces? | Identificar los porcentajes de los nutrientes en los residuos marinos presentes en la bahía de Pucusana necesarios para aumentar la talla de las raíces de la planta de tomate | Los residuos marinos del distrito de Pucusana incluyen a las vísceras y piel de pescados tales como corvina, bonito y cojinova principalmente y son ricas en nitrógeno, fosforo y potasio. | Z =Porcentaje de los nutrientes de los residuos marinos presentes en  la bahía de Pucusana.
+ | Tipos de residuos marinos.
+
+Nutrientes de los residuos marinos.
+ | Características.
+
+
+Porcentaje en peso. | Análisis de muestras
+Entrevistas
+Revisión de Publicaciones.
+
+
+¿Qué parámetros fisicoquímicos se deben considerar para obtener la formulación del abono a base de algas rojas y residuos marinos? | Identificar los parámetros de los parámetros fisicoquímicos que deben ser considerados para obtener la formulación del abono a base de algas rojas y residuos marinos. | Para formular abono a base de algas y residuos marinos se controlan parámetros tales como temperatura, aireación, pH del medio y humedad. | W= Parámetros fisicoquímicos a considerar para la formulación del abono. | Actividad metabólica de microorganismos
+•Humedad
+pH del medio
+Aireación | •Temperatura
+•% de humedad
+•pH
+•Nivel de aireación | Mediciones
+Ensayos
+Revisión de Publicaciones
+Entrevistas

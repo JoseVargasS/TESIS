@@ -1,0 +1,436 @@
+
+                                                                                                                    View Article Online / Journal Homepage / Table of Contents for this issue
+
+                                                                                                                                                                 Dynamic Article Links                          <
+                                                                                                                                                                                                             C
+Energy &
+
+
+Environmental Science
+
+
+Cite this: Energy Environ. Sci., 2011, 4, 1672
+
+
+www.rsc.org/ees                                                                                                                                    COMMUNICATION
+
+
+Very low temperature membrane-free desalination by directional solvent
+
+extraction†
+
+
+Anurag Bajpayee, Tengfei Luo, Andrew Muto and Gang Chen*
+
+Received 10th January 2011, Accepted 25th February 2011
+
+DOI: 10.1039/c1ee01027a
+
+
+
+We demonstrate a very low temperature membrane-free desalina-                                                 desalination technology, desalinated water remains considerably
+
+tion technology, using directional solvents capable of extracting pure                                        more expensive and energy intensive than fresh water from existing
+                                                                                                                          3
+                                                                                                              sources.      It is thus imperative to develop inexpensive and efﬁcient
+water from a salt solution without themselves dissolving in the
+                                                                                                              methods of desalination.
+recovered water. The recovered water contains negligible residual
+                                                                                                                  Energy inputs for desalination are either electrical or thermal
+solvent and meets WHO and EPA salinity standards. This process is
+                                                                                                              based, as represented by reserve osmosis and multi-stage ﬂash
+demonstrated to function effectively at temperatures as low as
+                                                                                                                                                                                                                  4,5
+    �                                                                                                         distillation, the two most popular desalination technologies.
+40    C, thus opening up a way to utilize lower temperatures, which
+                                                                                                              Membrane-based reverse osmosis uses high grade electrical energy
+may be obtained inexpensively from terrestrial or solar energy or by
+                                                                                                                                                                              3
+                                                                                                              input, which accounts for 44% of its cost,                         and the membranes are
+scavenging waste heat.
+                                                                                                                                                                                           4
+                                                                                                              prone to fouling and require frequent replacement.                             Recent research
+                                                                                                                                                                                             6
+                                                                                                              on high-ﬂux membranes based on carbon nanotubes                                  can potentially
+The world water supply is struggling to meet demand. At the current                                           reduce the energy consumption, and on alternative electrical-based
+
+growth rates we will be consuming 90% of the available fresh water                                            desalination technology such as ion concentration polarization in
+                                                                                                                                 7
+by 2025, by which time the population living in water stressed areas is                                       nano-devices          can potentially avoid the fouling. Thermal energy
+                                                  1,2
+expected to increase to 3.9 billion.                 The development of desalination                          based multi-stage ﬂash distillation requires heating to temperatures
+                                                                                                                             �                                                                                      3
+technologies to produce fresh water from the ocean has been iden-                                             above 90         C, which is expensive and accounts for 50% of its cost.
+
+tiﬁed as vital to meeting future demand, maintaining economic                                                 Multiple effect distillation, another evaporation technique, is gaining
+development, and preventing regional and international conﬂict. The                                           popularity due to having higher efﬁciency than multi-stage ﬂash and
+                                                                                                                                                                             �      8
+National Research Council roadmap for water desalination sets                                                 lower top brine temperatures (about 70                           C).    Forward osmosis is
+                                                                                                                                                                                                         �
+a target of 50–80% reduction in desalination costs by 2020, which will                                        a promising new process that utilizes low temperatures (60                                   C) but
+                                                                                                                                                                   9,10
+not be achieved by incremental improvements in existing technolo-                                             still requires the use of membranes.                      Ideas of solvent extraction for
+      3                                                                                                                                                                                                            11
+gies.   While techniques to remove salt from water have existed for                                           desalination were explored by Hood and coworkers in the 1950s,
+centuries and the recent years have seen signiﬁcant advances in                                               who used amines as solvents. These solvents, however, were limited to
+
+                                                                                                              the treatment of water with low salinities of up to 5000 ppm (seawater
+                                                                                                                                              12
+                                                                                                              is about 35 000 ppm).               Most importantly, these were discounted due
+Department of Mechanical Engineering, Massachusetts Institute of
+Technology, 77 Massachusetts Avenue, Cambridge, MA, USA. E-mail:                                              to the signiﬁcant residual presence of solvents in the recovered
+                                                                                                                       13
+gchen2@mit.edu; Fax: +1 617 253 0006; Tel: +1 617 253 0006                                                    water.
+† Electronic supplementary information (ESI) available: Experimental
+                                                                                                                  We report directional solvents that dissolve water while rejecting
+details,     molecular         dynamics,         and      energy       analysis.       See     DOI:
+                                                                                                              water soluble salts, and are themselves insoluble in water; we use these
+10.1039/c1ee01027a/
+
+
+
+
+  Broader context
+
+  The world water supply is struggling to meet demand. At the current growth rates we will be consuming 90% of the available fresh
+
+  water by 2025, by which time the population living in water stressed areas is expected to increase to 3.9 billion. The development of
+  affordable desalination technologies is vital to meeting future water requirements, maintaining economic growth, and preventing
+
+  conﬂict. The directional solvent extraction (DSE) technology demonstrated here provides a very low temperature, membrane-free
+  method of desalination that could potentially reduce desalination costs and complexity and open up a new ﬁeld of desalination
+  research. We use directional solvents capable of extracting pure water from a salt solution without themselves dissolving in the
+
+  recovered water. The recovered pure water contains negligible residual solvent and its salinity is in agreement with WHO and EPA
+                                                                                                                                                                                   �
+  standards. This process has been demonstrated to function effectively with top brine temperatures as low as 40                                                                    C; thus opening up
+
+  a way to utilize low temperatures which may be obtained inexpensively from terrestrial or solar energy or by scavenging waste heat.
+
+
+1672 | Energy Environ. Sci., 2011, 4, 1672–1675                                                                                    This journal is ª The Royal Society of Chemistry 2011
+
+                                                                                                                                                       View Article Online
+
+directional solvents to demonstrate a membrane-free desalination                        hydrophilic, the rest of the fatty acid molecule is hydrophobic. The
+                                                                 �
+technology that utilizes very low temperatures (40–60             C) which are          lowest fatty acids are miscible with water but as the chain length
+readily available or may be obtained inexpensively from solar,                          increases the solubility of both substances in each other decreases
+terrestrial or waste heat sources. Certain edible oils such as soybean                  signiﬁcantly. Decanoic acid was found to dissolve a maximum of
+                                                                                                                                              �
+oil and medium chain fatty acids posses the unusual ability to dissolve                 about 3.8% (38 000 ppm) w/w water at 34                C, increasing to 5.9%
+                                                                                                                �                                             15
+water while rejecting other water soluble substances such as sodium                     (59 000 ppm) at 80       C. Earlier estimation by Hoerr et al.          suggests
+chloride, with the water solubility of the oil increasing with temper-                  the same trend and similar solubility values. The solubility of dec-
+      14–17
+ature.      These can serve as the directional solvents essential for                   anoic acid in water, however, is negligible with a theoretically pre-
+                                                                                                                            �
+recovering water using the demonstrated technique. Based on                             dicted value of 28 ppm at 27         C (see ESI for details†) and reported
+                                                                                                                    18                 19       �
+experimental results and free energy calculations, we verify this                       values between 30 ppm          and 150 ppm       at 25   C. Edible oils, which
+directional solubility and show that this process, which we call                        are mixtures of higher fatty acids, also dissolve water, however at
+directional solvent extraction (DSE), has the potential of becoming                     much smaller concentrations than decanoic acid. For example,
+                                                                                                                                                         �
+a competitive desalination technology.                                                  soybean oil dissolves a maximum of 0.3% water at 25               C while being
+                                                                                                              16
+   The performance of this desalination technique is governed by the                    insoluble in water.
+mutual solubility behavior of water and the directional solvent. After                     Based on the directional solubility behavior of water and decanoic
+several iterations with soybean oil and hexanoic acid, we selected                      acid, we developed a cyclic directional solvent extraction process as
+decanoic acid [CH3(CH2)8COOH, >98% Kosher, Sigma Aldrich,                               illustrated in Fig. 1. The experimental cycle consists of (1) forming
+St. Louis, MO], as our directional solvent. Fatty acids dissolve water                  a saline water-in-decanoic acid emulsion; (2) heating the emulsion to
+                                                                                                                                   �            �
+due to the presence of a carboxylic acid group (COOH) at their chain                    a top brine temperature between 40          C and 80     C so that pure water
+ends. The highly polar C]O and O–H groups facilitate the forma-                         is dissolved into the oil; (3) brine-phase settling and removal; (4)
+                                                                                                                         �
+tion of hydrogen bonds with water molecules. While this chain end is                    cooling down the oil to 34        C to precipitate out pure water (see ESI
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                                         �
+Fig. 1  An illustration of the basic desalination cycle: (A) decanoic acid is heated and maintained at 40–80              C and saline solution added while stirring.
+Upon mixing, (B), the beaker turns cloudy indicating emulsion formation. (C) The cloudiness reduces, indicating dissolution of some water. (D) After
+stirring is stopped, the remaining brine settles gravitationally, leaving clear decanoic acid with dissolved water above. (E) The clear contents are decanted
+                                         �
+into a conical tube maintained at 34      C. (F) The cloudiness reappears as pure water precipitates due to cooling. (G) Pure water separates gravitationally
+leaving clear decanoic acid above and (H) forming a clear water layer at the bottom. Fresh water is recovered and the decanoic acid reused.
+This journal is ª The Royal Society of Chemistry 2011                                                            Energy Environ. Sci., 2011, 4, 1672–1675 | 1673
+
+                                                                                                                                                                              View Article Online
+
+
+for details†). Ample time was allowed for each process step: pure
+
+water dissolving in oil (60 min), brine-phase separation (60 min), pure
+
+water precipitation (72 h).
+
+   These processes are not optimal and can be drastically expedited,
+
+as is discussed later. The salinity of the recovered water was
+
+measured. The weights of the recovered water and the dissolving
+
+decanoic acid were recorded to calculate the yield of fresh water per
+
+unit volume of decanoic acid. Samples of recovered water were also
+
+tested for the residual decanoic acid concentration (see ESI for
+
+details†). To determine the effect of initial salinity on water recovery,
+
+the saline solution was replaced with distilled water and the same
+
+experimental process was repeated, excluding the salinity measure-
+
+ment.
+                                                                 �
+   With a lowest process temperature of 34                         C we were able to
+
+recover water for all cycles, including the one with a top brine
+                         �
+temperature of 40         C. The yield of water per volume of decanoic acid
+
+increased with the top brine temperature but the process is, as shown
+
+later, most competitive at the lower temperatures due to the utiliza-
+
+tion of very low temperature heat. The experimental results are
+
+summarized in Fig. 2. The yield of fresh water per unit volume of
+                                                                                                     Fig. 3      The free energy of solvation of various solute–solvent pairs
+decanoic acid was calculated for different temperatures. The experi-
+                                                                                                                                                                                 22
+                                                                                                     calculated using the thermodynamic integration method.                          (DA ¼ dec-
+mental yield for both saline water and pure water is superimposed
+                                                                                                     anoic acid).
+                                                                                            15
+with the yield calculated from Hoerr et al.’s solubility estimations.
+
+   The salinity of the recovered water varied between 0.07%
+
+(700 ppm) and 0.11% (1100 ppm). According to WHO standards,                                              Solubility was characterized by calculating the free energy of
+                                                                                  3                                                                                                 22
+drinking water must not have more than 0.1% (1000 ppm)                               salinity        solvation using the thermodynamic integration approach.                           Solvation
+
+while EPA standards deﬁne drinkable water as containing less than                                    free energy is equivalent to the work required to transfer a molecule
+                                  20
+0.05% salt (500 ppm).                 Other standards deﬁne up to 0.14%                              from its bulk phase into a solution. The calculated values of solvation
+                                               13
+(1400 ppm) salinity as acceptable.                 Ideally, the ﬁnal salinity of the                 free energy depicted in Fig. 3, show that a water molecule is more
+                                                                                                                                                                           �1
+recovered water should be zero. The remaining salt is attributed to the                              stable in a decanoic acid solution (�8.46 kcal mol                      ) than in its bulk
+                                                                                                                                     �1
+possibility that not all the undissolved brine salt had separated before                             phase (�6.33 kcal mol              ), suggesting that water is likely to dissolve
+
+decantation and eventually mixed with the precipitated water. The                                    into decanoic acid.
+
+recovered water contained 36 ppm of decanoic acid, which is                                              However, as the concentration of water in the acid increases, it
+
+a negligible amount and should be safe for use. To put this in                                       becomes difﬁcult for successive water molecules to dissolve, as seen
+                                                                                            21
+perspective, whole milk contains about 1300 ppm of decanoic acid.                                    from the increasing free energy values (4% water in acid: �7.44 kcal
+                                                                                                           �1                                                      �1
+                                                                                                     mol      and 6% water in acid: �6.03 kcal mol                    ). A water molecule in
+
+                                                                                                     saline solution (3.5% NaCl w/w) has a lower solvation free energy
+                                                                                                                            �1
+                                                                                                     (�7.13 kcal mol           ) than in pure water due to the extra Coulombic
+
+                                                                                                     interaction with salt ions. As a result, water molecules from saline
+
+                                                                                                     droplets are expected to dissolve into decanoic acid until equilibrium
+
+                                                                                                     is attained, when the free energy of water in the saline solution
+
+                                                                                                     becomes equal to that of water in decanoic acid. This equilibrium
+
+                                                                                                     state corresponds to the solubility limit of water in decanoic acid,
+
+                                                                                                     beyond which additional energy is required to dissolve more water.
+
+                                                                                                     An increase in temperature could supply this energy and allow further
+
+                                                                                                     dissolution of water.
+
+                                                                                                         A decanoic acid molecule, however, is much less stable when dis-
+                                                                                                                                                 �1
+                                                                                                     solved in water (�9.82 kcal mol                ) than in its amorphous bulk phase
+                                                                                                                               �1
+                                                                                                     (�16.04 kcal mol             ), suggesting that decanoic acid is unlikely to
+
+                                                                                                     dissolve in water. Furthermore, salt ions are unlikely to diffuse into
+
+                                                                                                     decanoic acid from the saline water due to the large free energy
+                                                                                                                                             �1 22
+                                                                                                     barrier (e.g. �99.60 kcal mol                 for a sodium ion in water compared
+Fig. 2    Fresh water yield as a function of temperature for when pure                                                           �1
+                                                                                                     to �72.44 kcal mol             for a sodium ion in decanoic acid).
+water is dissolved in decanoic acid and recovered upon cooling (open
+                                                                                                         The energy consumption of the laboratory batch process described
+square), saline water is dissolved in decanoic acid and pure water is
+                                                                          15                         herein was calculated and used to estimate the energy requirement of
+recovered (ﬁlled circle), and calculated from Hoerr’s                         estimates of
+                                                                                                     a continuous industrial process at a directional solvent extraction
+solubility of pure water in decanoic acid (broken blue line). As expected,
+                                                                                                     desalination plant. The primary energy consumption is the heat
+the yield is lower for saline water than for pure water. The salinity of the
+fresh water recovered from the saline solution (ﬁlled triangle) is in the                            required to elevate the temperature of the water-in-decanoic acid
+
+range of WHO (broken red line) and EPA (broken green line) limits.                                   emulsion. It is assumed that heat exchangers with a typical
+
+
+1674 | Energy Environ. Sci., 2011, 4, 1672–1675                                                                          This journal is ª The Royal Society of Chemistry 2011
+
+                                                                                                                                                       View Article Online
+
+
+                                                                                        provide such temperatures are abundant and inexpensive. Although
+
+                                                                                        the absolute energy consumption is high, the exergy of this energy is
+
+                                                                                        extremely low and thus we are utilizing energy that would otherwise
+
+                                                                                        be wasted. It is anticipated that in large systems, heat recuperation
+
+                                                                                        will be used to improve the system efﬁciency. Commercialization of
+
+                                                                                        such processes could lead to a drastic reduction in fuel and operating
+
+                                                                                        costs for desalination, which is critical to ensuring an affordable fresh
+
+                                                                                        water supply in the future. Further research into the identiﬁcation of
+
+                                                                                        other suitable directional solvents, understanding the physics of the
+
+                                                                                        process, and the development of industrial processes offers tremen-
+
+                                                                                        dous opportunity.
+
+
+
+                                                                                        Notes and references
+
+Fig. 4   Exergy consumption as a function of top operating temperature                   1 S. Hoffmann, Planet water: Investing in the world’s most valuable
+
+of process for directional solvent extraction (DSE) compared with liter-                    resource, 2009, John Wiley and Sons, Hoboken, NJ.
+                                         23–26                     23–25,27–29           2 United     Nation    Population     Fund,    Population     and    sustainable
+ature values for reverse osmosis,              multi-stage ﬂash               and
+                  30                                                                        development-Five years after Rio, 1997, 136, UNFPA, New York, NY.
+forward osmosis     Note that reverse osmosis uses electrical power and the
+                                                                                         3 National Research Council, Review of the desalination and water
+actual heat consumption from which this power is derived is also shown;
+                                                                                            puriﬁcation technology roadmap, 2004, National Academies Press,
+reverse and forward osmosis both use membranes; directional solvent
+                                                                                            Washington, DC.
+extraction is the only membrane-free process that can be fueled by very                  4 M. A. Shannon, et al, Nature, 2008, 452, 301.
+
+low temperature energy sources.                                                          5 R. F. Service, Science, 2006, 313, 1088.
+
+                                                                                         6 J. K. Holt, et al., Science, 2006, 312, 1034.
+
+                                                                                         7 S. J. Kim, S. H. Ko, K. H. Kang and J. Han, Nat. Nanotechnol., 2010,
+
+                                                                                            5, 297.
+effectiveness of 0.8 will be used to recuperate energy in the plant, thus
+                                                                                         8 A. Ophir and F. Lokiec, Desalination, 2005, 182, 187.
+the industrial energy requirement will be 20% of that in the laboratory
+                                                                                         9 J. R. McCutcheon, R. L. McGinnis and M. Elimelech, Desalination,
+(see ESI for more information†).
+                                                                                            2005, 174, 1.
+
+   To appreciate the beneﬁt of using low temperature sources, it is                     10 T. Y. Cath, A. E. Childress and M. Elimelech, J. Membr. Sci., 2006,
+
+                                                                                            281, 70.
+imperative to calculate the exergy consumption, which is the
+                                                                                        11 R. R. Davison, W. H. Smith and D. W. Hood, J. Chem. Eng. Data,
+maximum theoretical work that can be extracted, at Carnot efﬁ-
+                                                                                            1960, 5, 420.
+ciency, from the heat used to fuel the process and provides for fair                    12 R. R. Davison and D. W. Hood, Ind. Eng. Chem. Process Des. Dev.,
+
+comparison with the power requirements of reverse osmosis and                               1964, 3, 399.
+
+                                                                                        13 C. B. Ellis, Fresh water from the ocean: For cities, industry and
+multi-stage ﬂash processes. The comparison is depicted in Fig. 4,
+                                                                                            irrigation, 1954, Ronald Press, New York, NY.
+                                                                    15
+along with calculated exergy consumption from Hoerr’s                  estimates
+                                                                                        14 M. Hilder, J. Am. Oil Chem. Soc., 1968, 45, 703.
+
+(see ESI for details†). As may be noted, the exergy requirement of the                  15 C. W. Hoerr, W. Pool and A. Ralston, J. Am. Oil Chem. Soc., 1942,
+
+                                                                                            19, 126.
+directional solvent extraction process is similar to or lower than that
+                                                                         �              16 M. He, C. Sun and D. T. Chiu, Anal. Chem., 2004, 76, 1222.
+of multi-stage ﬂash for top operating temperatures below 70               C and
+                                                                                        17 A. Bajpayee, J. F. Edd, A. Chang and M. Toner, Anal. Chem., 2010,
+similar or lower than that of reverse osmosis for top operating                             82, 1288.
+                            �
+temperatures below 50        C.                                                         18 D. W. Green, R. H. Perry, Perry’s Chemical Engineers’ Handbook,
+
+                                                                                            2008, McGraw Hill, New York, NY.
+   As may be noted, we are currently employing gravitational sepa-
+                                                                                        19 Merck & Co., The Merck Index, 2006, 285, Merck Research Lab.,
+ration to recover fresh water from decanoic acid. This is a slow
+                                                                                            Whitehouse Station, NJ.
+
+process, and in order to expedite this process in an industrial system                  20 US Environmental Protection Agency, Drinking water contaminants,
+
+                                                                                            2006 (http://water.epa.gov/drink/contaminants/index.cfm#listsec).
+we are currently investigating the use of electrostatic coalescence.
+                                                                                        21 M. Pesek, J. Spicka and E. Samkova, Czech J. Anim. Sci., 2005, 50,
+Electrostatic coalescence is a very efﬁcient separation process, widely
+                                                                                            122.
+used in the oil industry, that only results in an additional energy
+                                                                                        22 R. V. Staton, D. S. Hartsough and K. M. Merz, J. Phys. Chem., 1993,
+                                                    31
+consumption of 0.2–2 kW h/1000 gallons.                Since the viscosity of               97, 11868.
+
+                                                                                        23 J. Miller, Review of water resources and desalination technologies,
+decanoic acid is less than that of crude oil, the process in this case
+                                                                                            2003, Sandia National Lab. Report 2003–0800.
+would be far more efﬁcient than that currently used in the oil
+                                                                                        24 A. K. Rajvanshi, Desalination, 1981, 36, 299.
+industry.                                                                               25 K. E. Thomas, Overview of village scale renewable energy powered
+
+                                                                                            desalination, 1997, National Renewable Energy Lab. report TP
+
+                                                                                            44022083.
+Conclusions
+                                                                                        26 O. Buros, The ABCs of Desalting, 2000, International Desalination
+
+                                                                                            Association, Topsﬁeld, MA.
+We demonstrate a novel desalination technology which promises to
+                                                                                        27 M. A. Darwish and N. M. Al-Najem, Appl. Therm. Eng., 2000, 20,
+be energy efﬁcient and cost effective. By using directional solvents,                       399.
+
+such as decanoic acid, which dissolve water but not salt, it is possible                28 O. A. Hamed, et al., Desalination, 2000, 128, 281.
+
+                                                                                        29 T. Younos and K. Tolou, J. Contemp. Water Res. Educ., 2005, 132,
+to design thermal desalination processes that utilize very low to mid
+                                                                                            27.
+temperature energy sources. We have shown that this process could
+                                                                                        30 L. McGinnis and M. Elimelech, Desalination, 2007, 207, 370.
+                                                       �
+be operated with temperatures as low as 40–50           C. Sources that could           31 G. M. Lee, G. W. Sams and J. P. Wagner, J. Electrost., 2001, 53, 1.
+
+
+
+
+
+This journal is ª The Royal Society of Chemistry 2011                                                            Energy Environ. Sci., 2011, 4, 1672–1675 | 1675
+

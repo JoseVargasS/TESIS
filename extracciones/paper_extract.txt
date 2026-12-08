@@ -1,0 +1,675 @@
+
+                                                                                                  Desalination and Water Treatment 317 (2024) 100208
+
+                                                                                                            Contents lists available at ScienceDirect
+
+
+                                                                                       Desalination and Water Treatment
+
+                                               journal homepage: www.sciencedirect.com/journal/desalination-and-water-treatment/
+
+
+
+Ethanol extraction desalination test using pre-treated mine wastewater
+                                                                                                                                                                                                                                                                                ]]
+                                                                                                                                                                                                                                                                        ]]
+concentrated by reverse osmosis                                                                                                                                                                                                                                       ]]]]]]
+
+                                                                   a,⁎                                                                         b                                                                       c
+Edgar E. Vásquez Salazar                                                 , Gorki Román Hernández                                                  , José A. Vargas Saavedra                                              ,
+                                                                      d
+Harold J. Villegas Romero
+a
+  Chemical Engineering Department (FIQ), Universidad Nacional de Trujillo (UNT), Trujillo, Perú
+b
+  Pontiﬁcia Universidad Católica del Perú (PUCP), Lima, Perú
+c
+  Universidad Nacional del Callao, Lima, Perú
+d
+  Universidad Nacional de Piura, Piura, Perú
+
+
+A R T I C L E                 I N F O                                                         A B S T R A C T
+
+Keywords:                                                                                     This article investigates the eﬃciency of using ethanol as the extracting solvent for the desalination of pre-
+Extracting solvent                                                                            treated mine wastewater. The wastewater, concentrated through reverse osmosis (RO), had a salinity of
+Ethanol extraction
+                                                                                              47,115.60 ppm before solvent extraction. Results showed that 13.31% of the salt was extracted via ethanol
+Thermal desalination
+                                                                                              extraction using a ratio of 85:15 (v/v) ethanol to RO concentrate at 55 °C. An average salinity reduction of
+Scaling ions
+                                                                                              46.04% was achieved. Ethanol was eﬀective in reducing scaling ions such as calcium and sulfate and, to a lesser
+Monovalent ions
+                                                                                              extent, magnesium. The highest removal eﬃciencies were achieved for the arsenic and manganese elements,
+                                                                                              despite their low inlet concentrations (0.299 ppm and 0.181 ppm, respectively). The removal eﬃciencies of
+                                                                                              monovalent ions were moderate. However, the results revealed concerning levels of iron, lithium, and boron,
+                                                                                              showing a high concentration of the two last elements in the product water. This study shows the signiﬁcance of
+                                                                                              ethanol extraction desalination as a viable alternative to thermal desalination processes, especially for gen-
+                                                                                              erating water that meets speciﬁc end-use needs.
+
+
+1. Introduction                                                                                                                                                Saline streams with very high salt concentrations and co-presence of
+                                                                                                                                                         other contaminants, such as mining wastewater, pose considerable
+      Wastewater from hypersaline brines is an emerging environ-                                                                                         technical challenges during treatment due to the stricter environmental
+mental concern [1]. Current management strategies for high-salinity                                                                                      restrictions imposed by each country [5]. In addition to the challenge of
+waste streams are unsustainable, and concentrated brines are gen-                                                                                        compliance with environmental regulations and the technical chal-
+erally diﬃcult to manage [2,3]. The disposal methods of direct dis-                                                                                      lenges          associated              with         conventional                  treatment               and        desalination
+charge into receiving bodies or sewers, as well as deep well injection,                                                                                  methods owing to the presence of high salt concentrations, hypersaline
+are not only risky practices that can aﬀect the environment and water                                                                                    brines consistently exhibit high-scaling propensity. A range of sparingly
+resources but can also be costly [2]. The primary brine management                                                                                       soluble salts, such as calcium, magnesium, sulfates, carbonates, and
+strategies, such as evaporation ponds and deep well injection, present                                                                                   other multivalent cations, are commonly found in these high-salinity
+important constraints, including limited infrastructure in remote lo-                                                                                    streams, which further present scaling problems during treatment [1].
+cations, the need for transporting brines over long distances, and                                                                                             Nowadays, saline stream management has increasingly shifted to-
+land use restrictions. Therefore, the eﬃcient treatment of hypersaline                                                                                   wards desalination, which can oﬀer both environmental and economic
+brines is essential for the processing of zero liquid discharge and                                                                                      beneﬁts compared to existing methods [6]. However, established
+minimally sustainable industrial wastewater [3,4]. Desalinating                                                                                          technologies for seawater and brackish water desalination are ill-suited
+these saline streams can facilitate brine management by reducing the                                                                                     to handle high-salinity streams, and the desalination techniques used
+volume of the dewatered brine, facilitating subsequent disposal,                                                                                         for separating water from high-salinity brines are expensive, compli-
+while also producing water for reuse, including ﬁt-for-purpose                                                                                           cated, and energy-intensive [7]. For instance, the very high hydraulic
+applications [5,6].                                                                                                                                      pressures required to overcome the osmotic pressure associated with
+
+
+   ⁎
+      Corresponding author.
+      E-mail address: edgarenrique231275@gmail.com (E.E. Vásquez Salazar).
+
+https://doi.org/10.1016/j.dwt.2024.100208
+Received 29 January 2024; Received in revised form 29 January 2024; Accepted 31 January 2024
+1944-3986/© 2024 The Author(s). Published by Elsevier Inc. This is an open access article under the CC BY-NC-ND license (http://creativecommons.org/licenses/by-
+nc-nd/4.0/).
+
+E.E. Vásquez Salazar, G.R. Hernández, J.A. Vargas Saavedra et al.                                                                 Desalination and Water Treatment 317 (2024) 100208
+
+high salt concentrations surpass the limit pressure of conventional re-                            The principle of this technology is based on the use of a special
+verse osmosis membrane modules [5]. Currently, evaporative technol-                           solvent called directional solvent, which has the following special
+ogies such as ﬂash evaporation, distillation, and mechanical vapor                            characteristics: 1) The solvent can dissolve water from a saline solution;
+compression (MVC) are the prevailing processes for desalinating highly                        2) the water solubility increases with temperature; 3) the solvent is
+concentrated brines, and these are integrated into industrial brine                           virtually insoluble in water at a certain temperature; and 4) the solvent
+concentrators or crystallizers [5,8]. These processes produce freshwater                      does not dissolve salts [15,16]. This technology has the following ad-
+and highly saturated brine, which can be further concentrated in                              ditional advantages: a) It is membrane-free, b) it uses moderate oper-
+crystallizers to achieve zero-liquid discharge (ZLD) [3].                                     ating temperatures (40 °C - 60 °C); and c) it allows for the solvent to be
+    Conventional ZLD systems typically comprise a thermal brine con-                          recycled after water separation [7,16].
+centrator to dewater the saline feedwater by evaporation to near sa-                               The overall process consists of the following stages: 1) formation of
+turation and a thermal crystallizer to vaporize more water and further                        the saline water-solvent emulsion; 2) heating of the emulsion to dis-
+concentrate the feed past saturation, precipitating mineral salts and                         solve the water into the solvent; 3) removal and sedimentation of the
+other dissolved solids. A typical ZLD system consists of three stages: (a)                    brine phase; and 4) separation of product water from the solvent [17].
+preconcentration, (b) evaporation, and (c) crystallization. In the ﬁrst                            Considering the foregoing, this study evaluates the performance of
+stage, water recovery and minimization of the brine´s volume are                              the ethanol extraction desalination process in concentrated reverse
+achieved through membrane-based technologies. This stage is im-                               osmosis wastewater previously pre-treated and post-treated through the
+portant for the system as it signiﬁcantly reduces the size of the next two                    following processes: chemical precipitation, sedimentation, macro-
+stages, which are costly. In the next two stages, water recovery, mini-                       ﬁltration, ultraﬁltration, and reverse osmosis (Fig. 1). The overarching
+mization of the brine´s volume, and production of a solid product are                         goal of this article is to demonstrate the eﬃciency of removing the main
+achieved mainly through thermal-based technologies [2,9].                                     compounds found in concentrated reverse osmosis wastewater, in-
+    While high-salinity desalination and zero-liquid discharge (ZLD) are                      cluding chlorides, sulfates, calcium, magnesium, arsenic, manganese,
+increasingly attractive treatment options, the high salt and scaling ion                      iron, potassium, sodium, lithium, and boron.
+contents present technical diﬃculties for existing desalination tech-
+nologies [6].
+    Zero-liquid discharge (ZLD) technologies are of particular interest                       2. Materials and methods
+for high-salinity stream treatment. These technologies can virtually
+recover all the water from the saline stream, leaving solids as the only                      2.1. Study material
+waste product. These solids can be then processed to recover mineral
+by-products of value. The environmental impacts and pollution risks                                The study material is comprised of chemically precipitated, sedi-
+can be reduced, and the small volume of remaining solids can be dis-                          mentated, macroﬁltered, and ultraﬁltered pre-treated mine wastewater,
+posed of. Several studies have determined that ZLD technologies will                          as well as concentrated wastewater that has been post-treated via re-
+play an important role for inland desalination [6]. However, the op-                          verse osmosis process. The concentrated reverse osmosis wastewater
+erational diﬃculties and high operating costs resulting from ZLD                              used in this experiment was collected as a composite sample after
+technology such as mechanical vapor compression (MVC) in the si-                              running the water treatment plant for seven days of continuous op-
+multaneous crystallization process of complex wastewater [10] have                            eration (Fig. 1). The water treatment plant was supplied with water
+led to the search for new desalination alternatives with greater opera-                       from the mine drilling process. The characteristics of the untreated
+tional ﬂexibility and lower process costs. Solvent extraction, for in-                        reverse osmosis concentrate are shown in Table 1.
+stance, is a separation method widely employed for chemical en-
+gineering processes, and it is a relatively inexpensive, simple, and
+eﬀective separation technique used in a wide range of industries [8].                         2.2. Experimental equipment
+The application of solvent extraction for desalination was ﬁrst explored
+by Hood and Davison in the 1960 s, who used amines as solvents, and                                An experimental test was conducted to evaluate the extraction de-
+by Johnson in the 1970 s, who proposed using mixtures of alcohols and                         salination process at a laboratory level. The desalination test comprised
+nitriles as primary solvents and mixtures of alkylbenzenes and paraf-                         the following process stages: 1) solvent-brine liquid extraction; 2) raf-
+ﬁnic compounds as secondary solvents [11]. However, these solvents                            ﬁnate separation; 3) raﬃnate ﬁltration; and 4) separation of the pro-
+were deemed ineﬀective due to the signiﬁcant solvent residue in the                           duct water from the solvent. The system received wastewater that had
+recovered water and toxicity risks [12]. Currently, diﬀerent solvents are                     undergone various industrial-level treatment processes, including che-
+being tested to identify the most suitable solvent with higher product                        mical precipitation, sedimentation, macroﬁltration, ultraﬁltration, and
+water yield, lower toxicity, and lower water solubility, and many ex-                         reverse osmosis. Fig. 1 displays the ﬂow diagram of the process.
+perimental studies have demonstrated desalination capabilities for a                               For the experimental stage, the following materials were used: 1
+range of solvent classes [13].                                                                Finezza FZ-202D3N heater, 1 VELP SCIETIFICA JLT4 jar test equip-
+    The use of ethanol as an extraction solvent is the most suitable                          ment, 1 Isolab separating funnel of 1.0 L capacity, 1 Isolab Kitasato
+technical alternative for this study due to its ease of handling, logistics,                  ﬂask of 1.0 L capacity, 1 ROCKER 610 vacuum pump, 1.0 µm ﬁlter
+recovery, and lower toxicity [11]. Solvent extraction desalination (SED)                      papers from Pall corporation, 1 Henkel Bq 003 analytical precision
+has been reported as a promising alternative emerging technology for                          balance, 1 Eurolab thermostat oven, 1 three-mouth Biohall bottle of
+the desalination of high-salinity brines [14], despite being an immature                      1.0 L capacity, 1 Thermo Scientiﬁc Electrothermal 04641–45 heating
+technology still in the research phase.                                                       blanket with stirring, 1 laboratory fractional distillation equipment
+    Nowadays, solvent-based technologies can be conceptually cate-                            with Vigreux type column, 1 frosted nozzle measuring cylinder of 1.0 L
+gorized into two signiﬁcant classiﬁcations: (a) solvent-driven water                          capacity, 1 IWAKI EH-E31 cooling water pump, 1 HANNA Hi 98501
+extraction (SDWE) and (b) solvent-driven fractional crystallization                           digital thermometer, 1 WTW cond 3210 conductivity meter, 1 Eurolab
+(SDFC). The SDWE desalination entails the selective solvation of water                        graduated cylinder of 250 ml capacity, 2 Pyrex beakers of 50 ml capa-
+over salts through directional solubility, extracting water into the or-                      city, 2 Eurolab 70 mm diameter watch moons, and 1 Eurotech alcohol
+ganic-rich phase, while retaining the inorganic salts in the aqueous-rich                     degree meter.
+phase. The SDFC desalination involves the dissolution of a solvent into                            This experiment utilized 96° G.L ethanol as an extraction solvent for
+a concentrated aqueous solution, inducing the crystallization of the salt                     treating mine wastewater RO concentrate. The experimental process
+contained therein [4].                                                                        scheme is illustrated in Fig. 2.
+
+                                                                                           2
+
+E.E. Vásquez Salazar, G.R. Hernández, J.A. Vargas Saavedra et al.                                                                                   Desalination and Water Treatment 317 (2024) 100208
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                           Fig. 1. Water treatment plant ﬂow diagram.
+
+                                                                                                           ratio of 85:15 (680 ml ethanol:120 ml RO concentrate); 2) extraction
+Table 1
+                                                                                                           temperature of 55 °C; 3) stirring velocity of 300 RPM; 4) stirring time of
+Characteristics of the untreated reverse osmosis concentrate supplied to the
+                                                                                                           5 min; and 5) sedimentation time of 20 min.
+ethanol extraction desalination system.
+                                                                                                                The extraction liquid process was carried out using jar test equip-
+  Parameter                                               Units                      Quantity
+                                                                                                           ment. The sedimentation process involved the use of a separation
+                                                                                                           funnel. The precipitated salt was passed through a vacuum ﬁltration
+  pH                                                      -                          7.100
+  Speciﬁc conductivity                                    us/cm                      55,800.000            process using 1.0 µm ﬁlter paper. The precipitated salt percentage was
+  Total dissolved solids (TDS)                            mg/L                       47,115.600            ﬁnally determined through drying.
+  Total hardness (as mg/L CaCO3)                          mg/L                       988.000
+                                                                                                                The ﬁltrate solution from the extract and raﬃnate underwent a
+  Total organic carbon (TOC)                              mg/L                       < 1.000
+                                                                                                           fractional distillation process (Vigreux column) to recover the ethanol
+  Chlorides                                               mg/L                       19,105.500
+                                                                                                           solvent for reuse and for the separation of product water. The experi-
+  Sulfates                                                mg/L                       3,528.000
+  Calcium                                                 mg/L                       256.390               mental tests consisted of four extraction cycles. The ﬁrst extraction
+  Magnesium                                               mg/L                       77.010
+                                                                                                           cycle utilized pristine ethanol, while the subsequent extraction cycles
+  Arsenic                                                 mg/L                       0.299
+                                                                                                           utilized ethanol recovered through fractional distillation.
+  Manganese                                               mg/L                       0.181
+  Iron                                                    mg/L                       0.050
+  Potassium                                               mg/L                       806.340               2.4. Control and analysis
+  Sodium                                                  mg/L                       13,972.570
+  Lithium                                                 mg/L                       77.692
+                                                                                                           2.4.1. Parameters measured during the experiment
+  Boron                                                   mg/L                       548.296
+                                                                                                                All parameters were analyzed considering the following standard
+Source: Plant process laboratory (2023)                                                                    procedures:
+                                                                                                                                                                                                        +
+                                                                                                                pH (Standard methods: Electrometric Method. Part - 4500- H                                  B),
+2.3. Method                                                                                                sulfates (Standard methods: Turbidimetric Method. Part – 4500 –
+                                                                                                                 2-
+                                                                                                           SO4     ), total hardness (Standard methods: EDTA Titrimetric Method.
+    An ethanol extraction desalination laboratory test was established to                                  Part     –    2340 C       –   Hardness),         conductivity         (Standard        methods:
+evaluate the salinity removal eﬃciency of mine wastewater con-                                             Laboratory Method. Part - 2510 B – Conductivity), total dissolved
+centrated by reverse osmosis. The test progressed through the following                                    solids (Standard methods: Total Dissolved Solids Dried at 180 °C
+stages: 1) liquid extraction: ethanol-reverse osmosis concentrate mix-                                     Method. Part 2540 C), total solids (Standard methods: Total Solids
+ture; 2) raﬃnate separation (precipitated salt) from biphasic mixture of                                   Dried at 103 – 105 °C Method. Part 2540 B), chlorides (Standard
+                                                                                                                                                                                                  -
+ethanol-brine; 3) precipitated salt ﬁltration; 4) salt drying; and 5) se-                                  methods: Chloride Argentometric Method. Part - 4500 – Cl                                 B), total
+paration of ethanol from product water through fractional distillation.                                    organic carbon (European Standard: Guidelines for the determination
+    A series of preliminary extraction tests were conducted using a                                        of total organic carbon and dissolved organic carbon - UNE-EN 1484).
+mixture of 70:30 ethanol to RO concentrate (560 ml ethanol: 240 ml RO                                      Elements: arsenic, boron, calcium, iron, potassium, lithium, magne-
+concentrate), at a stirring velocity of 300 RPM for 5 min, respectively,                                   sium, manganese, and sodium. (Determination of metals and trace
+followed by sedimentation for 20 min. In this phase, the extraction                                        elements in water and wastes by inductively coupled plasma–atomic.
+temperatures of 20 °C, 40 °C, and 55 °C were tested. The main aim was                                      Emission Spectrometry EPA Method 200.7) [18–20].
+to determine the optimal extraction temperature and percentage of                                               The analysis of the results focused on evaluating the ethanol desa-
+precipitated salt. By using the optimal extraction temperature, the ex-                                    lination eﬃciency and the ionic removal of the main components of the
+periments were replicated at diﬀerent ethanol-RO concentrate volu-                                         industrial wastewater.
+metric ratios. The tests were carried out at the following ethanol-RO
+concentrate mixture ratios: 70:30 (560 ml ethanol:240 ml RO con-                                           3. Results and discussion
+centrate), 85:15 (680 ml ethanol:120 ml RO concentrate), and 95:15
+(760 ml ethanol:40 ml RO concentrate).                                                                          The solvent extraction desalination (SED) technology is based
+    The ﬁnal experiment tests were carried out using the optimal                                           mainly on the concept that organic solvents possess hydrophilic moi-
+parameters found in the ﬁrst phase. These tests were conducted under                                       eties that form hydrogen bonds and other polar interactions between
+the following operating conditions: 1) ethanol: RO concentrate mixture                                     the extracting solvent and water molecules, allowing for selective
+
+                                                                                                       3
+
+E.E. Vásquez Salazar, G.R. Hernández, J.A. Vargas Saavedra et al.                                                                         Desalination and Water Treatment 317 (2024) 100208
+
+
+
+
+
+
+
+
+
+
+
+                                             Fig. 2. Diagram illustrating the ethanol extraction desalination laboratory experiment.
+
+
+
+
+
+                                  Fig. 3. Mechanism of hydrogen bond formation between the ethanol molecule and the water molecules.
+solvation of water from the brine [8]. This study assumes that the
+ethanol O-H groups facilitate the formation of hydrogen bonds with                                  Table 2
+                                                                                                    Temperature-extracted salt percentage.
+water molecules from the saline brine. While this chain end is hydro-
+philic, the rest of the molecule, composed of CH                    and CH      groups, is
+                                                                 2            3                       Test                        Temperature (°C)                         Salt percentage (%)
+hydrophobic. The proposed mechanism for the formation of hydrogen
+bonds between the ethanol molecule and water molecules is depicted in                                 T 1                         20                                       9.16
+                                                                                                      T 2                         40                                       7.81
+Fig. 3.
+                                                                                                      T 3                         55                                       7.02
+    Hao Foo et al. [4] showed two important conceptual classiﬁcations
+governing the solvent extraction desalination process. These classiﬁ-                               Source: Plant process laboratory (2023)
+cations are referred to as a) solvent-driven water extraction (SDWE) and
+b) solvent-driven fractional crystallization (SDFC). According to this
+conceptualization, the solvent under study (ethanol) falls under the
+SDFC process. In this process, the solvent is miscible in water, inducing
+solute saturation in an aqueous solution, while the liquid portion of the
+mixture remains a single phase, allowing for the isolation of any pre-
+cipitated solids. This study focuses on evaluating the eﬃciency of the
+SDFC process in removing inorganic ions from saline streams.
+    Table 2 (Fig. 4) presents the results of the preliminary rehearsal
+carried out at an ethanol-RO concentrate mixture ratio of 70:30 (560 ml
+ethanol: 240 ml RO concentrate), and extraction temperatures of 20 °C,
+40 °C, and 55 °C.
+    Results show that at a lower extraction temperature, a higher per-
+centage of extracted salt is achieved. However, it was observed that at a
+lower extraction temperature, the formation and nucleation processes
+of crystals are hindered, resulting in a decrease in the ﬁltration rate
+(Table 3, Fig. 5).                                                                                      Fig. 4. Graph depicting the relationship between salt and temperature.
+                                                                                                4
+
+E.E. Vásquez Salazar, G.R. Hernández, J.A. Vargas Saavedra et al.                                                                                 Desalination and Water Treatment 317 (2024) 100208
+
+Table 3                                                                                                   extraction percentage is balanced by a mixing ratio of 85:15 (v/v),
+Temperature-ﬁltration rate.                                                                               presenting an asymptotic trend at greater volumetric ratios. This result
+                                                                                                          shows that 96°GL ethanol achieved the maximum salt extraction at a
+  Test                      Temperature (°C)                          Filtration rate (ml/min)
+                                                                                                          mixing ratio of 85:15 (v/v).
+  T 1                       20                                         7.53                                    The ﬁnal tests of the ethanol extraction desalination experiment
+  T 2                       35                                        13.36
+                                                                                                          included the solvent recovery stage through the fractional distillation
+  T 3                       50                                        15.58
+                                                                                                          process. In this stage, four distillation cycles were carried out using
+Source: Plant process laboratory (2023)                                                                   diﬀerent concentrations of ethanol. In cycle 0, ethanol with a strength
+                                                                                                          of 96° GL was used, followed by recovered ethanol with strengths of
+                                                                                                          91.36° GL in cycle 1, 90.88° GL in cycle 2, and 90.39° GL in cycle 3.
+                                                                                                          Table 5 (Fig. 9) shows the extracted salt percentage per distillation
+                                                                                                          cycle, while Table 6 (Fig. 10) illustrates the variation in alcoholic grade
+                                                                                                          through each distillation cycle.
+                                                                                                               Table 5 (Fig. 9) and Table 6 (Fig. 10) show that the level of salt
+                                                                                                          extraction depends on the ethanol alcoholic grade (13.31% of extracted
+                                                                                                          salt for 96.00° GL ethanol in cycle 0). The level of extracted salt slightly
+                                                                                                          decreases through the distillation cycles as the alcoholic grade de-
+                                                                                                          creases, resulting in a slight increase in the volumetric loss percentage
+                                                                                                          through the distillation cycles (Table 7, Fig. 11). The results of the salt
+                                                                                                          extraction, alcoholic grade recovery, and volumetric loss percentage
+                                                                                                          exhibit little variability between cycles 2 and 3. For 90.88° GL ethanol,
+                                                                                                          12.51% of salt was extracted with a volumetric loss of 8.56%. Similarly,
+                                                                                                          for 90.39° GL ethanol, 12.44% of salt was extracted with a volumetric
+Fig. 5. Graph depicting the relationship between ﬁltration rate and tempera-                              loss of 8.94%. These results conﬁrm that the process presents relative
+ture.                                                                                                     stability from the second distillation cycle onward. In this ﬁrst stage,
+                                                                                                          the laboratory results are favorable to the development of this process.
+    Fig. 6 clearly illustrates the formation of small needlelike crystals,                                The eﬃciency and performance processes play an important role in the
+indicating the dominant role of the pore-blocking mechanism. Under                                        scaling-up stage, and this should be validated through piloting tests.
+these conditions, scaling up to a pilot stage would not be technically                                         Table 8 presents the characteristics of the product water obtained
+feasible.                                                                                                 from the distillation cycles.
+    Rehearsal results carried out at temperatures of 40 °C and 55 °C al-                                       Table 8 presents the results of the product water quality obtained
+lowed for a stable sedimentation process and a more robust and better                                     through the distillation cycles. Results show a reduction in salinity of
+ﬁlterability of the solid. Unlike the test performed at a temperature of                                  46.16%, 43.94%, and 48.03% compared to the salinity of RO con-
+20 °C, the cake formation mechanism played a dominant role at these                                       centrate (Table 1), through distillation cycles 1, 2, and 3, respectively.
+temperatures, as depicted in Fig. 7. Under these conditions, scaling up                                   The lower salinity achieved is mainly related to the reduction rates of
+to a pilot scale would be technically feasible compared to previous                                       the following components: total hardness (73.99–75.71%), chlorides
+experiments.                                                                                              (11.26–14.76%), sodium (24.95–26.17%), potassium (14.57–16.42%),
+    The results obtained in the previous tests allowed to select the value                                sulfates       (90.82–96.09%),            calcium        (98.69–98.97%),            magnesium
+of 55 °C as the optimal extraction temperature, achieving the formation                                   (27.14–35.30%), lithium (2.46–13.87%), arsenic (97.32%), and man-
+of a compact cake with the best ﬁlterability. The second stage of the                                     ganese (94.48–97.24%). The ion removal percentages show that the
+preliminary experiments was performed using the optimal extraction                                        ethanol extraction desalination process is highly eﬃcient in the re-
+temperature at diﬀerent mixing ratios of ethanol and RO concentrate.                                      duction of ions responsible for scaling processes such as calcium, sul-
+The study examined diﬀerent ethanol-RO concentrate mixture ratios,                                        fates, and, to a lesser extent, magnesium. It is also important to mention
+including      70:30      (560 ml      ethanol:240 ml          RO     concentrate),        85:15          that the ethanol extraction process has demonstrated eﬃciency in the
+(680 ml       ethanol:120 ml          RO      concentrate),         and      95:15       (760 ml          removal of arsenic and manganese elements. In the case of arsenic, a
+ethanol:40 ml RO concentrate). The aim of this phase was to determine                                     concentration of < 0.008 ppm was achieved, lower than the Peruvian
+the optimal salt extraction ratio. Table 4 (Fig. 8) showed that the salt                                  environmental quality standard (< 0.100 ppm), despite its low inlet
+
+
+
+
+
+
+
+
+
+
+
+
+                                             Fig. 6. Images depicting small needlelike crystals (left) and 1.0 µm blocked ﬁlters (right).
+
+                                                                                                      5
+
+E.E. Vásquez Salazar, G.R. Hernández, J.A. Vargas Saavedra et al.                                                                                      Desalination and Water Treatment 317 (2024) 100208
+
+
+
+
+
+
+
+
+
+                              Fig. 7. Images depicting the precipitated solid (left), ﬁltered salt at 40 °C (center), and ﬁltered salt at 55 °C (right).
+Table 4
+Ethanol percentage-salt percentage.
+  Test          Volumetric rate: ethanol -                         Ethanol (%)             Salt (%)
+                concentrate
+  T 1           95:5 (96° GL)                                      89.01                   13.47
+  T 2           85: 15 (96° GL)                                    77.53                   13.31
+  T 3           85:15 (91° GL)                                     72.71                   12.51
+  T 4           70:30 (96° GL)                                     61.40                    7.81
+Source: Plant process laboratory (2023)
+
+
+                                                                                                              Fig. 9. Graph depicting the relationship between % salt and distillation cycle.
+                                                                                                              Table 6
+                                                                                                              Alcoholic grade (°GL) – distillation cycle.
+                                                                                                                Test                         Distillation cycle                          Alcoholic grade (°GL)
+                                                                                                                T 1                          Cycle 0                                     96.00
+                                                                                                                T 2                          Cycle 1                                     91.36
+                                                                                                                T 3                          Cycle 2                                     90.88
+                                                                                                                T 4                          Cycle 3                                     90.39
+                                                                                                              Source: Plant process laboratory (2023)
+    Fig. 8. Graph depicting the relationship between % salt and % ethanol.
+Table 5
+Distillation cycle -% salt.
+  Test                                  Distillation cycle                                   % Salt
+  T 1                                   Cycle 1                                              13.31
+  T 2                                   Cycle 2                                              12.51
+  T 3                                   Cycle 3                                              12.44
+Source: Plant process laboratory (2023)
+concentration level (0.299 ppm). For manganese concentration levels
+(0.181 ppm), although this element already complied with the Peruvian
+environmental quality standard (< 0.200 ppm), the extraction process
+achieved values lower than the inlet concentration level (0.011 ppm).
+However, the SED process has not been eﬃcient in iron removal, showing
+a low concentration reduction (0.00 −10.00%). The concentration re-                                           Fig. 10. Graph depicting the relationship between alcoholic grade (°GL) and
+duction levels of lithium (2.46–13.87%) and boron (9.91–12.14%) were                                          distillation cycle.
+
+                                                                                                         6
+
+E.E. Vásquez Salazar, G.R. Hernández, J.A. Vargas Saavedra et al.                                                                                         Desalination and Water Treatment 317 (2024) 100208
+
+Table 7                                                                                                         Table 9
+Distillation cycle -% volumetric loss of ethanol.                                                               Removal eﬃciency rates for SED, RO, and MVC processes.
+
+  Test                     Distillation cycle                      % Volumetric loss of ethanol                   Parameter                              SED (%)             RO (Double pass)              MVC (%)
+                                                                                                                                                                             (%)
+  T 1                      Cycle 1                                 5.93
+  T 2                      Cycle 2                                 8.56                                           Total dissolved solids                 46.04               99.48                         99.96
+  T 3                      Cycle 3                                 8.94                                                (TDS)
+                                                                                                                  Chlorides                              13.01               99.47                         99.99
+Source: Plant process laboratory (2023)                                                                           Sulfates                               92.99               99.45                         99.81
+                                                                                                                  Calcium                                98.80               99.67                         99.90
+                                                                                                                  Magnesium                              30.71               99.91                         99.93
+                                                                                                                  Arsenic                                97.32               99.98                         99.81
+                                                                                                                  Manganese                              95.58               99.80                         99.33
+                                                                                                                  Iron                                    4.67               98.72                         95.47
+                                                                                                                  Potassium                              15.41               99.77                         99.99
+                                                                                                                  Sodium                                 25.56               99.71                         99.99
+                                                                                                                  Lithium                                 8.16               99.92                         99.99
+                                                                                                                  Boron                                  11.03               99.79                         99.97
+
+                                                                                                                Source: SED process experimental data – operational data from RO and MVC
+                                                                                                                processes
+
+                                                                                                                     The reuse of ethanol in successive extractions after the ethanol re-
+                                                                                                                covery process through fractional distillation has proven to be techni-
+                                                                                                                cally feasible at this stage of experimentation. The ethanol volumetric
+                                                                                                                losses were low, as conﬁrmed by the low total organic carbon (TOC)
+                                                                                                                concentration in the product water (TOC < 1.00 ppm) throughout the
+Fig. 11. Graph depicting the relationship between volumetric loss of ethanol                                    performed distillation cycles. The average volumetric ethanol losses for
+and distillation cycle.                                                                                         cycles 1 and 2 have been determined to be 8.75% (Table 7, Fig. 11),
+                                                                                                                with a small decreasing variability between both cycles (4.25%). This
+                                                                                                                variability could be associated with the decreasing trend of the alco-
+not good, achieving low removal eﬃciencies and high average con-                                                holic grade through the distillation cycles (Table 6, Fig. 10), and the
+centration values in the product water of 71.348 ppm and 487.840 ppm                                            possible lack of airtightness of the components of the fractional dis-
+for lithium and boron, respectively. These elements could be removed in a                                       tillation equipment used in the experiment.
+post-treatment stage using membrane technology.                                                                      Although the product water quality obtained from the desalination
+    While the SED process has a lower salinity reduction eﬃciency                                               process by ethanol extraction has not reached the established limits for
+compared to membrane-based and thermal-based desalination tech-                                                 its use as drinking or irrigation water, it is suitable for speciﬁc end uses
+nologies such as RO and MVC, which achieve average salinity reduction                                           and for a subsequent reverse osmosis puriﬁcation process. The opera-
+eﬃciencies of 99.48% to 99.96% (Table 9), SED technology has the                                                tional ﬂexibility of the SED process compared to the operational diﬃ-
+advantage of being a membrane-less and non-evaporative desalination                                             culty of the simultaneous crystallization processes in multi-component
+technology, avoiding the inescapable scaling problems in RO mem-                                                systems by the MVC process, as well as the high energy costs of the last
+branes and thermal processes. Another important beneﬁt of the SED                                               process compared to the reprocessing operation of the SED product
+process studied in this experiment is that it is not intensive in thermal                                       water by reverse osmosis, make SED technology a promising techno-
+energy compared to thermal processes used for water separation. Fur-                                            logical alternative for speciﬁc applications.
+thermore, SED technology can treat hypersaline streams composed of                                                   Fig. 12 compares the electrical energy costs for the MVC process
+multi-components without requiring pre-treatment. This sets it apart                                            with the theoretical energy cost that would represent the treatment of
+from other desalination technologies like RO and MVC, which are not                                             the SED-produced water by reverse osmosis. To estimate the electrical
+able to handle such streams without pre-treatment. [21,22].                                                     energy costs associated with the treatment of SED-produced water using
+
+Table 8
+Characteristics of the product water and removal eﬃciency obtained from the distillation cycles 1, 2, and 3.
+
+  Parameter                                   Units          Produced water Cycle - 1               %              Produced water Cycle - 2               %              Produced water Cycle - 3              %
+
+  pH                                          -              8.120                                  -              8.280                                  -              8.080                                 -
+  Speciﬁc conductivity                        us/cm          31,600.000                             -              32,900.000                             -              30,500.000                            -
+  Total dissolved solids (TDS)                mg/L           25,367.300                             46.16          26,410.800                             43.94          24,484.200                            48.03
+  Total hardness (mg/L CaCO         )         mg/L           255.000                                74.19          240.000                                75.71          257.000                               73.99
+                                   3
+  Total organic carbon (TOC)                  mg/L            < 1.000                               -               < 1.000                               -              < 1.000                               -
+  Chlorides                                   mg/L           16,620.150                             13.01          16,286.200                             14.76          16,953.900                            11.26
+  Sulfates                                    mg/L           138.000                                96.09          280.000                                92.06          324.00                                90.82
+  Calcium                                     mg/L           3.200                                  98.75          2.640                                  98.97          3.350                                 98.69
+  Magnesium                                   mg/L           49.825                                 35.30          54.145                                 29.69          56.105                                27.14
+  Arsenic                                     mg/L            < 0.008                               97.32           < 0.008                               97.32          < 0.008                               97.32
+  Manganese                                   mg/L           0.010                                  94.48          0.005                                  97.24          0.010                                 94.48
+  Iron                                        mg/L           0.050                                  0.00           0.045                                  10.00          0.048                                 4.00
+  Potassium                                   mg/L           683.440                                15.24          673.945                                16.42          688.860                               14.57
+  Sodium                                      mg/L           10,402.26                              25.55          10,315.645                             26.17          10,486.880                            24.95
+  Lithium                                     mg/L           75.781                                 2.46           71.348                                 8.16           66.915                                13.87
+  Boron                                       mg/L           487.800                                11.03          493.961                                9.91           481.758                               12.14
+
+Source: Plant process laboratory (2023)
+
+
+                                                                                                           7
+
+E.E. Vásquez Salazar, G.R. Hernández, J.A. Vargas Saavedra et al.                                                                     Desalination and Water Treatment 317 (2024) 100208
+
+                                                                                                 sodium chloride (̴ 100 g/L TDS) and ﬁeld-derived (82.1 g/L TDS) con-
+                                                                                                 centrated brines. The results of the study concluded that the amount of
+                                                                                                 water recovered, and its salinity were highest for polypropylene glycol
+                                                                                                 at 425 g/mol (lowest molecular weight) and lowest for polypropylene
+                                                                                                 glycol at 1000 g/mol (highest molecular weight). In the case of the
+                                                                                                 polypropylene glycol of 725 g/mol (intermediate molecular weight),
+                                                                                                 this provided the best balance between water recovery and salt rejec-
+                                                                                                 tion, achieving water with low salinity (< 1.6% w/w of sodium
+                                                                                                 chloride) from a ﬁeld-derived brine (drill tailings) for a 20:1 solvent:-
+                                                                                                 feed ratio.
+                                                                                                      In their study presented in Table 11, Garciadiego et al. [16] high-
+                                                                                                 lighted diﬀerent water quality levels (salinity), appropriate end uses,
+                                                                                                 and candidate desalination technologies.
+                                                                                                      At present, a more complete understanding of the main phenomena
+                                                                                                 that govern the SED process is still required, particularly in terms of the
+Fig. 12. Graph depicting the speciﬁc energy consumption of the reverse os-
+                                                                                                 thermodynamic phase behavior and transport kinetics (principles that
+mosis and MVC units.
+                                                                                                 govern the transport of solvent, water, and salt molecules in a biphasic
+                                                                                                 system; interactions between the components at diﬀerent salinities and
+                                                                                                 temperatures; the role of solvent position; the eﬀect of diﬀerent ste-
+reverse osmosis, the characteristics of SED-produced water were used,                            reochemical arrangements; the thermal eﬀects on the solvation beha-
+and the electrical energy costs were projected using the Wave DUPONT                             vior, etc.) [5,7]. There are several thermodynamic mechanisms pro-
+software. (The projection was carried out without considering the en-                            posed to explain the observed diﬀerences in the salts’ solubility,
+ergy recovery device).                                                                           including the ion aﬃnity for the higher dielectric constants of water
+    Results in Fig. 12 reveal that the treatment of SED-produced water                           compared to the extracting solvent, molecular dynamic simulations
+using reverse osmosis represents an electrical energy cost that is 11.69                         (analysis of solvation behavior using thermodynamic integration for
+times lower than the MVC process. The thermal energy costs were not                              calculation of the solvation free energy of water), etc. [7]. Currently,
+evaluated in this phase of the study, but it is presumed, due to the                             there are not many studies applied to mining wastewater that evaluate
+diﬀerence in volatility of the components to be separated, that the                              the ionic removal behavior through the SED process. Most experimental
+thermal energy costs of distilling ethanol will be lower than the thermal                        studies of SED processes have been performed with brines prepared at
+energy costs of evaporating water.                                                               the laboratory level using reagent-grade chemicals. The general objec-
+    Ferraro et al. [23] showed satisfactory results regarding the use of                         tive of this study was to quantify the ion removal eﬃciency of mining
+ethanol as an extraction solvent for sodium chloride in industrial was-                          wastewater through the ethanol extraction desalination process. Al-
+tewater. In this study, the salt load of wastewater generated during the                         though SED technology is in the development and research phase, re-
+salting process of codﬁsh was successfully reduced by ethanol extrac-                            sults of previous studies carried out by other researchers at the la-
+tion. The maximum amount of salt precipitated was 33% at a waste-                                boratory level using diﬀerent solvents have shown encouraging results
+water- ethanol ratio of 1:1 (v/v). The results of this study are shown in                        in terms of reducing salinity, speciﬁcally sodium chloride removal [24].
+Table 10.                                                                                             According to the results achieved in this phase of the study, the use
+    Rita et al. [3] evaluated the eﬀect of the molecular weight (425 g/                          of SED technology in complex water treatment processes, such as
+mol, 725 g/mol, and 1000 g/mol) of polypropylene glycol polymers on                              mining wastewater, represents a promising technological alternative for
+the quantity and quality of the extracted water using model 10% (w/w)                            industrial wastewater applications.
+
+Table 10
+Composition of wastewater, wastewater-ethanol mixture, and precipitated phase at the best operating conditions: – 0 °C, 30 min, wastewater:ethanol ratio 1:1 (v/v).
+
+  Entity                                                                                                         Sample
+                                                                 a                                                        b
+                                                               W                                                 W-EtOH                                             Precipitated
+
+  Volume before salt precipitation                             100 ml                                            -                                                  -
+  Volume after salt precipitation                              -                                                 185 ml                                             15 ml
+  Salt                                                         254.21 ± 0.58 g/L                                 83.12 ± 0.13 g/L                                   670.00 ± 0.21 g/L
+  Water                                                        74.91 ± 0.17% W/W                                 44.35 ± 0.21% W/W                                  14.01 ± 0.14% W/W
+  Ethanol                                                      -                                                 46.72 ± 0.13%W/W                                   15.90 ± 0.11% W/W
+
+Source: Adapted from the article “Solvent extraction of sodium chloride from codﬁsh (Gadus morhua) salting processing wastewater,” April 2011, Desalination.
+a
+    Wastewater before ethanol addition.
+b
+    Wastewater-ethanol mixture after salt precipitation.
+
+
+Table 11
+Natural and man-made sources of water range from freshwater (0–0.10% salinity) to briny water (> 3.50% salinity).
+
+  Water classiﬁcation             Salinity (ppm)           Use                                                                                    MSF         MED          RO         SED
+
+  Fresh water                     0 – 1000                 Human consumption, livestock and irrigation.                                           √           √            √          √
+  Slightly saline water           1000 – 1600              Livestock.                                                                             √           √            √          √
+                                  1600 – 3000              Poultry and pigs.
+  Moderately saline water         3000 – 10,000            Suitable for cattle or sheep and for ﬂushing toilets.                                  √           √            √          √
+  Very saline water               10,000 – 35,000          Industrial usage (2%), thermoelectric power plants (95%) and mining (3%).              x           x            √          √
+  Briny water                      > 35,000                -                                                                                      x           x            x          √
+
+Source: Adapted from the article “Molecular design targets and optimization of low-temperature thermal desalination systems,” February 2021, Desalination.
+
+                                                                                             8
+
+E.E. Vásquez Salazar, G.R. Hernández, J.A. Vargas Saavedra et al.                                                                                             Desalination and Water Treatment 317 (2024) 100208
+
+4. Conclusion                                                                                                      References
+
+                                                                                                                     [1] Boo C, Qi H, Billinge I, Shah K, Fan H, Yip N. Thermomorphic hydrophilicity base-induced
+     It is concluded that the ethanol extraction desalination process
+                                                                                                                          precipitation for eﬀective descaling of hypersaline brines. ACS EST Eng 2021;9:1351–9.
+represents an important technical alternative for reducing brine                                                     [2] Boo C, Billinge I, Chen X, Shah K, Yip N. Zero liquid discharge of ultrahigh-salinity brines
+salinity, as it generates water that meets the required speciﬁcations                                                     with temperature swing solvent extraction. Environ Sci Technol 2020;54:9124–31.
+                                                                                                                     [3] Rita A, Wang H, Dong J, Han J, Hatakeyama E, Hoelen T, et al. Impact of polymer
+for speciﬁc end uses. The results showed an average salinity reduc-
+                                                                                                                          molecular weight on the eﬃciency of temperature swing solvent extraction for
+tion of 46.04%. The ethanol extraction process proved to be highly
+                                                                                                                          desalination of concentrated brines. Desalination 2022;543:116104.
+eﬃcient in reducing the main ions responsible for scaling processes                                                  [4] Foo Z, Stetson C, Dach E, Deshmukh A, Lee H, Menon A, et al. Solvent-driven
+                                                                                                                          aqueous separations for hypersaline brine concentration and resource recovery.
+such as calcium, magnesium, and sulfate, achieving average removal
+                                                                                                                          Trends Chem 2022;4:1078–93.
+eﬃciencies           of     98.80%,          30.71%,         and       92.99%,          respectively.
+                                                                                                                     [5] Shah K, Dach E, Winton R, Fan H, Yip N. Phase equilibria insights into amine-water-
+Furthermore, ethanol showed a high aﬃnity for arsenic and manga-                                                          NaCl interactions in liquid-liquid biphasic systems for temperature swing solvent
+                                                                                                                          extraction desalination. Desalination 2023;548:116259.
+nese removal, achieving concentration reduction levels of 97.32%
+                                                                                                                     [6] Shah K, Billingue I, Chen X, Fan H, Huang Y, Winton R, et al. Drivers, challenges,
+and 95.40%, respectively. However, further research is required to
+                                                                                                                          and emerging technologies for desalination of high-salinity brines: a critical review.
+validate the behavior of these elements at higher inlet concentrations.                                                   Desalination 2022;538:115827.
+                                                                                                                     [7] Sappidi P, Barbosa G, Rabideau B, Weinman S, Turner C. Molecular simulation of
+Regarding the monovalent ions such as chlorides, sodium, and po-
+                                                                                                                          high-salinity brines in contact with diisopropylamine and tripropylamine solvents.
+tassium, these elements showed average removal eﬃciency rates of
+                                                                                                                          Ind Eng Chem Res 2021;60:7917–25.
+13.01% to 25.56%. The reduction in iron concentration was not                                                        [8] Boo C, Winton R, Conway K, Yip N. Membrane-less and non-evaporative desalina-
+signiﬁcant during the ethanol extraction process. Regarding the li-                                                       tion of hypersaline brines by temperature swing solvent extraction. Environ Sci
+                                                                                                                          Technol Lett 2019;6:359–64.
+thium and boron elements, removal eﬃciencies were not satisfactory,
+                                                                                                                     [9] Panagopoulos A, Haralambous K, Loizidou M. Desalination brine disposal methods
+resulting in high concentrations of these elements in the product
+                                                                                                                          and treatment technologies-A review. Sci Total Environ 2019;639:133545.
+                                                                                                                   [10] Zago G, Penha F, Seckler M. Product characteristics in simultaneous crystallization on
+water. A post-treatment stage will therefore be required. The ethanol
+                                                                                                                          NaCl and CaSO        from aqueous solution with seeding. Desalination 2020;474:114180.
+                                                                                                                                             4
+recovery process by fractional distillation was eﬃcient, obtaining a
+                                                                                                                   [11] Luo T, Bajpayee A, Chen G. Directional solvent for membrane-free water desali-
+total organic carbon (TOC) concentration in product water of                                                              nation – a molecular level study. J Appl Phys 2011;110:054905.
+< 1.00 ppm.                                                                                                        [12] Guo J, Luo S, Liu Z, Luo T. Direct arsenic removal from water using non-membrane,
+                                                                                                                          low temperature directional solvent extraction. J Chem Eng Data 2020;65:2938–46.
+     Finally, the results of the parameters analyzed in the product water
+                                                                                                                   [13] Alotaibi S, Ibrahim O, Luo S, Luo T. Modeling of a continuous water desalination
+are below the guidelines for reverse osmosis feedwater quality.
+                                                                                                                          process using directional solvent extraction. Desalination 2017;420:114–24.
+Therefore, the membrane post-treatment represents a technically fea-                                               [14] Barbosa G, Liu X, Bara J, Weinman S, Turner C. High-salinity brine desalination
+                                                                                                                          with amine-based temperature swing solvent extraction: a molecular dynamics
+sible alternative for water puriﬁcation.
+                                                                                                                          study. J Mol Liq 2021;341:117359.
+                                                                                                                   [15] Rish D, Luo S, Kurtz B, Luo T. Exceptional ion rejection ability of directional solvent
+Declaration of Competing Interest                                                                                         for non-membrane desalination. Appl Phys Lett 2014;104:024102.
+                                                                                                                   [16] Garciadiego A, Luo T, Dowling A. Molecular design targets and optimization of low-
+                                                                                                                          temperature thermal desalination systems. Desalination 2021;504:114941.
+     The authors declare that they have no known competing ﬁnancial
+                                                                                                                   [17] Barbosa G, Dach E, Liu X, Yip N, Turner C. Computational and experimental study
+interests or personal relationships that could have appeared to inﬂu-
+                                                                                                                          of diﬀerent brines in temperature swing solvent extraction desalination with amine
+ence the work reported in this paper.                                                                                     solvents. Desalination 2022;537:115863.
+                                                                                                                   [18] Baird R, Eaton A, Rice E. Standard Methods for the Examination of Water and
+                                                                                                                          Wastewater. 23rd. Washington: American Public Health Association,; 2017.
+Acknowledgements
+                                                                                                                   [19] European Standard: Guidelines for the determination of total organic carbon (TOC)
+                                                                                                                          and dissolved organic carbon (DOC), UNE-EN 1484, 1998.
+                                                                                                                   [20] EPA Approv CWA Chem Test Methods 2020.(Available at: 〈https://www.epa.gov/
+     The authors thank all the operational staﬀ of the water treatment
+                                                                                                                          cwa-methods/approved-cwa-chemical-test-methods〉).
+plant for adequate monitoring and data collection during the develop-
+                                                                                                                   [21] Youssef P, AL-Dadah R, Mahmoud S. Comparative analysis of desalination tech-
+ment of this research.                                                                                                    nologies. Energy Procedia 2014;61:2604–7.
+                                                                                                                   [22] Ahmad N, Goh P, Yogarathinam L, Zulhairun A, Ismail A. Current advances in
+                                                                                                                          membrane technologies for produced water desalination. Desalination
+Supplementary information
+                                                                                                                          2020;493:114643.
+                                                                                                                   [23] Ferraro V, Cruz I, Ferreira R, Pintado M, Castro P. Solvent extraction of sodium
+     Supplementary information to this article can be found online at:                                                    chloride from codﬁsh (Gadus morhua) salting processing wastewater. Desalination
+                                                                                                                          2011;281:42–8.
+     http://dx.doi.org/10.1016/j.desal.2011.07.038.
+                                                                                                                   [24] Choi O, Seo J, Kim GS, Hendren Z, Kim GD, Kim D, et al. Non-membrane solvent
+     https://doi.org/10.1016/j.desal.2022.116104.                                                                         extraction desalination (SED) technology using solubility-switchable amine. J
+     https://doi.org/10.1016/j.trechm.2022.09.004.                                                                        Hazard Mater 2021;403:123636.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                                                                                                               9
+

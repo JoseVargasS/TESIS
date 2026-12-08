@@ -1,0 +1,620 @@
+
+Machine Translated by Google
+
+
+
+
+                                                                                                                                                                                                                    Carta
+
+                                                                                               Citar  esto:  Entorno.  ciencia  Tecnología  Letón.  2019,  6,  359−364                        pubs.acs.org/journal/estlcu
+
+
+
+
+                  Desalinización  sin  membrana  y  sin  evaporación  de  salmueras  hipersalinas
+
+                  mediante  extracción  con  solvente  por  cambio  de  temperatura
+
+                  Chanhee  Boo,†  Robert  K.  Winton,†  Kelly  M.  Conway,†  y  Ngai  Yin  Yip*,†,‡
+
+                  †
+                   Departamento d        e  Ingeniería A    mbiental y     de  la  Tierra, U niversidad  de  Columbia,  Nueva  York, N            ueva  York  10027­6623,  Estados U            nidos
+                  ‡
+                    Columbia W      ater  Center,  Universidad d       e  Columbia, N     ueva  York,  Nueva  York  10027­6623,  Estados U               nidos
+
+                      *S  Información d           e  apoyo
+
+
+                     RESUMEN:  Las  salmueras h             ipersalinas t ienen u     na i mportancia  ambiental  cada  vez m           ayor,  pero  los
+                      métodos d     e  desalinización a    ctuales  no  las  atienden t ecnológicamente.  La  extracción  por  solvente
+                      con  oscilación  de  temperatura ( TSSE) e           s  una  tecnología  de  desalinización  radicalmente  diferente
+                      que n o  tiene m   embrana y        no  se  basa  en  el  cambio  de  fase  por  evaporación.  TSSE u           tiliza c alor  a
+                      baja t emperatura y        un  solvente  de  baja p   olaridad c   on  solubilidad  en  agua  dependiente  de  la
+                      temperatura p     ara l a  extracción  selectiva  de  agua s       obre  sal  de  alimentaciones  salinas. E        ste e studio
+                      demuestra  la  desalinización T        SSE d    e  salmueras d     e  alta  salinidad  simuladas  por  soluciones  de  NaCl
+                     con  tres  solventes  de  amina:  diisopropilamina ( DIPA), N              ­etilciclohexilamina  (ECHA) y         N ,N­
+                      dimetilciclohexilamina ( DMCHA).  Mostramos  que T                  SSE p   uede  desalinizar  salmueras  con  salinidades
+                      tan  altas  como  ≈234000 p       pm  de  sólidos  disueltos  totales  (es  decir,  NaCl 4        ,0  M)  y l ograr  remociones
+                     de  sal  de  hasta  98,4%.  Entre l os  solventes,  DIPA  exhibió l a  mayor  eficiencia  de  extracción  de  agua,
+                      mientras q    ue E CHA  y  DMCHA  produjeron a            gua c on  el  menor  contenido  de  sal y        c ontenido  de
+                     residuos  de  solvente,  respectivamente.  Por  último,  se  demostró u                na  alta  recuperación  de  agua  de  >50  % p         ara  la  desalinización  con  TSSE  de
+                      salmuera c    on  NaCl  1,5  M  usando D       IPA  en  experimentos s       emicontinuos  con  múltiples  ciclos d         e  extracción.  Este e    studio  destaca  las c     apacidades
+                      únicas  de T   SSE  para  la  desalinización d       e  salmueras h     ipersalinas.
+
+
+
+                  ■  INTRODUCCIÓN                                                                                            La  técnica d   e  separación  económica,  simple  y e          ficaz s e  usa  en  una
+
+                                                                                                                             amplia  gama  de  industrias,  incluida  la  producción  de  compuestos
+                  Las  salmueras h      ipersalinas s    on  una  preocupación a       mbiental c    ada  vez
+                                                                                                                             orgánicos  finos,24,25  la  purificación  de  productos  naturales26  y  la
+                  mayor.1,2 E     ntre l os  ejemplos  destacados  de  estas  salmueras d             e  alta
+                                                                                                                             extracción  de  complejos  metálicos v          aliosos.27  La  extracción  con
+                  salinidad s   e  incluyen  el  agua p    roducida p    or l a  industria d el  petróleo  y e l
+                                                                                                                             solventes p    uede  ser  un  enfoque  alternativo  de  desalinización  que e             s
+                  gas,3,4  las  corrientes  residuales d       e  las  operaciones d     e  descarga  de
+                                                                                                                             radicalmente  diferente  de  los m        étodos  convencionales  porque  no  tiene
+                  líquido m   ínima/cero,5  el  concentrado d         e  desalinización i nterior,6  ,7
+                                                                                                                             membrana  y n      o  se  basa  en  el  cambio  de  fase  por  evaporación.  La
+                  lixiviados  de v   ertederos,8 y      aguas r esiduales d     e  desulfuración  de  gases
+                                                                                                                             aplicación  de  la  extracción  por  solventes  para  la  desalinización  se  exploró
+                  de  combustión.9  Los  sólidos  totales  disueltos  (TDS)  muy  altos d              e  >60
+                                                                                                                             por  primera  vez u     tilizando  solventes d     e  amina  en  la  década  de  1950,28
+                  000 p pm p    lantean d   esafíos  técnicos  considerables d          urante e   l
+                                                                                                                             pero  el  esfuerzo  se  limitó a      la  desalinización  de  agua  salobre  de  salinidad
+                  tratamiento.10 L      a  ósmosis  inversa  (RO)  es  la  técnica  más  eficiente  en
+                                                                                                                             relativamente  baja  (<10000  ppm  TDS).29  Más  recientemente,  la  técnica
+                  términos d    e e nergía y     costo  para d esalinizar a    gua d   e  mar.11  Sin
+                                                                                                                             se  investigó  para  la  desalinización  de  agua  de  mar  simulada.  por  una
+                  embargo, d     ebido a     que  la  presión o smótica  aumenta c        on  la c oncentración
+                                                                                                                             solución  de  NaCl a     l  3,5  % ( p/p)  con  ácido  decanoico  como  disolvente.30
+                  de  TDS,  las  presiones  operativas  extremadamente a                ltas  necesarias  para
+                                                                                                                                 En  este  estudio,  demostramos  la  desalinización  de  salmueras d                 e  alta
+                  superar l a  presión o    smótica  de  las  salmueras h        ipersalinas i mpiden  la
+                                                                                                                             salinidad  mediante  extracción  con  solvente  por  cambio  de  temperatura
+                  aplicación d    e  RO.12,13 M     étodos  térmicos  basados  en  la  evaporación,
+                                                                                                                             (TSSE)  utilizando  tres  solventes  de  amina.  Se  evaluaron  las  métricas  de
+                  por  ejemplo, d    estilación  de  efecto  múltiple,  el  concentrador t érmico  de
+                                                                                                                             rendimiento  de  la  extracción  de  agua,  la  eliminación  de  sal,  la  calidad  del
+                  salmuera y       el  cristalizador  son  los  procesos  predominantes p          ara
+                                                                                                                             agua  del  producto  y l a  reducción  de  la  presión  osmótica, y            se  identificaron
+                  desalinizar o      deshidratar s   almueras a     ltamente c    oncentradas.5,14,15
+                                                                                                                             los d isolventes  más  adecuados  para  objetivos  de  rendimiento  específicos.
+                  cambio(s) d    e  fase  del                 Estos  procesos  logran l a  separación  por
+                                                                                                                             La  recuperación  de  agua  alcanzable  para  la  desalinización  de  salmueras
+                  agua.16,17 S      in  embargo,  debido a        que l a  entalpía d e  vaporización  entre
+                                                                                                                             de  alta  salinidad  se  evaluó  aún  más  en  experimentos  TSSE  de  semilotes
+                  el  líquido y   el  vapor p orque e    l  agua e s  enorme ( ≈630 k      Wh/m3 )  y l a
+                                                                                                                             con  múltiples  ciclos d    e  extracción.  Se  discuten  las i mplicaciones d          e  TSSE
+                  eficiencia e   nergética d    e  los  métodos  de  cambio  de  fase  por  evaporación
+                                                                                                                             como  una  técnica  alternativa  sin  membrana  y n            o  evaporativa  para  la
+                  está  restringida t ermodinámicamente,18,19 e               stos  procesos r equieren
+                                                                                                                             desalinización  hipersalina.
+                  inherentemente u       n a porte i ntensivo  de  energía t érmica,20  aunque  la
+                  calidad d   e  la  energía e s  menor ( calor e     n  lugar d e  a  electricidad  para
+                  RO).21 P     or  lo  tanto,  existe  una  necesidad a     premiante d     e  desarrollar                   Recibido:  21  de  marzo  de  2019
+                  tecnologías e     nergéticamente e       ficientes  para l a  desalinización m       ás  sostenible  de  corrientes  hipersalinas  ambientalmente  relevantes.
+                                                                                                                             Revisado:  19  de  abril  de  2019
+                      La  extracción  por s    olvente  es  un  método d      e  separación a     mpliamente
+                                                                                                                             Aceptado:  30  de  abril  de  2019
+                  empleado p      ara p rocesos  de  ingeniería q       uímica.22,23  El r elativamente
+                                                                                                                             Publicado:  30  de  abril  de  2019
+
+                                                              © 2 019 S ociedad Q uímica A mericana                   359                                                                    DOI:  10.1021/acs.estlett.9b00182
+                                                                                                                                                                                  Reinar.  ciencia  Tecnología  Letón.  2019,  6,  359−364
+
+Machine Translated by Google
+
+                 Cartas  de c   iencia y   tecnología  ambiental                                                                                                                                  Carta
+
+
+
+
+
+                Figura  1.  Esquema  que  ilustra  los  principios  de f uncionamiento d e  la e xtracción p or  solventes c on c ambio d e  temperatura. S e  utiliza u n  solvente d e  baja  polaridad  que
+                es i nmiscible c on  soluciones a cuosas y   exhibe u na s olubilidad  en  agua d ependiente d e  la t emperatura p ara  extraer a gua d e  la a limentación s alina. U n  cambio  de
+                temperatura  moderado  de ≈    20−60 ° C  reduce l a  solubilidad  del  agua  en  el s olvente, l o q ue i mpulsa l a s eparación p ara  producir a gua p roducto y   un  concentrado
+                 deshidratado  (refinado).
+
+
+
+
+
+
+
+
+
+                Figura  2.  (A)  Eficiencia d e e xtracción  de a gua d e D IPA,  DMCHA  y  ECHA  en  función d e  la c oncentración d e  salmuera ( NaCl),  expresada c omo l a r elación  molar  de  agua
+                producto  a  solvente. ( B)  Contenido d e a gua e n d isolventes  durante l a d esalinización T SSE.  La  diferencia e n  el c ontenido d e  agua e n  la a mina a   bajas y   altas
+                temperaturas  (columnas  sólidas  y  con p   atrón d iagonal, r espectivamente) c orresponde a      la c antidad d e  agua d el p roducto. ( C)  Eliminación d e  sal y   concentraciones  de
+                disolvente  residual  en  el  agua d e p roducto ( símbolos,  eje  vertical  izquierdo y   columnas, e je v ertical d erecho, r espectivamente) p ara  la d esalinización d e  salmueras  de
+                NaCl 1 ,0  y 4 ,0  M. ( D)  Reducción  de l a  presión  osmótica  del  agua  producto e n  relación c on l a a limentación s alina p ara  NaCl  1,0  y  4,0  M  mediante d esalinización  con
+                TSSE c   on  DIPA, E CHA y   DMCHA. P    ara  todas l as  parcelas,  las  barras d e  datos y   error  son m edias y   desviaciones e stándar, r espectivamente, d e  experimentos  por  triplicado.
+                 ■  EXTRACCIÓN  CON  DISOLVENTE  POR  OSCILACIÓN  DE  TEMPERATURA                                 fracciones  en l a  estructura q      uímica  del  solvente. E     s  decir, e l
+                                                                                                                  solvente e    xtrae a gua d    el  agua d e a limentación  salina,  dejando u         n
+                    Principios d    e f uncionamiento  de  la  Desalación  TSSE.  TSSE
+                                                                                                                  refinado c   oncentrado, m       ientras  que l as  especies  de s     al  iónica n o
+                emplea u     n s olvente d   e  baja  polaridad  con  solubilidad  en a       gua
+                                                                                                                  favorecen l a  partición  en e     l  solvente d   e b aja p olaridad.  El
+                dependiente d      e l a  temperatura,28  y l os p     rincipios  de  funcionamiento
+                                                                                                                  concentrado d      eshidratado s     e  separa f ísicamente ( paso  II)  y  el
+                se  muestran e     n l a  Figura  1.  Primero,  el  agua  de  alimentación
+                                                                                                                  extracto d   e a gua e   n d isolvente s   e  lleva  a l a  temperatura T     H,  con
+                 salina s e  combina c     on  el  solvente ( paso  I), a   mbos  a  la  temperatura
+                TL.  Debido a       la  baja p olaridad  del  solvente, l os d   os  líquidos s   on              un Δ   T  moderado d     e ≈ 20−60 ° C.  Debido a        q ue l a  solubilidad d el
+                inmiscibles  y  se  forma  una  mezcla b         ifásica. S in  embargo,  parte d      el         agua e   n e l  solvente d   isminuye  con e     l  aumento d   e l a  temperatura,
+                agua d   e l a  fase  acuosa  se r eparte  en  la  fase s     olvente d   ebido a    l a  hidrofiliae.l  cambio  de t emperatura d     e T L a  T H  hace q   ue e l  agua  se  separe d     el  solvente p   ara
+                                                                                                            360                                                              DOI:  10.1021/acs.estlett.9b00182
+                                                                                                                                                                  Reinar.  ciencia  Tecnología  Letón.  2019,  6,  359−364
+
+Machine Translated by Google
+
+
+
+
+                     Cartas d      e c iencia y       tecnología a       mbiental                                                                                                                                                                        Carta
+
+
+                     mezcla b      ifásica a     cuosa­disolvente ( etapa I II).  El a              gua d    el p roducto,  que                    por  DMCHA  y  ECHA.  Por  cada  mol  de  DIPA,  DMCHA  y  ECHA,  se
+
+                     contiene t razas d         e s al, s   e  decanta f ácilmente d            el s olvente y      a  que  los                    extrajeron  aproximadamente  1,13,  1,00  y  0,75  moles  de  agua,
+
+                     dos  líquidos s       on i nmiscibles, y           el s olvente r egenerado s            e  vuelve  a                         respectivamente,  de  salmuera  de  NaCl  1,0  M.  La  eficiencia  de e                               xtracción
+
+                     reciclar p     ara r eutilizarlo d      espués d       e  regresar a         la t emperatura  TL  (paso                       de  agua  disminuyó  monótonamente  con  un  aumento  en  la  concentración
+
+                     IV ) .                                                                                                                        de  NaCl  debido  a  que  la  partición  de  las  moléculas  de  agua e                           n e l
+
+                         Para d     isolver e    l  agua s    iendo i nmiscible c          on  la f ase a    cuosa,  el                            solvente  (paso  I  de  la  Figura  1)  se  reduce  para  salmueras  con
+
+                     disolvente d       ebe p    oseer r estos  hidrofílicos e            n  una e    structura  química                           potenciales  químicos  más  altos,  es  decir,  salinidades  más  altas  (o, d                               e
+
+                     principalmente h           idrofóbica. L      as  aminas, p        or e jemplo, t ienen  un  átomo                            manera  equivalente,  se  han  alimentado  más  salinas).  menores
+
+                     de  nitrógeno c        on u   n p ar s   olitario d    e  electrones q       ue p   ueden f ormar  un                         potenciales  de  agua).33,34  De  manera  crítica,  los  tres  solventes d                                e
+
+                     enlace d      e h idrógeno c        on  las m    oléculas d       e  agua.31 L       os  grupos  alquilo                      amina  investigados  produjeron  agua  incluso  a  partir  de  NaCl  4,0 M                                   con
+
+                     adyacentes a          l  átomo  de  nitrógeno a           umentan a        ún m    ás  el m   omento                          una  concentración  de  TDS>  6  veces  mayor  que  la  del  agua d                               e m   ar, l o
+
+                     dipolar d     e l a  molécula d       e  amina p      or e l e fecto i nductivo, a         umentando                          que  demuestra  la  promesa  de  TSSE  para  la  desalinización  de u                                 ltra a lta
+
+                     así  la  afinidad p      or l as  moléculas d         e  agua.28 L        a  solubilidad d       el  agua  en                 salinidad.  Los  volúmenes  de  agua  del  producto  extraídos  por p                               eso d    e
+
+                     el  solvente t ambién d           ebe  ser  altamente s           ensible a       la t emperatura  en  el                     solvente  en  todo  el  rango  de  salinidad  para  las  tres  aminas  se  proporcionan e                                   n l a  Figura S
+
+                     rango o     perativo. A         temperaturas m          ás  altas, a    umenta l a r otación  libre                               La  eficiencia  de  extracción  de  agua  está  determinada  por l a
+
+                     de l os  grupos a        lquilo e   n  las a   minas.32 P        or l o t anto,  se  amplifica  el                            sensibilidad  de  la  solubilidad  en  agua  al  cambio  de  temperatura, u                               na
+
+                     efecto d     el  impedimento e          stérico y       se  asocian m       enos m      oléculas  de  agua                    propiedad  termofísica  clave  de  los  solventes  para  la  desalinización T                                 SSE.
+
+                                                                                                                                                   El  contenido  de  agua  en  los  tres  solventes  disminuyó  con u                            n a umento
+                     con e    l  átomo d     e N ,  lo  que r esulta e       n  una d    isminución d        e  la  solubilidad
+
+                     en a   gua d    el  solvente  de  amina. 2           8  Este  estudio e        mpleó u      na  amina                         en  la  temperatura  de  15  °C  (TL)  a  68  °C  (TH)  durante  la  desalinización
+
+                     terciaria y       dos a   minas s     ecundarias p         ara l a d   esalinización d        e  salmueras
+                                                                                                                                                   TSSE  de  salmueras  de  1,0  y  4,0  M  (Figura  2B).
+                     hipersalinas, p        ero t ambién s        e  pueden u       sar o   tros s   olventes  apropiados                          Por  lo  tanto,  el  agua  del  producto  se  separa  del  solvente  sobresaturado
+                     para T     SSE.
+                                                                                                                                                   hasta  que  el  contenido  de  agua  alcanza  el  límite  de  solubilidad  reducido
+
+                                                                                                                                                   (paso  III  de  la  Figura  1).  DIPA  exhibió  un  cambio  más  significativo e                             n
+
+                      ■  MATERIALES  Y  MÉTODOS                                                                                                    la  solubilidad  en  agua  debido  al  cambio  de  temperatura  (indicado p                                 or
+
+                                                                                                                                                   la  flecha  azul)  que  los  otros  dos  solventes  de  amina,  lo  que  explica e                            l
+                     Puede e      ncontrar u       na  descripción d         etallada d      e  los m   ateriales  y  métodos
+                                                                                                                                                   rendimiento  más  alto  de  eficiencia  de  extracción  de  agua  (Figura 2                                A).
+                     en  la  Información d          e  apoyo y       se  presenta b       revemente a         quí.
+                                                                                                                                                   Para  NaCl  1,0  M,  los  contenidos  de  agua  en  ECHA  y  DMCHA  fueron
+
+                                                                                                                                                   comparables  en  TL  (columna  azul  claro  en  la  Figura  2B),  pero D                               MCHA
+                          Experimentos d           e  desalinización p          or e xtracción c       on  solvente  por
+                                                                                                                                                   retuvo  una  cantidad  mucho  menor  de  agua  que  ECHA  en T                                 H  (columna
+                     oscilación d       e t emperatura. S          e  evaluaron l a d        iisopropilamina ( DIPA),  la
+                                                                                                                                                   con  patrón  diagonal  naranja).  El  mayor  cambio  en  la  solubilidad  en
+                     N­etilciclohexilamina ( ECHA) y                    la N ,N­dimetilciclohexilamina ( DMCHA)
+                                                                                                                                                   agua  con  ΔT  produjo  una  mayor  eficiencia  de  extracción  de a                              gua p    ara
+                     para l a  desalinización p            or T   SSE d     e  salmueras h        ipersalinas s        imuladas
+                                                                                                                                                   DMCHA  que  para  ECHA  durante  la  desalinización  TSSE  de N                                    aCl  1,0
+                     con  soluciones a          cuosas  de  NaCl 1          ,0­4,0 M      .
+                                                                                                                                                   M  (Figura  2A).  Para  diferentes  concentraciones  de  alimentación  de
+                     La e   structura q      uímica  y  las p      ropiedades d         e  los s   olventes s      e  resumen
+                                                                                                                                                   solución  salina,  el  contenido  de  agua  de  cada  solvente  en  TH  fue
+                     en  la  Tabla S      1. E   n  primer l ugar, s       e  combinaron 4          0  g  de  disolvente  de
+                                                                                                                                                   comparable  (columnas  en  patrón  diagonal  naranja  y  rojo),  lo  que
+                     amina y        40 m   l  de s almuera d       e  NaCl e     n  una b     otella d   e  medio  de  vidrio
+                                                                                                                                                   sugiere  que  el  solvente  sobresaturado  liberó  agua  hasta  que a                               lcanzó l a
+                     y  se  mezclaron s         uavemente. D           espués d      e  equilibrar l a m       ezcla  bifásica
+                                                                                                                                                   misma  solubilidad  en  agua  (o  contenido  de  agua)  en  TH,  aunque e                                  l
+                     a  una T    L d e 1    5 ° C  durante 1         h,  el e xtracto d    e  agua e      n  solvente  (es
+                                                                                                                                                   solvente  ha  extraído  diferentes  cantidades  de  agua  de  las  salmueras
+                     decir, l a  fase l igera d       e  la m   ezcla b     ifásica e    n  el p aso I   de  la  Figura  1)  se
+                                                                                                                                                   1,0  y  4,0  M  en  TL.
+                     transfirió c     uidadosamente a              otra  botella d     e  medio u      tilizando u     n  vaso.
+                                                                                                                                                        Se  logra  una  mayor  remoción  de  sal  para  salinidades  más a                              ltas.  La
+                     pipeta. E     l  extracto s     e  colocó e     n  un  baño d      e  alta t emperatura  a  una  TH
+                                                                                                                                                   calidad  del  agua  producto  de  la  desalinización  TSSE  se  evaluó p                                ara l a
+                     de 6   8 ° C  durante 1         h  para i mpulsar l a s        eparación d        e  fases, d    ando  como
+                                                                                                                                                   eliminación  de  sal  (NaCl)  y  la  concentración  de  solvente  residual ( Figura
+                     resultado e       l  agua d    el p roducto a       cuoso ( fase p       esada e      n  el p aso  III  de  la
+                                                                                                                                                   2C).  La  eliminación  de  sal,  SR,  se  define  como  el  porcentaje  de N                              aCl
+                     Figura 1     ).  El  agua p     roducto s      e  separó c     uidadosamente u             tilizando  una
+                                                                                                                                                   eliminado  del  agua  producto  en  relación  con  el  agua  de  alimentación
+                     pipeta d     e v idrio  y  se  pesó p       ara d   eterminar l a e       ficiencia d     e  extracción
+                                                                                                                                                   salina  (es  decir,  SR  =  1  −  Cp/Cf ,  donde  C  es  la  concentración  y  los
+                     del  agua, d      efinida c    omo l a r elación m          olar d   e  agua p     roducto  a  disolvente
+                                                                                                                                                   subíndices  p  y  f  indican  el  producto  y  la  alimentación,  respectivamente) .
+                     utilizado. L     as i mágenes d          el e xperimento T          SSE s     e  muestran  en  la  Figura
+                                                                                                                                                   Se  lograron  altas  eliminaciones  de  sal  de  >90  %  con  todos  los  solventes
+                     S1. L   as c   omposiciones d           el a gua d     el p roducto, e       l s olvente f inal  y  el
+                                                                                                                                                   para  salmueras  1,0  y  4,0  M  (símbolos  naranjas  y  eje  vertical  izquierdo),
+                     refinado c      oncentrado s         e  analizaron m        ás  (detalles e       n  la I nformación  de
+                                                                                                                                                   con  la  excepción  de  DIPA  que  exhibió  un  SR  de  86,4  % p                           ara N    aCl  1,0
+                     apoyo). P       ara l os  experimentos s            emilotes d      e  TSSE p       ara e   valuar  la
+                                                                                                                                                   M.  En  particular,  la  ECHA  mostró  las  mayores  eliminaciones  de s                                al  del
+                     recuperación t otal d           e  agua, s     e  reutilizaron c      ontinuamente 4           0  g  de
+                                                                                                                                                   94,7  %  y  el  98,4  %  entre  los  disolventes  evaluados  para  la  desalinización
+                     solvente e       n c iclos  múltiples p        ara l a e   xtracción d      e  agua p     or  etapas  de
+                                                                                                                                                   con  TSSE  de  salmueras  de  NaCl  1,0  y  4,0  M,  respectivamente. L                                 a
+                     una m     uestra d     e s almuera d        e  NaCl 1     ,5  M  con  un  volumen i nicial  de  40
+                                                                                                                                                   eliminación  de  sal  fue  mayor  para  la  salmuera  de  NaCl  4,0 M                               que p   ara
+                     ml,  de m     odo q    ue e   l  refinado s     e  concentró p       rogresivamente d            urante  los  ciclos  de  extracción .
+                                                                                                                                                   la  salmuera  de  NaCl  1,0  M  con  todas  las  aminas.  La  eliminación
+
+                                                                                                                                                   mejorada  de  sal  a  concentraciones  más  altas  de  NaCl  destaca q                                 ue
+                      ■  RESULTADOS Y                   DISCUSIÓN
+                                                                                                                                                   TSSE  es  especialmente  favorable  para  salinidades  ultraaltas.  Las
+
+                          TSSE p      uede d     esalinizar s      almueras d        e  ultra a   lta s alinidad.  La                              concentraciones  de  sal  del  agua  del  producto  se  muestran  en l a  Figura
+
+                     desalinización c          on T   SSE d     e  salmueras h         ipersalinas s       e  evaluó  utilizando                   S3.  No  se  detectaron  sales  acumuladas  en  el  disolvente  final,  es  decir,
+
+                     una s    olución d     e N   aCl c   on  concentraciones q              ue o   scilan e    ntre  1,0  y  4,0                  después  de  la  separación  a  baja  temperatura  (etapa  IV  de  la  Figura 1                                ),
+
+                     M,  que c     orresponden a            TDS d     e  ≈58500−234000 p              pm. L    as  eficiencias                     lo  que  significa  la  reciclabilidad  de  los  disolventes  de  amina.
+
+                     de e   xtracción d       e a gua  de  DIPA, E          CHA y       DMCHA s        e  presentan  en  la                            Las  concentraciones  de  solventes  residuales  en  el  agua  producto
+
+                     Figura 2     A. D   IPA e    xhibió l a m     ayor e    ficiencia d      e  extracción d       e  agua  en                    para  la  desalinización  TSSE  de  salmueras  de  NaCl  1,0  y  4,0 M                                 se
+
+                     todo e    l  rango d    e s alinidad i nvestigado, s             eguido                                                       presentan  en  la  Figura  2C  (columnas  verdes  y  eje  vertical  derecho). P                                 ara  todos
+
+                                                                                                                                           361                                                                                 DOI:  10.1021/acs.estlett.9b00182
+                                                                                                                                                                                                                 Reinar.  ciencia  Tecnología  Letón.  2019,  6,  359−364
+
+Machine Translated by Google
+
+
+
+                  Cartas  de c   iencia  y  tecnología  ambiental                                                                                                                                             Carta
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+                 Figura 3   .  (A) D iagrama  de  flujo  de  proceso  de  un  proceso d    e  desalinización  continua  TSSE.  (B)  Recuperación  de  agua  lograda  por  desalinización  TSSE d                e
+                 salmuera d    e  NaCl  1,5  M  con  DIPA y     DMCHA e     n  experimentos s    emilotes  con  múltiples  (cinco)  ciclos  de  extracción.  El  solvente  se  reutiliza  para  el c   iclo  siguiente
+                 sin  reposición,  y  el  refinado c oncentrado a     l  final  de  un  ciclo  es l a  alimentación  para  la  siguiente  extracción.  La  recuperación  de  agua  de  cada  ciclo d    e e xtracción
+                 se  indica  en  los  segmentos d     e  la  columna.
+
+
+                 aminas,  las  concentraciones  de  solventes  residuales  en  el  agua                                   salmuera d     e N aCl, m   ientras q ue s   e  observan m     ayores  reducciones d        e
+                 producto  desalinizada  de  NaCl  1,0  M  son  más  bajas  en  comparación                               presión o   smótica d    e 9 3,7 %   ,  96,9 %   y  96,6 % ,  respectivamente,  para
+                 con  las  de N   aCl 4 ,0  M  (columnas  vacías  y  sólidas,  respectivamente).                          el a gua p roducto d    e l a d esalinización c    on  NaCl 4    ,0 M .  Las  tendencias
+                 Entre l os  solventes  evaluados,  DMCHA  produjo  agua  de  producto c                   on             de r educción d    e l a p resión o   smótica s   on  similares a      las  de  la  eliminación
+                 el  contenido d    e r esiduos  de  amina  más  bajo  para  las  salmueras d            e
+                                                                                                                          de s al  para l os  tres  solventes d    e a mina y     diferentes s alinidades,  aunque
+                 NaCl 1   ,0 y   4,0 M .  Aunque  los  residuos  de  amina  harían  que  el a          gua                ligeramente m      ás  bajas ( comparando l a F       igura 2 D  y  los  símbolos
+                 del  producto n    o f uera  apta  para  uso  potable,  la  corriente  de  salida                        cuadrados n     aranjas d    e l a F igura 2 C),  la d iferencia e   s  el  efecto  de  los
+                 puede e    mplearse p     ara  otras  aplicaciones  adecuadas,  como  la
+                                                                                                                          residuos d    e s olventes n   o d eseados e     n e l p roducto. a   gua.  Por  lo  tanto,
+                 reutilización  interna  del  agua  de  fracturación  hidráulica  tratada c           on
+                                                                                                                          los  residuos d   e a mina s   olo i nfluyeron m    arginalmente e      n  la  métrica  de
+                 TSSE  de l a  producción  de  gas  de  esquisto.  Alternativamente,  el
+                                                                                                                          rendimiento d     e d esalinización T     SSE d   e r educción d    e l a  presión
+                 contenido d     e t razas  de  solvente  se  puede  eliminar  de  manera  efectiva
+                                                                                                                          osmótica. L    a p resión o   smótica d    e l a a limentación i nicial d   e  NaCl  4,0  M
+                 mediante u     n t ratamiento  posterior  opcional,  como  la  ósmosis  inversa,
+                                                                                                                          es  de 2 61 b ar,  considerablemente m           ás  allá d el r ango o perativo  de  la
+                 para p   roducir  una m    ayor  calidad  del  agua  del  producto  (resultados y
+                                                                                                                          OI  convencional; L     as  presiones o     smóticas d    el a gua p   roducto  después
+                 discusión  a  continuación).  Las  concentraciones  de  solvente  en e                l
+                                                                                                                          de l a d esalinización c    on  TSSE s     e  redujeron s   ustancialmente  a  ≈16,3,
+                 refinado d    eshidratado  son  mucho  más  bajas  que  en  el  agua  de
+                                                                                                                          8,0 y   8,9 b ar  con  DIPA, E    CHA y     DMCHA, r espectivamente,  por  debajo
+                 producto  (9,0,  2,5 y   2,0  g/L  para  DIPA,  ECHA  y  DMCHA,
+                                                                                                                          de l a p resión o smótica d     el a gua d   e m ar  de ≈ 25 b   ar.  Con  las  presiones
+                 respectivamente)  para  la  desalinización  con  NaCl  4,0  M  ( Figura S                4).
+                                                                                                                          osmóticas r educidas, e       l a gua d el p roducto s    e  puede p    ulir  aún  más
+                 Esto  se  debe a      que l a  partición  del  solvente  en  fases  acuosas  con  una
+                                                                                                                          utilizando R   O  u  otro  tratamiento p     osterior c on  una d    emanda d     e  energía
+                 salinidad s    ignificativamente  mayor  es  termodinámicamente  menos
+                                                                                                                          significativamente m       enor.
+                 favorable. E    l  disolvente  residual  puede  eliminarse  más  del  refinado y
+                                                                                                                              Alta R ecuperación d       e A gua d   e S almueras H      ipersalinas p    or  TSSE.
+                 recuperarse p      ara s u  reutilización  calentando  el  refinado  a  TH,
+                                                                                                                          La d esalinización T     SSE s    e  puede e   scalar  fácilmente. L     a  Figura  3A
+                 induciendo a     l  disolvente  a  separarse  de  la  solución  acuosa.  Después
+                                                                                                                          muestra u    n d iagrama d     e f lujo d el p roceso  de u   na i nstalación d   e
+                  de e sta  separación  de  fases  a  68  °C,  el  solvente  residual  en l os
+                                                                                                                          desalinización T     SSE c    onceptual o    perada c    omo u   n p roceso  continuo.
+                 refinados  se  reduce  sustancialmente  a  0,57,  0,45  y  0,07  g/L  para D              IPA,
+                                                                                                                          El a gua d e a limentación s      alina e s  la f ase  pesada y      entra  en  la  columna
+                 ECHA  y  DMCHA, r espectivamente  ( Figura  S4).  Las  concentraciones
+                                                                                                                          de e xtracción  líquido­líquido h      acia l a p arte s uperior. E    l s olvente,  la  fase
+                 de s olvente  constantemente  bajas  en  el  agua  del  producto  y  el r efinado
+                                                                                                                          ligera, s e  introduce c   erca  del f ondo d    e l a c olumna p    ara o btener  un  flujo
+                 deshidratado e      n t odo e l  rango  de  salinidad  subrayan  la  idoneidad d          e
+                                                                                                                          a  contracorriente. E     l s olvente e xtrae  agua d     e l a c orriente  salina a   la
+                 DMCHA p       ara T SSE  donde  la  pérdida  mínima  de  solvente  es  un o             bjetivo
+                                                                                                                          temperatura T      L,  y  el c oncentrado a   cuoso m     ás  denso s   ale  de  la  columna
+                 de  rendimiento e      specífico.
+                                                                                                                          por  el f ondo c omo e    l r efinado. E l e xtracto  de a   gua e   n d isolvente  menos
+                     La p resión  osmótica  de  la  salmuera  hipersalina  se  reduce
+                                                                                                                          denso s   ale d e l a c olumna p    or  la p arte s uperior y     se  canaliza  al
+                 significativamente.  La  concentración  de  sal  en  el  agua  del  producto s              e
+                                                                                                                          intercambiador d      e c alor.  Transferencias d      e c alor  a  través  del
+                 reduce  drásticamente  en  comparación  con  la  alimentación  hipersalina,
+                                                                                                                          intercambiador, e      ntre e l s olvente r egenerado c       aliente e n  el  otro  lado  y
+                 pero e   l  solvente  residual  es  una  impureza  adicional  (Figura  2C).  Un
+                                                                                                                          la c orriente d e e xtracción.  El e    xtracto  de a   gua e n d isolvente  se  calienta
+                 parámetro m      ás  inclusivo  que  explica  las  contribuciones  de  sal  y
+                                                                                                                          aún m   ás  a  TH  mediante u     na e ntrada d    e e nergía t érmica.  Luego,  el
+                 solvente  es  la  presión  osmótica  del  agua  del  producto  (π). L           a r educción
+                 de  la  presión  osmótica  del  agua  producto  en  relación  con  la a           limentación            extracto  calentado s      e  dirige a l s eparador d   e d ecantación,  donde  la
+                                                                                                              es          separación a     sistida p or  gravedad s     epara e   l e xtracto  en u na  mezcla
+                 hipersalina, 1      −  πp/πf ,  que  se  muestra  en  la  Figura  2D  para  la
+                                                                                                                          bifásica p ara p   roducir a   gua p roducto y       solvente r egenerado.  Después
+                 desalinización  TSSE  de  salmueras  de  NaCl  1,0  y  4,0  M  (los  detalles
+                 sobre e   l  análisis  de l a  presión  osmótica  se  proporcionan  en  la                               de i ntercambiar c     alor  con  el e xtracto  entrante, e    l s olvente  recuperado
+                 Información d      e a poyo).                                                                            regresa  a  la c olumna d     e e xtracción  para s     u  reutilización.  El  agua  del
+                     DIPA,  ECHA  y  DMCHA  lograron  reducciones  de  presión  osmótica                                  producto s    e  puede p   ulir a ún m ás  en u   n p aso p   osterior a l  tratamiento
+
+                  del  74,5 %   ,  89,5 %   y  89,2  %,  respectivamente,  para  1,0  M                                   para c umplir c    on  los  requisitos e   specíficos  de c    alidad d el  agua.
+
+                                                                                                                   362                                                                  DOI:  10.1021/acs.estlett.9b00182
+                                                                                                                                                                             Reinar.  ciencia  Tecnología  Letón.  2019,  6,  359−364
+
+Machine Translated by Google
+
+
+
+
+
+                        Cartas d      e  ciencia y        t ecnología  ambiental                                                                                                                                                                                                    Carta
+
+
+                            La  operación c           ontinua  de  la  desalinización  con  TSSE  se  simuló                                                        ■  CONTENIDO  ASOCIADO
+
+                       mediante e          xperimentos  semicontinuos  con  múltiples  ciclos  de  extracción,
+                                                                                                                                                                    *S  Información  de  apoyo  La
+                       utilizando D         IPA o      DMCHA c          omo  solvente  y  NaCl  1,5  M  como  salmuera
+                                                                                                                                                                   Información  de  apoyo  está  disponible  de  forma g                               ratuita  en  el  sitio  web  de
+                       de  alimentación. E              l r efinado  deshidratado  y  los  solventes  regenerados
+                                                                                                                                                                   Publicaciones  de  ACS  en  DOI:  10.1021/acs.es  tlett.9b00182.
+
+                       se r eutilizaron p          ara  ciclos  de  extracción  posteriores  para  evaluar  la
+
+                       recuperación  total d              e a gua  de  la  desalinización  continua  TSSE,  definida
+                                                                                                                                                                                Detalles  sobre  materiales  y  productos  químicos,  incluida l a
+                        como  la p      orción d      el  volumen  de  alimentación  inicial  desalinizado  al  agua
+                                                                                                                                                                                caracterización  de  concentraciones  de  sal  y  residuos  de  solventes,
+                       producto. E         n g   eneral,  la  recuperación  de  agua  disminuyó  con  cada  ciclo
+                                                                                                                                                                                análisis  del  contenido  de  agua  en  el  solvente,  determinación  de
+                        de  extracción s          ecuencial  tanto  para  DIPA c                  omo  para  DMCHA  a  medida
+                                                                                                                                                                                la  presión  osmótica,  eliminación  de  solventes  con  RO  sin  salida
+                       que  el r efinado s          e c oncentra  progresivamente  (Figura  3B).  La r ecuperación
+                                                                                                                                                                                y  evaluación  del  consumo  de  energía;  estructura  química  y
+                       de  agua  ligeramente s                uperior  del  segundo  ciclo  de  extracción  en
+                                                                                                                                                                                propiedades  de  los  disolventes  de  amina
+                       comparación  con e               l p rimero  es  un  artefacto  del  procedimiento
+                                                                                                                                                                                (Tabla  S1);  imágenes  de  los  pasos  del  experimento  TSSE
+                        experimental [ los d            isolventes  iniciales  de  la  amina  pura  tienen  un  contenido  de  agua  muy  bajo  (Tabla S                                                  1)].
+                                                                                                                                                                                (Figura S       1);  volumen  de  agua  producto  extraído  por  peso  de
+                       Después  de  cinco c              iclos  de  TSSE,  DIPA y                 DMCHA l ograron
+                                                                                                                                                                               solvente  (Figura S             2);  concentración  de  sal  residual  en  el  agua  del
+                        recuperaciones d              e  agua  del  53,4  % y             38,3  %, r espectivamente,  en  la
+                                                                                                                                                                                producto  (Figura S             3);  concentración  de  amina  residual  en  el
+                       desalinización d            e  salmuera  de  NaCl 1               ,5  M. U     n  análisis  básico  estima  que
+                                                                                                                                                                                refinado  concentrado  (Figura S                     4);  y  rechazo  de
+                        el c onsumo d          e  energía d        e  la  desalinización  continua  TSSE  de  NaCl  1,5
+                                                                                                                                                                                DIPA  y  DMCHA  por  la  membrana  RO  en  una  configuración  sin
+                       M c    on  DIPA a       l 5 0  %  de  recuperación  de  agua  es  de  entre  39 y                              77  kWh/
+                                                                                                                                                                                salida  (Figura S          5)  (PDF)
+                        m3 d    e  agua  producto,  con  eficiencias  del  intercambiador  de  calor  del  90
+
+                        % y    8 0  %, r espectivamente ( detalles  del  cálculo  en  la  Información  de
+
+                                                                                                                                                                    ■  INFORMACIÓN  DEL  AUTOR
+                        apoyo). L       os e   xperimentos d            e  semilotes  demuestran  que  se  pueden
+
+                        lograr a     ltas r ecuperaciones  de  agua  en  la  desalinización  TSSE  de                                                              Autor  para  correspondencia
+
+                        salmueras h          ipersalinas  y  validan  aún  más  la  reciclabilidad  de  los
+                                                                                                                                                                   *Correo e        lectrónico:  nyyip@columbia.edu.  Teléfono: +                                1  (212)  854­
+
+                       solventes p         ara  múltiples  ciclos  de  extracción.                                                                                 2984.
+
+                            Se e    valuó  la e      fectividad  del  post­tratamiento  de  RO  (como  se  muestra
+                                                                                                                                                                   ORCIDO
+                       en l a F    igura  3A) p        ara e   liminar  los  solventes  residuales  del  agua  del
+                                                                                                                                                                   Chanhee  Boo:  0000­0003­4595­9963
+                       producto ( Figura S              5).  DIPA y        DMCHA c          on  pesos  moleculares
+                                                                                                                                                                   Ngai  Yin  Yip:  0000­0002­1986­4189
+                       relativamente a            ltos ( 101.2 y         127.2, r espectivamente)  fueron  eliminados
+                                                                                                                                                                   notas
+                       de m     anera e      fectiva p      or  la  membrana  RO, c               on  rechazos  de  >98%  y  >96%,
+
+                                                                                                                                                                   Los  autores  declaran  no  tener  ningún  interés  financiero  en  competencia.
+                       respectivamente. E                l p ostratamiento  de  RO  utilizó  una  presión  hidráulica
+
+                       relativamente b            aja d    e  13,8  bar,  ya  que  la  presión  osmótica  del  agua
+                                                                                                                                                                    ■  REFERENCIAS
+                       producto  de  la d          esalinización  TSSE  es  mínima, l o  que  representa  un  bajo
+
+                        costo d     e  energía  para  la  separación  del  postratamiento.  Además, s                                       e                        (1) A   hmed, N       .; B addour, R       E  Una  revisión d         e  fuentes, e     fectos,  métodos  de
+
+                       lograrán  mayores r echazos  para  los  módulos  de  ósmosis  inversa  de  flujo                                                            eliminación y          regulaciones d        e  salmuera e        n  ambientes m          arinos.  Ocean  Coast
+
+                                                                                                                                                                   Manage 2        014, 8    7, 1 −7.
+                       cruzado e        n  funcionamiento r eal,  en  comparación  con  la  filtración  sin
+                                                                                                                                                                     (2) P   ramanik, B       K;  Shu,  L.; J     egatheesan, V          .  Una  revisión d       e  la  gestión  y
+                        salida e     mpleada e         n  este  estudio.
+                                                                                                                                                                   tratamiento d        e  soluciones  de  salmuera. R               einar. S     ci­Wat R      es.  2017,  3  (4),
+
+                                                                                                                                                                   625­658.
+
+                        ■  IMPLICACIONES  PARA  HIPERSALINE
+                                                                                                                                                                     (3) B   enko,  KL;  Drewes, J           E  Agua  producida e            n  el o este  de  los  Estados  Unidos:
+
+                                DESALINIZACIÓN                                                                                                                     distribución g       eográfica, p       resencia y        composición. R          einar. I ng.  ciencia  2008,
+
+                                                                                                                                                                   25  (2), 2   39­246.
+                       Este e      studio d     emuestra  que  la  extracción  por  solventes  con  cambio  de
+                                                                                                                                                                     (4) G    regorio, K     B;  Vidic, R     D; D   zombak, D         A  Desafíos d       e  la g estión  del  agua
+                        temperatura e           s e specialmente  adecuada  para  la  desalinización  de
+                                                                                                                                                                   asociados  con  la p          roducción d        e  gas  de  esquisto m          ediante f racturación
+                       salmueras h           ipersalinas, u         n  segmento  de  creciente  importancia  ambiental
+                                                                                                                                                                   hidráulica. E       lementos 2       011, 7      (3), 1 81­186.
+
+                       pero  no  accesible p             or  RO  y  perjudicado  por  la  eficiencia  energética                                                     (5) p   inzas,  TZ;  Elimelech, M            . E l  aumento g        lobal d   e  la d escarga  de  líquidos
+
+                        intrínsecamente b              aja d   e  los  métodos  evaporativos.  La  tecnología  no  está                                            cero p    ara l a g   estión d     e  aguas  residuales: i mpulsores, t ecnologías  y  direcciones
+
+                                                                                                                                                                   futuras. R      einar. c   iencia T     ecnología  2016, 5           0  (13), 6   846−6855.
+                       restringida p         or  las p    ropiedades  de  la  solución  de  alimentación,  a
+
+                                                                                                                                                                     (6) B   rady, P     V;  Kottenstette, R         J;  Mayer, T      M;  Torre a      lta, M M
+                       diferencia d        e  la ó   smosis  inversa  basada  en  membrana  con  limitación  de
+                                                                                                                                                                   Desalación I nterior: R            etos  y  Necesidades  de  Investigación. R                     evista  de
+                       presión h        idráulica/osmótica.  Debido  a  que  TSSE  no  requiere  un  cambio
+                                                                                                                                                                   Investigación y           Educación  Contemporáneas s                    obre e     l A gua  2005,  132  (1),  46−51.
+                        de f ase d      el a gua,  el c      osto  de  penalización  de  energía  asociado  con  la
+                                                                                                                                                                     (7) S   tanford, B      D; L eising, J      F;  Enlace, R       G; S   nyder, S     A  Capítulo  11
+                       entalpía d        e  vaporización  se  elude  de  manera  inventiva  y  se  pueden  lograr
+                                                                                                                                                                   Desalinización i nterior: p             rácticas a     ctuales, i mplicaciones a             mbientales  y
+                        eficiencias e        nergéticas  significativamente  más  altas.  Como s                                 olo  se
+                                                                                                                                                                   estudios d      e  casos  en  Las  Vegas,  NV. e               n  Ciencias e         Ingeniería  de  la
+                                                                                                                                                                                                                            �
+                       necesitan t emperaturas  moderadas  (<70  °C e                                  n  este  estudio),  la  entrada
+                                                                                                                                                                   Sostenibilidad; E          scobar, I C, S      chafer, A      I, E ds.;  Elsevier, 2       010; v    ol.  2,  págs.
+
+                       de c    alor p   uede  provenir  de  fuentes  térmicas  de  baja  calidad,  como  el                                                        327­350.
+
+                        calor r esidual i ndustrial,  el  calor  geotérmico  de  pozo  poco  profundo  y  los                                                        (8) R   enou, S      .; G ivaudan, J       G;  Poulain, S       .; D irassouyan, F          .;  Moulin,  P.
+
+                        colectores s        olares d      e b   aja  concentración,  mejorando  aún  más  la                                                       Tratamiento d         e  lixiviados d      e  vertederos: R         evisión y       oportunidad.  J.  Peligro.
+
+                                                                                                                                                                   Mate. 2     008, 1    50  (3), 4   68­493.
+                        sostenibilidad d          el T   SSE. E       l  solvente  es  el  núcleo  de  TSSE.  Este  estudio
+                                                                                                                                                                     (9) K   aranikola, V       .; B oo,  C.; R     olf, J .; E limelech, M        . S uperficie r esbaladiza
+                       muestra q         ue  los o    bjetivos  de  rendimiento  específicos  se  pueden  lograr
+                                                                                                                                                                   diseñada p        ara m    itigar l a i ncrustación d         e  yeso  en  la d     estilación  por  membrana
+                        mediante l a s         elección r acional  de  solventes,  específicamente,  DIPA  para
+                                                                                                                                                                   para e    l t ratamiento d       e  aguas  residuales i ndustriales h                 ipersalinas.
+                        una a    lta e   ficiencia d      e e   xtracción  de  agua,  ECHA p                   ara  una  alta r emoción
+                                                                                                                                                                   Reinar. c     iencia T     ecnología  2018, 5           2, 1 4362.
+                       de s    al y  D   MCHA  para  una  baja  pérdida  de  solvente.  Otros  solventes  con
+                                                                                                                                                                     (10) D    avenport, D        M; D    eshmukh, A         .; W erber, J     R;  Elimelec, M         .
+                        diferentes e        structuras  y  propiedades  químicas  pueden  producir  mejores
+                                                                                                                                                                   Ósmosis  inversa d            e  alta p resión p      ara l a d   esalinización d         e  salmuera  hipersalina
+
+                       rendimientos p            ara  expandir  aún  más  las  perspectivas  de  TSSE  para  la                                                    con  eficiencia e        nergética: e       stado  actual, c       onsideraciones d           e  diseño  y
+
+                        desalinización r entable  y  eficiente  en  energía  de  salmueras  de  alta  salinidad.                                                   necesidades  de  investigación. R                   einar. c    iencia T    ecnología  Letón.  2018,  5  (8),  467­475.
+
+
+                                                                                                                                                         363                                                                                           DOI:  10.1021/acs.estlett.9b00182
+                                                                                                                                                                                                                                       Reinar.  ciencia  Tecnología  Letón.  2019,  6,  359−364
+
+Machine Translated by Google
+
+
+                         Cartas  de  ciencia  y t ecnología a                                          mbiental                                                                                                                                                                                    Carta
+
+                           (11)  Elimelec,  M.; P          hillip,  WA  El  futuro  de l a  desalinización d                e  agua d     e  mar:                             (34)  Zemaitis, J        F M   anual  de  termodinámica  de  electrolitos a                     cuosos:  Teoría  y
+                         energía,  tecnología  y  medio  ambiente. C                      iencia  2011, 3       33 ( 6043), 7       12­717.                                 aplicación;  Instituto d          e  Diseño  para  Datos d           e  Propiedades  Físicas  patrocinado  por
+                                                                                                                                                                            el  Instituto A     mericano  de  Ingenieros  Químicos: N                     ueva  York,  1986;  pág.  xxi,  852  pág.
+                           (12)  Chen,  X.; Y        ip,  NY  Desbloqueo d            e l a  desalinización d          e  alta  salinidad  con
+                         ósmosis  inversa  mediada  osmóticamente e                           n c ascada: a        nálisis  de  energía  y  presión
+                         operativa.  Reinar.  ciencia  Tecnología 2                    018, 5    2 ( 4),
+                         2242­2250.
+                           (13)  Henthorne,  L.;  Boysen, B                .  Estado  del  arte  del  pretratamiento d                e  desalinización
+                         por  ósmosis  inversa.  Desalinización 2                    015, 3    56, 1   29­139.
+                           (14)  Shaffer,  DL;  Arias  Chávez, L                H;  Ben­Sasson, M             .;  Romero  Vargas  Castrillón,
+                         S.;  Yip,  Nueva  York;  Elimelech,  M.  Desalinización y                           reutilización  de a       gua  producida
+                         con  gas  de  esquisto  de  alta  salinidad:  impulsores,  tecnologías y                                direcciones  futuras.
+                         Reinar.  ciencia  Tecnología  2013, 4                  7 ( 17),  9569−9583.
+
+                           (15)  Fakhru'l­Razi,  A.;  Pendashteh, A                    .;  Abdullah,  LC;  Biak,  RD
+                        A.; M    adaeni,  SS; A        bidin,  ZZ  Revisión  de t ecnologías p                 ara e    l  tratamiento  de  agua
+                         producida  por  petróleo  y  gas.  J.  Peligro.  Mate.  2009, 1                       70 ( 2­3),  530­551.
+
+                           (16)  Mistry,  KH;  McGovern,  RK;  Thiel,  médico d                        e c abecera; V         eranos, E      K;  Zubair,
+                         SM;  Lienhard,  JH  Análisis  de  generación d                      e e ntropía d      e  tecnologías d         e
+                         desalinización.  Entropía  2011, 1                 3  (10),  1829­1864.
+                           (17)  Deshmukh,  A.; B             oo,  C.;  Karanikola,  V.;  Lin,  SH;  Straub,  A.
+                         PAG.;  Tong,  TZ;  Warsinger,  DM;  Elimelech,  M.  Destilación  por  membrana  en  el
+                         nexo  agua­energía:  límites,  oportunidades y                          desafíos. E      ntorno E      nergético. c      iencia
+                         2018, 1     1  (5),  1177­1196.
+                           (18)  Brogioli,  D.; L       a  Mantía,  F.;  Yip,  NY  Análisis  termodinámico y                         eficiencia
+                         energética  de  procesos  de d               esalinización t érmica.  Desalinización 2                     018, 4    28,  29−39.
+
+                           (19)  Brogioli,  D.;  La  Mantía,  F.;  Yip,  NY  Análisis  de  eficiencia  energética d                              e  la
+                         destilación  para  tecnologías d                e e nergía d      e g radiente d       e s alinidad t érmicamente
+                         regenerativas.  Energía  renovable 2                    019, 1    33, 1   034−1045.
+                           (20)  Boo,  C.; E       limelech,  M.  Membranas d                e  desalinización t érmica  Los  nanotubos
+                         de c   arbono  mantienen  el  calor.  Nat.  Nanotecnología. 2                          017, 1    2  (6),  501­503.
+
+                           (21)  Shahzad,  MW; B              urhan,  M.;  Ng,  KC  Un  enfoque d                e e nergía p       rimaria  estándar
+                         para  comparar  procesos  de d                 esalinización. n         pj  Agua L     impia  2019, 2          (1),  1.
+
+                           (22)  Burkin,  AR H          andbook o       f  Solvent  Extraction;  Lo,  TC,  Baird,  MHI, H                   anson,  C.,
+                         Eds.;  Krieger  Publishing  Co.,  1984; p                  ágs. 5    84.
+                           (23)  Vivona,  L.  Manual  de E              xtracción  por  Solventes;  Lo,  TC,  Baird,  M.
+                         Hola,  Eds.;  Krieger  Publishing  Co.,  1983; v                    ol.  90,  págs. 2      61.
+                           (24)  Letellier,  M.; B        udzinski,  H.  Extracción  asistida  por  microondas d                        e  compuestos
+                         orgánicos.  Análisis  1999,  27 ( 3),  259­271.
+                           (25)  Natusch,  DFS;  Tomkins,  BA  Aislamiento  de c                           ompuestos o          rgánicos p      olicíclicos
+                         por  extracción  con  solvente  con d                 imetilsulfóxido.
+                        Anal.  química  1978,  50  (11),  1429­1434.
+                           (26)  Chemat,  F.;  Vian,  MA;  Cravotto,  G.  Extracción  verde d                            e  productos n        aturales:
+                         concepto  y  principios.  En  t.  J.  Mol.  ciencia 2                 012, 1    3  (7),  8615­8627.
+
+                           (27)  Xie,  F.;  Zhang,  TA;  Dreisinger,  D.;  Doyle,  F.  Una  revisión  crítica  sobre  la
+                         extracción  con  solventes  de  tierras  raras  de  soluciones a                           cuosas. M       inero.
+                         Ing.  2014,  56,  10­28.
+                           (28)  Davidson,  RR;  Smith,  WH;  Campana, e                          structura D      W  y  solubilidad  en  agua
+                        de  aminas  en  desalinización  por  extracción c                       on s   olventes. j
+                         química  Ing.  Datos  1960,  5  (4),  420­423.
+                           (29)  Davison,  RR;  Harris,  WB;  Smith,  WH  Una  planta p                            iloto  de  desalinización p           or
+                         extracción  con  solventes.  Desalinización 1                       967, 3      (1),  17­26.
+                           (30)  Bajpayee,  A.; L          uo,  TF;  Muto,  A.;  Chen,  G.  Desalinización s                    in  membrana  a
+                         muy  baja  temperatura  mediante e                    xtracción d      ireccional c      on s   olventes. E       ntorno
+                         Energético.  ciencia  2011,  4  (5),  1672­1675.
+                           (31)  McMurry,  J.  Química  orgánica, 9                    ª  ed.;  Cengage L         earning: B      oston,  2016;  pág.
+                         xxx,  1054,  59.
+                           (32)  Weigand,  CL D            el  correo e     lectrónico a         los  terremotos:  sobre l a  enseñanza  y
+                         el  aprendizaje  con  tecnología  en  la  Universidad E                        statal  de C     alifornia;  Prensa  de  la
+                         Universidad  Estatal  de  California:  Long B                     each, C     A,  2003; p     ág. x   iii,  352  pág.
+                           (33)  Davison,  RR;  Hood,  DW  Ciclos  Termodinámicos p                                ara R    ecuperación  de  Agua
+                         por  Extracción  por  Solventes.  Ing.  Ind.  química  Proceso D                            es.
+                         desarrollo  1964,  3  (4),  399­404.
+
+                                                                                                                                                                  364                                                                                               DOI:  10.1021/acs.estlett.9b00182
+                                                                                                                                                                                                                                                    Reinar.  ciencia  Tecnología  Letón.  2019,  6,  359−364
+

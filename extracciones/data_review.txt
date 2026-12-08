@@ -1,0 +1,448 @@
+
+### CCR70 rows=158 cols=23
+R1: [(5, 'MENÚ')]
+R7: [(1, 'PRE-ENSAYO: DASALINIZACIÓN DE CONCENTRADO DE RO1 POR EXTRACCIÓN DIRECCIONAL UTILIZANDO ETANOL COMO SOLVENTE')]
+R8: [(1, 'DESTILACIÓN SIMPLE')]
+R9: [(1, 'Procedimiento:')]
+R10: [(1, '1. Se hara la extracción con un ratio de 70% etanol (96°) / 30% concentrado RO1.')]
+R11: [(1, '2. el volumen total será de 800 ml: 560 ml etanol / 240 ml concentrado.')]
+R12: [(1, '3. Se hará la mezcla en un vaso de precipitado a diferentes temperaturas: 20°C, 40°C, 55°C con agitación a 300 rpm (usando agitador de test de jarras) durante 5 minutos.')]
+R13: [(1, '4. Luego se dejará decantar la sal precipitada en una pera de decantación durante 20 min. Anotar las observaciones.')]
+R14: [(1, '5. Separamos el refinado (sal precipitada + mezcla etanol-agua) y el extracto (mezcla etanol-agua).')]
+R15: [(1, '6. Filtramos el refinado y el extracto en un kitasato usando filtros de 0.45 um, secamos la sal filtrada y calculamos el porcentaje de sal precipitada (%Psalt).')]
+R16: [(1, '7. Medimos volumenes de refinado filtrado y extracto filtrado, luego juntamos ambos (medimos conductividad eléctrica y densidad) y llevamos a calentamiento a 70°C para evaporar el etanol.')]
+R17: [(1, '7.1 Esta prueba se realizará con una DESTILACIÓN SIMPLE SIN RECUPERACIÓN DE ETANOL.')]
+R18: [(1, '8. Cuando se haya reducido el volumen total a aprox. 240 ml de volumen paramos el calentamiento y medimos densidad y conductividad. Reservamos hasta juntar 1200 ml de muestra.')]
+R20: [(1, 'CEConc.RO1'), (2, 55.8), (3, 'ms/cm'), (4, ':conductiviad electrica del concentrado del RO1.')]
+R21: [(1, '%sol'), (2, 0.04582920821820747), (4, ':porcentaje de sólidos del concentrado.')]
+R22: [(1, 'ρConc.RO1'), (2, 1.0300000000000011), (3, 'g/ml'), (4, ':densidad del concentrado del RO1.')]
+R23: [(1, 'Wsal-concRO1'), (2, 11.3289802715409), (3, 'g'), (4, ':masa de sólidos disueltos en el concentrado de RO1.')]
+R24: [(1, 'VT'), (2, 750), (3, 'ml'), (4, ':volumen de la mezcla etanol-salmuera.')]
+R26: [(1, 'RATIO: 70% ETANOL / 30% CONCENTRADO (V/V) ')]
+R27: [(1, 'T: 40°C'), (3, 'DESTILACIÓN SIMPLE')]
+R39: [(1, 'PROM'), (2, 40.3), (3, 101.57142857142857), (4, 4.694285714285714), (5, 4.622857142857143), (6, 0.9258514285714287), (7, 0.9324485714285714), (8, 650.9285714285714), (9, 101.57142857142857), (10, 4.604285714285714), (11, 0.9276057142857143), (12, 209.28571428571428), (13, 30.428571428571434), (14, 1.0242857142857142), (15, 0.06371428571428572), (16, 0.820857142857143), (17, 0.8845714285714287), (18, 0.07808041036080952)]
+R106: [(1, 'PROM'), (2, 54.73333333333334), (3, 65.41666666666667), (4, 4.87), (5, 4.786666666666666), (6, 0.9243333333333333), (7, 0.9419999999999998), (8, 688.3333333333334), (9, 62.916666666666664), (10, 4.7), (11, 0.9393333333333334), (12, 227.83333333333334), (13, 27.133333333333336), (14, 1.0280000000000002), (15, 43875), (16, 0.044560498401556285), (17, 0.02), (18, 0.7748333333333334), (19, 0.7948333333333334), (20, 0.07015930068569401)]
+
+### CCR85 rows=129 cols=27
+R1: [(5, 'MENÚ')]
+R7: [(1, 'PRE-ENSAYO: DASALINIZACIÓN DE CONCENTRADO DE RO1 POR EXTRACCIÓN DIRECCIONAL UTILIZANDO ETANOL COMO SOLVENTE')]
+R8: [(1, 'DESTILACIÓN SIMPLE')]
+R9: [(1, 'Procedimiento:')]
+R10: [(1, '1. Se hara la extracción con un ratio de 85% etanol (96°) / 15% concentrado RO1.')]
+R11: [(1, '2. el volumen total será de 800 ml: 680 ml etanol / 120 ml concentrado.')]
+R12: [(1, '3. Se hará la mezcla en un vaso de precipitado a la temperatura de 50°C-20°C con agitación a 300 rpm (usando agitador de test de jarras) durante 5 minutos.')]
+R13: [(1, '4. Luego se dejará decantar la sal precipitada en una pera de decantación durante 20 min. Anotar las observaciones.')]
+R14: [(1, '5. Separamos el refinado (sal precipitada + mezcla etanol-agua) y el extracto (mezcla etanol-agua).')]
+R15: [(1, '6. Filtramos el refinado y el extracto en un kitasato usando filtros de 0.45 um (para prueba a 50°C) / 1 um (para prueba a 20°C), secamos la sal filtrada y calculamos el porcentaje de sal precipitada (%Psalt).')]
+R16: [(1, '7. Medimos volumenes de refinado filtrado y extracto filtrado, luego juntamos ambos (medimos conductividad eléctrica y densidad) y llevamos a calentamiento a 70°C para evaporar el etanol.')]
+R17: [(1, '7.1 La prueba a 50°C se realizó con DESTILACIÓN SIMPLE SIN RECUPERACIÓN DE ETANOL / La prueba a 20°C se realizó con DESTILACIÓN FRACCIONADA Y RECUPERACIÓN DE ETANOL.')]
+R18: [(1, '8. Para la prueba a 50°C, cuando se haya reducido el volumen total a aprox. 240 ml de volumen detenemos el calentamiento y medimos densidad y conductividad. Reservamos hasta juntar 1200 ml de muestra.')]
+R19: [(1, '8. Para la prueba a 20°C, cuando la temperatura ronde los 85°C en el balón, detenemos la destilación y medimos densidad y conductividad del agua y etanol separados.')]
+R21: [(1, 'CEConc.RO1'), (2, 55.8), (3, 'ms/cm'), (4, ':conductiviad electrica del concentrado del RO1.')]
+R22: [(1, '%sol'), (2, 0.04582920821820747), (4, ':porcentaje de sólidos del concentrado.')]
+R23: [(1, 'ρConc.RO1'), (2, 1.0300000000000011), (3, 'g/ml'), (4, ':densidad del concentrado del RO1.')]
+R24: [(1, 'Wsal-concRO1'), (2, 5.66449013577045), (3, 'g'), (4, ':masa de sólidos disueltos en el concentrado de RO1.')]
+R25: [(1, 'VT'), (2, 750), (3, 'ml'), (4, ':volumen de la mezcla etanol-salmuera.')]
+R26: [(1, '°GL etanol'), (2, 96), (4, ': grados gay lussac del etanol virgen.')]
+R27: [(1, 'CEetanol 96°'), (2, 2.5), (3, 'uS/cm'), (4, ': conductividad eléctrica del etanol virgen 96° GL.')]
+R44: [(1, 'PROM'), (2, 49.766666666666666), (3, 36), (4, 2.048), (5, 1.9997777777777779), (6, 0.8331111111111111), (7, 0.8686666666666666), (8, 718.5), (9, 36), (10, 2.029666666666667), (11, 0.8744444444444446), (12, 78.83333333333333), (13, 25.275555555555552), (14, 0.9658888888888888), (15, 57555.555555555555), (16, 0.059400749685361943), (17, 0.0441111111111111), (18, 0.6663333333333332), (19, 0.7104444444444443), (20, 0.12542072232734394)]
+
+### CCR95 rows=84 cols=25
+R1: [(5, 'MENÚ')]
+R7: [(1, 'PRE-ENSAYO: DASALINIZACIÓN DE CONCENTRADO DE RO1 POR EXTRACCIÓN DIRECCIONAL UTILIZANDO ETANOL COMO SOLVENTE')]
+R8: [(1, 'DESTILACIÓN SIMPLE')]
+R9: [(1, 'Procedimiento:')]
+R10: [(1, '1. Se hara la extracción con un ratio de 95% etanol (96°) / 5% concentrado RO1.')]
+R11: [(1, '2. el volumen total será de 800 ml: 760 ml etanol / 40 ml concentrado.')]
+R12: [(1, '3. Se hará la mezcla en un vaso de precipitado a la temperatura de 50°C con agitación a 300 rpm (usando agitador de test de jarras) durante 5 minutos.')]
+R13: [(1, '4. Luego se dejará decantar la sal precipitada en una pera de decantación durante 20 min. Anotar las observaciones.')]
+R14: [(1, '5. Separamos el refinado (sal precipitada + mezcla etanol-agua) y el extracto (mezcla etanol-agua).')]
+R15: [(1, '6. Filtramos el refinado y el extracto en un kitasato usando filtros de 0.45 um, secamos la sal filtrada y calculamos el porcentaje de sal precipitada (%Psalt).')]
+R16: [(1, '7. Medimos volumenes de refinado filtrado y extracto filtrado, luego juntamos ambos (medimos conductividad eléctrica y densidad) y llevamos a calentamiento a 70°C para evaporar el etanol.')]
+R17: [(1, '7.1 Esta prueba se realizará con una DESTILACIÓN SIMPLE SIN RECUPERACIÓN DE ETANOL.')]
+R18: [(1, '8. Cuando se haya reducido el volumen total a aprox. 40 ml de volumen paramos el calentamiento y medimos densidad y conductividad. Reservamos hasta juntar 1200 ml de muestra.')]
+R20: [(1, 'CEConc.RO1'), (2, 55.8), (3, 'ms/cm'), (4, ':conductiviad electrica del concentrado del RO1.')]
+R21: [(1, '%sol'), (2, 0.04582920821820747), (4, ':porcentaje de sólidos del concentrado.')]
+R22: [(1, 'ρConc.RO1'), (2, 1.0300000000000011), (3, 'g/ml'), (4, ':densidad del concentrado del RO1.')]
+R23: [(1, 'Wsal-concRO1'), (2, 1.8881633785901497), (3, 'g'), (4, ':masa de sólidos disueltos en el concentrado de RO1.')]
+R24: [(1, 'VT'), (2, 750), (3, 'ml'), (4, ':volumen de la mezcla etanol-salmuera.')]
+R26: [(1, 'RATIO: 95% ETANOL / 5% CONCENTRADO (V/V) ')]
+R27: [(1, 'T: 50°C'), (3, 'DESTILACIÓN SIMPLE')]
+R37: [(1, 'PROM'), (2, 50.220000000000006), (3, 19.8), (4, 0.7442), (6, 0.8202), (7, 0.833), (8, 17.308), (9, 741.6), (10, 19.8), (11, 0.7556), (12, 0.8288), (13, 32.2), (14, 6.898000000000001), (15, 0.8870000000000001), (16, 35200), (17, 0.039413158886275536), (18, 0.0376), (19, 0.21680000000000002), (20, 0.2544), (21, 0.1347341034598155)]
+
+### ASCR85 01 rows=71 cols=25
+R1: [(5, 'MENÚ')]
+R7: [(1, 'PRE-ENSAYO: DASALINIZACIÓN DE AGUA SALADA FILTRADA POR EXTRACCIÓN DIRECCIONAL UTILIZANDO ETANOL COMO SOLVENTE')]
+R8: [(1, 'DESTILACIÓN SIMPLE')]
+R9: [(1, 'Procedimiento:')]
+R10: [(1, '1. Se hara la extracción con un ratio de 85% etanol (96°) / 15% concentrado RO1.')]
+R11: [(1, '2. el volumen total será de 800 ml: 680 ml etanol / 120 ml agua salada.')]
+R12: [(1, '3. Filtramos el agua salada cruda en el kitasato usando filtros de 0.45 um para poder hacer la mezcla con el etanol.')]
+R13: [(1, '3. Se hará la mezcla en un vaso de precipitado a la temperatura de 50°C con agitación a 300 rpm (usando agitador de test de jarras) durante 5 minutos.')]
+R14: [(1, '4. Luego se dejará decantar la sal precipitada en una pera de decantación durante 20 min. Anotar las observaciones.')]
+R15: [(1, '5. Separamos el refinado (sal precipitada + mezcla etanol-agua) y el extracto (mezcla etanol-agua).')]
+R16: [(1, '6. Filtramos el refinado y el extracto en un kitasato usando filtros de 0.45 um, secamos la sal filtrada y calculamos el porcentaje de sal precipitada (%Psalt).')]
+R17: [(1, '7. Medimos volumenes de refinado filtrado y extracto filtrado, luego juntamos ambos (medimos conductividad eléctrica y densidad) y llevamos a calentamiento a 70°C para evaporar el etanol.')]
+R18: [(1, '7.1 Esta prueba se realizará con una DESTILACIÓN SIMPLE SIN RECUPERACIÓN DE ETANOL.')]
+R19: [(1, '8. Cuando se haya reducido el volumen total a aprox. 120 ml de volumen paramos el calentamiento y medimos densidad y conductividad. Reservamos hasta juntar 1200 ml de muestra.')]
+R21: [(1, 'CEAS'), (2, 30.2), (3, 'ms/cm'), (4, ':conductiviad electrica del agua salada cruda.')]
+R22: [(1, 'TSSAS'), (2, 283.9011356045424), (3, 'ppm'), (4, ':solidos suspendidos totales del agua salada cruda.')]
+R23: [(1, 'TurbAS'), (2, 362), (3, 'NTU'), (4, ':turbidez del agua salada cruda.')]
+R24: [(1, '%sol'), (2, 0.022555689516021316), (4, ':porcentaje de sólidos del agua salada filtrada.')]
+R25: [(1, 'ρAS.filtrada'), (2, 1.0343333333333333), (3, 'g/ml'), (4, ':densidad del agua salada filtrada.')]
+R26: [(1, 'TurbAS.filtrada'), (2, 1.38), (3, 'NTU'), (4, ':turbidez del agua salada filtrada.')]
+R27: [(1, 'Wsal-AS.filtrada'), (2, 2.799612182728566), (3, 'g'), (4, ':masa de sólidos disueltos del agua salada filtrada.')]
+R41: [(1, 'PROM'), (2, 49.98), (3, 28.4), (4, 1.291), (5, 1.2602), (6, 0.845), (7, 0.8582000000000001), (8, 7.948), (9, 714.6), (10, 28.4), (11, 1.2630000000000001), (12, 0.8565999999999999), (13, '-'), (14, 18.248), (15, 0.9828999999999999), (16, 25400), (17, 0.025936243394974013), (18, 0.033800000000000004), (19, 0.17980000000000002), (20, 0.2136), (21, 0.07629628179136604)]
+
+### ASCR85 02 rows=77 cols=25
+R1: [(5, 'MENÚ')]
+R7: [(1, 'ENSAYO: DASALINIZACIÓN DE AGUA SALADA FILTRADA POR EXTRACCIÓN DIRECCIONAL UTILIZANDO ETANOL COMO SOLVENTE')]
+R8: [(1, 'DESTILACIÓN FRACCIONADA')]
+R9: [(1, 'Procedimiento:')]
+R10: [(1, '1. Se hara la extracción con un ratio de 85% etanol (96°) / 15% concentrado RO1.')]
+R11: [(1, '2. el volumen total será de 800 ml: 680 ml etanol / 120 ml agua salada.')]
+R12: [(1, '3. Filtramos el agua salada cruda en el kitasato usando filtros de 1.0 um para poder hacer la mezcla con el etanol.')]
+R13: [(1, '3. Se hará la mezcla en un vaso de precipitado a la temperatura de 50°C con agitación a 300 rpm (usando agitador de test de jarras) durante 5 minutos.')]
+R14: [(1, '4. Luego se dejará decantar la sal precipitada en una pera de decantación durante 20 min. Anotar las observaciones.')]
+R15: [(1, '5. Separamos el refinado (sal precipitada + mezcla etanol-agua) y el extracto (mezcla etanol-agua).')]
+R16: [(1, '6. Filtramos el refinado y el extracto en un kitasato usando filtros de 1.0 um, secamos la sal filtrada y calculamos el porcentaje de sal precipitada (%Psalt).')]
+R17: [(1, '7. Medimos volumenes de refinado filtrado y extracto filtrado, luego juntamos ambos (medimos conductividad eléctrica y densidad) y llevamos a calentamiento a 70°C para evaporar el etanol.')]
+R18: [(1, '7.1 La destilación se hará en un equipo de destilación fraccionada con torre de fraccionamiento Virgeux.')]
+R19: [(1, '8. Cuando la temperatura empieza a superar los 70°C pasando la columna Vigreux, detenemos la destilación y medimos densidad y conductividad. Reservamos hasta juntar 1600 ml de muestra.')]
+R21: [(1, 'CEAS'), (2, 33.6), (3, 'ms/cm'), (4, ':conductiviad electrica del agua salada cruda.')]
+R22: [(1, 'pH'), (2, 7.87), (4, 'Ca'), (5, 108), (6, 'ppm'), (7, 'HCO3'), (8, 1267), (9, 'ppm')]
+R23: [(1, 'DTAS(SF)'), (2, 840), (3, 'ppm'), (4, 'B'), (5, 282.5), (6, 'ppm')]
+R24: [(1, 'SulfatosAS(SF)'), (2, 950), (3, 'ppm'), (4, 'Mn'), (5, 0.3), (6, 'ppm')]
+R25: [(1, 'ClorurosAS(SF)'), (2, 10564), (3, 'ppm'), (4, 'CO3'), (5, 845), (6, 'ppm')]
+R26: [(1, 'TSSAS (SF)'), (2, 153.76344086021504), (3, 'ppm'), (4, ':solidos suspendidos totales del agua salada cruda sin filtrar (19 filtros 1um usados)')]
+R27: [(1, 'TurbAS (SF)'), (2, 57.8), (3, 'NTU'), (4, ':turbidez del agua salada cruda.')]
+R48: [(1, 'PROM'), (2, 51.025000000000006), (3, 1.3707500000000001), (4, 10.184999999999999), (5, '-'), (6, 31.25), (7, 0.20750000000000002), (8, 1.35625), (9, 0.8475), (10, '-'), (11, 20.0325), (15, 90.4), (16, 16.95), (17, 91.175), (18, 651.75), (19, 0.09744868259803913), (20, 0.04154411764705882), (22, 0.09759102876058198)]
+
+### ASCR85 03.1D rows=114 cols=25
+R1: [(5, 'MENÚ')]
+R7: [(1, 'ENSAYO: DASALINIZACIÓN DE AGUA SALADA FILTRADA POR EXTRACCIÓN DIRECCIONAL UTILIZANDO ETANOL COMO SOLVENTE')]
+R8: [(1, 'DESTILACIÓN FRACCIONADA')]
+R9: [(1, 'Procedimiento:')]
+R10: [(1, '1. Se hara la extracción con un ratio de 85% etanol (96°) / 15% concentrado RO1.')]
+R11: [(1, '2. el volumen total será de 800 ml: 680 ml etanol / 120 ml agua salada.')]
+R12: [(1, '3. Filtramos el agua salada cruda en el kitasato usando filtros de 1.0 um para poder hacer la mezcla con el etanol.')]
+R13: [(1, '3. Se hará la mezcla en un vaso de precipitado a la temperatura de 50°C con agitación a 300 rpm (usando agitador de test de jarras) durante 5 minutos.')]
+R14: [(1, '4. Luego se dejará decantar la sal precipitada en una pera de decantación durante 20 min. Anotar las observaciones.')]
+R15: [(1, '5. Separamos el refinado (sal precipitada + mezcla etanol-agua) y el extracto (mezcla etanol-agua).')]
+R16: [(1, '6. Filtramos el refinado y el extracto en un kitasato usando filtros de 1.0 um, secamos la sal filtrada y calculamos el porcentaje de sal precipitada (%Psalt).')]
+R17: [(1, '7. Medimos volumenes de refinado filtrado y extracto filtrado, luego juntamos ambos (medimos conductividad eléctrica y densidad) y llevamos a calentamiento a 70°C para evaporar el etanol.')]
+R18: [(1, '7.1 La destilación se hará en un equipo de destilación fraccionada con torre de fraccionamiento Virgeux.')]
+R19: [(1, '8. Cuando la temperatura empieza a superar los 70°C pasando la columna Vigreux, detenemos la destilación y medimos densidad y conductividad. Reservamos hasta juntar 1600 ml de muestra.')]
+R21: [(1, 'CEAS(F)'), (2, 33.5), (3, 'ms/cm'), (4, ':conductiviad electrica del agua salada cruda.')]
+R22: [(1, 'pH'), (2, 8.31), (4, 'Ca'), (5, 65), (6, 'ppm'), (7, 'HCO3'), (8, 1584), (9, 'ppm')]
+R23: [(1, 'DTAS(F)'), (2, 660), (3, 'ppm'), (4, 'B'), (5, 348), (6, 'ppm')]
+R24: [(1, 'SulfatosAS(F)'), (2, 740), (3, 'ppm'), (4, 'Mn'), (5, '<0.2'), (6, 'ppm')]
+R25: [(1, 'ClorurosAS(F)'), (2, 11446), (3, 'ppm'), (4, 'CO3'), (5, 528), (6, 'ppm')]
+R26: [(1, 'TSSAS (SF)'), (2, 1549.9999999998254), (3, 'ppm'), (4, ':solidos suspendidos totales del agua salada cruda sin filtrar.')]
+R27: [(1, 'TurbAS (SF)'), (2, 307), (3, 'NTU'), (4, ':turbidez del agua salada cruda.')]
+R56: [(1, 'PROM'), (2, 50.34166666666666), (3, 1.4376666666666669), (4, 4.051666666666667), (5, 740.25), (6, 26.25), (7, 0.3166666666666667), (8, 1.4215833333333334), (9, 0.8499166666666665), (10, 103.13636363636364), (11, 0.8427083333333334), (12, 17.183636363636364), (13, 0.9816), (14, 18700.5633347988), (15, 0.019323334414), (16, 90.475), (17, 21.25), (18, 90.175), (19, 664.625), (20, 0.08438840379901953), (21, 0.020320855614973266), (22, 0.23208333333333186), (23, 0.08013450513836066)]
+
+### ASCR85 03.2D rows=111 cols=25
+R1: [(5, 'MENÚ')]
+R7: [(1, 'ENSAYO: DASALINIZACIÓN DE AGUA SALADA FILTRADA POR EXTRACCIÓN DIRECCIONAL UTILIZANDO ETANOL COMO SOLVENTE')]
+R8: [(1, 'DESTILACIÓN FRACCIONADA')]
+R9: [(1, 'Procedimiento:')]
+R10: [(1, '1. Se hara la extracción utilizando el mismo ratio de la primera destilación: 85% etanol (90°GL de la 1era destilación) / 15% concentrado RO1.')]
+R11: [(1, '2. El volumen total (antes de mezcla) será de 800 ml: 680 ml etanol / 120 ml concentrado.')]
+R12: [(1, '2.1 El volumen total de etanol de la 1ra destilación fue de 7328 ml de 11 batch. Se necesitan 7480 ml (680ml*11) para otros 11 batch por lo que el etanol de reposición sería la diferencia: 152 ml (2.07%).')]
+R13: [(1, '3. Se hará la mezcla en un vaso de precipitado a la temperatura de 50°C con agitación a 300 rpm (usando agitador de test de jarras) durante 5 minutos.')]
+R14: [(1, '4. Luego se dejará decantar la sal precipitada en una pera de decantación durante 20 min. Anotar las observaciones.')]
+R15: [(1, '5. Separamos el refinado (sal precipitada + mezcla etanol-agua) y el extracto (mezcla etanol-agua).')]
+R16: [(1, '6. Filtramos el refinado y el extracto en un kitasato usando filtros de 1 um, secamos la sal filtrada y calculamos el porcentaje de sal precipitada (%Psalt).')]
+R17: [(1, '7. Medimos volumenes de refinado filtrado y extracto filtrado, luego juntamos ambos (medimos conductividad eléctrica y densidad) y llevamos a calentamiento a 70°C para destilar el etanol.')]
+R18: [(1, '7.1 La destilación se hará en un equipo de destilación fraccionada con torre de fraccionamiento Vigreux.')]
+R19: [(1, '8. Cuando la temperatura ronde los 85°C en el balón y/o el volumen de destilado sea de ~620 ml, detenemos la destilación y medimos densidad y conductividad. Reservamos hasta juntar 1100 ml de muestra.')]
+R21: [(1, 'CEAS(F)'), (2, 33.5), (3, 'ms/cm'), (4, ':conductiviad electrica del agua salada cruda.')]
+R22: [(1, 'pH'), (2, 8.31), (4, 'Ca'), (5, 65), (6, 'ppm'), (7, 'HCO3'), (8, 1584), (9, 'ppm')]
+R23: [(1, 'DTAS(F)'), (2, 660), (3, 'ppm'), (4, 'B'), (5, 348), (6, 'ppm')]
+R24: [(1, 'SulfatosAS(F)'), (2, 740), (3, 'ppm'), (4, 'Mn'), (5, '<0.2'), (6, 'ppm')]
+R25: [(1, 'ClorurosAS(F)'), (2, 11446), (3, 'ppm'), (4, 'CO3'), (5, 528), (6, 'ppm')]
+R26: [(1, 'TSSAS (SF)'), (2, 1549.9999999998254), (3, 'ppm'), (4, ':solidos suspendidos totales del agua salada cruda sin filtrar.')]
+R27: [(1, 'TurbAS (SF)'), (2, 307), (3, 'NTU'), (4, ':turbidez del agua salada cruda.')]
+R53: [(1, 'PROM'), (2, 50.42222222222222), (3, 1.5583333333333331), (4, 4.050000000000001), (5, 747.3333333333334), (6, 23.333333333333332), (7, 0.2888888888888889), (8, 1.5544444444444445), (9, 0.8527555555555555), (10, 136), (11, 1.1333333333333333), (12, 18.00333333333333), (13, 0.972), (14, 19499.9999999972), (15, 0.0200603318250348), (16, 89.7), (17, 22.75), (18, 89), (19, 624.9444444444445), (20, 0.09364117320986041), (21, 0.0792279411764706), (22, 0.11188888888888687), (23, 0.03912191003917734)]
+
+### ASCR85 03.3D rows=90 cols=25
+R1: [(5, 'MENÚ')]
+R7: [(1, 'ENSAYO: DASALINIZACIÓN DE AGUA SALADA FILTRADA POR EXTRACCIÓN DIRECCIONAL UTILIZANDO ETANOL COMO SOLVENTE')]
+R8: [(1, 'DESTILACIÓN FRACCIONADA')]
+R9: [(1, 'Procedimiento:')]
+R10: [(1, '1. Se hara la extracción utilizando el mismo ratio de la primera destilación: 85% etanol (90°GL de la 1era destilación) / 15% concentrado RO1.')]
+R11: [(1, '2. El volumen total (antes de mezcla) será de 800 ml: 680 ml etanol / 120 ml concentrado.')]
+R12: [(1, '2.1 El volumen total de etanol de la 2da destilación fue de 5624.5 ml de 09 batch. Se necesitan 6120 ml (680ml*9) para otros 09 batch por lo que el etanol de reposición sería la diferencia: 495.5 ml (8.81%).')]
+R13: [(1, '3. Se hará la mezcla en un vaso de precipitado a la temperatura de 50°C con agitación a 300 rpm (usando agitador de test de jarras) durante 5 minutos.')]
+R14: [(1, '4. Luego se dejará decantar la sal precipitada en una pera de decantación durante 20 min. Anotar las observaciones.')]
+R15: [(1, '5. Separamos el refinado (sal precipitada + mezcla etanol-agua) y el extracto (mezcla etanol-agua).')]
+R16: [(1, '6. Filtramos el refinado y el extracto en un kitasato usando filtros de 1 um, secamos la sal filtrada y calculamos el porcentaje de sal precipitada (%Psalt).')]
+R17: [(1, '7. Medimos volumenes de refinado filtrado y extracto filtrado, luego juntamos ambos (medimos conductividad eléctrica y densidad) y llevamos a calentamiento a 70°C para destilar el etanol.')]
+R18: [(1, '7.1 La destilación se hará en un equipo de destilación fraccionada con torre de fraccionamiento Vigreux.')]
+R19: [(1, '8. Cuando la temperatura ronde los 85°C en el balón y/o el volumen de destilado sea de ~615 ml, detenemos la destilación y medimos densidad y conductividad. Reservamos hasta juntar 1100 ml de muestra.')]
+R21: [(1, 'CEAS(F)'), (2, 33.5), (3, 'ms/cm'), (4, ':conductiviad electrica del agua salada cruda.')]
+R22: [(1, 'pH'), (2, 8.31), (4, 'Ca'), (5, 65), (6, 'ppm'), (7, 'HCO3'), (8, 1584), (9, 'ppm')]
+R23: [(1, 'DTAS(F)'), (2, 660), (3, 'ppm'), (4, 'B'), (5, 348), (6, 'ppm')]
+R24: [(1, 'SulfatosAS(F)'), (2, 740), (3, 'ppm'), (4, 'Mn'), (5, '<0.2'), (6, 'ppm')]
+R25: [(1, 'ClorurosAS(F)'), (2, 11446), (3, 'ppm'), (4, 'CO3'), (5, 528), (6, 'ppm')]
+R26: [(1, 'TSSAS (SF)'), (2, 1549.9999999998254), (3, 'ppm'), (4, ':solidos suspendidos totales del agua salada cruda sin filtrar.')]
+R27: [(1, 'TurbAS (SF)'), (2, 307), (3, 'NTU'), (4, ':turbidez del agua salada cruda.')]
+R50: [(1, 'PROM'), (2, 50.61666666666667), (3, 1.594), (4, 3.065), (5, 748.0833333333334), (6, 23.166666666666668), (7, 0.24000000000000002), (8, 1.591), (9, 0.855), (10, 142.83333333333334), (11, 1.1902777777777778), (12, 15.459999999999999), (13, 0.9706666666666667), (14, 19333.333333333278), (15, 0.01991382409239387), (16, 87.875), (17, 21.424999999999997), (18, 87.5), (19, 624.5833333333334), (20, 0.0925043374091208), (21, 0.07999999999999999), (22, 0.08149999999999838), (23, 0.028496445892489106)]
+
+### 8515 1raD rows=136 cols=31
+R1: [(5, 'MENÚ')]
+R7: [(1, 'ENSAYO: DASALINIZACIÓN DE CONCENTRADO DE RO1 POR EXTRACCIÓN DIRECCIONAL UTILIZANDO ETANOL COMO SOLVENTE')]
+R8: [(1, '1era. DESTILACIÓN FRACCIONADA')]
+R9: [(1, 'Procedimiento:')]
+R10: [(1, '1. Se hara la extracción con un ratio de 85% etanol (96°) / 15% concentrado RO1.')]
+R11: [(1, '2. El volumen total (antes de mezcla) será de 800 ml: 680 ml etanol / 120 ml concentrado.')]
+R12: [(1, '3. Se hará la mezcla en un vaso de precipitado a la temperatura de 50°C con agitación a 300 rpm (usando agitador de test de jarras) durante 5 minutos.')]
+R13: [(1, '4. Luego se dejará decantar la sal precipitada en una pera de decantación durante 20 min. Anotar las observaciones.')]
+R14: [(1, '5. Separamos el refinado (sal precipitada + mezcla etanol-agua) y el extracto (mezcla etanol-agua).')]
+R15: [(1, '6. Filtramos el refinado y el extracto en un kitasato usando filtros de 1 um, secamos la sal filtrada y calculamos el porcentaje de sal precipitada (%Psalt).')]
+R16: [(1, '7. Medimos volumenes de refinado filtrado y extracto filtrado, luego juntamos ambos (medimos conductividad eléctrica y densidad) y llevamos a calentamiento a 70°C para destilar el etanol.')]
+R17: [(1, '7.1 La destilación se hará en un equipo de destilación fraccionada con torre de fraccionamiento Virgeux.')]
+R18: [(1, '8. Cuando la temperatura empieza a superar los 70°C pasando la columna Vigreux, detenemos la destilación y medimos densidad y conductividad. Reservamos hasta juntar 1600 ml de muestra.')]
+R20: [(1, 'Propiedades del concentrado RO1 y etanol virgen:')]
+R21: [(1, 'DTCC.RO1'), (2, 1872), (3, 'ppm')]
+R22: [(1, 'ClorurosCC.RO1'), (2, 19043), (3, 'ppm')]
+R23: [(1, '%sol'), (2, 0.04582920821820747), (4, ':porcentaje de sólidos del concentrado.')]
+R24: [(1, 'ρConc.RO1'), (2, 1.0300000000000011), (3, 'g/ml'), (4, ':densidad del concentrado del RO1.')]
+R25: [(1, 'Wsal-concRO1'), (2, 5.66449013577045), (3, 'g'), (4, ':masa de sólidos disueltos en el concentrado de RO1.')]
+R26: [(1, 'VT'), (2, 750), (3, 'ml'), (4, ':volumen de la mezcla etanol-concentrado luego de mezclar.')]
+R27: [(1, '°GL etanol'), (2, 96), (4, ': grados gay lussac del etanol virgen.')]
+R53: [(1, 'PROM'), (2, 50.42500000000001), (3, 35.6875), (4, 2.135625), (5, 2.0862499999999997), (6, 0.848875), (7, 0.8648125), (8, 21.2875), (9, 716.46875), (10, 35.6875), (11, 2.0975), (12, 0.8571875), (13, 0.4613333333333334), (14, 0.8942015280803574), (15, 34.858999999999995), (16, 3.68055732765091), (17, 1625.5), (18, 0.9030555555555555), (19, 31.331250000000004), (20, 90.89375), (21, 17.9625), (22, 91.3625), (23, 639.6875), (24, 9.781250000000002), (25, 0.1093762925091911), (26, 0.05928308823529413), (27, 0.0561), (28, 0.6980120000000001), (29, 0.7541120000000001), (30, 0.13312972252134223)]
+
+### 8515 2daD rows=103 cols=30
+R1: [(5, 'MENÚ')]
+R7: [(1, 'ENSAYO: DASALINIZACIÓN DE CONCENTRADO DE RO1 POR EXTRACCIÓN DIRECCIONAL UTILIZANDO ETANOL COMO SOLVENTE')]
+R8: [(1, '2da. DESTILACIÓN FRACCIONADA')]
+R9: [(1, 'Procedimiento:')]
+R10: [(1, '1. Se hara la extracción utilizando el mismo ratio de la primera destilación: 85% etanol (90°GL de la 1era destilación) / 15% concentrado RO1.')]
+R11: [(1, '2. El volumen total (antes de mezcla) será de 800 ml: 680 ml etanol / 120 ml concentrado.')]
+R12: [(1, '2.1 El volumen total de etanol de la 1ra destilación fue de 9596 ml de 15 batch. Se necesitan 10200 ml (680ml*15) para otros 15 batch por lo que el etanol de reposición sería la diferencia: 604 ml (5.92%).')]
+R13: [(1, '3. Se hará la mezcla en un vaso de precipitado a la temperatura de 50°C con agitación a 300 rpm (usando agitador de test de jarras) durante 5 minutos.')]
+R14: [(1, '4. Luego se dejará decantar la sal precipitada en una pera de decantación durante 20 min. Anotar las observaciones.')]
+R15: [(1, '5. Separamos el refinado (sal precipitada + mezcla etanol-agua) y el extracto (mezcla etanol-agua).')]
+R16: [(1, '6. Filtramos el refinado y el extracto en un kitasato usando filtros de 1 um, secamos la sal filtrada y calculamos el porcentaje de sal precipitada (%Psalt).')]
+R17: [(1, '7. Medimos volumenes de refinado filtrado y extracto filtrado, luego juntamos ambos (medimos conductividad eléctrica y densidad) y llevamos a calentamiento a 70°C para destilar el etanol.')]
+R18: [(1, '7.1 La destilación se hará en un equipo de destilación fraccionada con torre de fraccionamiento Vigreux.')]
+R19: [(1, '8. Cuando la temperatura ronda los 85°C antes de la columna Vigreux, detenemos la destilación y medimos densidad y conductividad. Reservamos hasta juntar 1100 ml de muestra.')]
+R21: [(1, 'Propiedades del concentrado RO1 y etanol destilado:')]
+R22: [(1, 'CEConc.RO1'), (2, 55.8), (3, 'ms/cm'), (4, ':conductiviad electrica del concentrado del RO1.')]
+R23: [(1, '%sol'), (2, 0.04582920821820747), (4, ':porcentaje de sólidos del concentrado.')]
+R24: [(1, 'ρConc.RO1'), (2, 1.0300000000000011), (3, 'g/ml'), (4, ':densidad del concentrado del RO1.')]
+R25: [(1, 'Wsal-concRO1'), (2, 5.66449013577045), (3, 'g'), (4, ':masa de sólidos disueltos en el concentrado de RO1.')]
+R26: [(1, 'VT'), (2, 750), (3, 'ml'), (4, ':volumen de la mezcla etanol-concentrado luego de mezclar.')]
+R27: [(1, '°GLetanol 20°C'), (2, 91.7), (4, ': grados gay lussac del 1er etanol destilado.')]
+R49: [(1, 'PROM'), (2, 50.56666666666666), (3, 15.583333333333334), (4, 2.3), (5, 2.2025), (6, 0.8633333333333333), (7, 0.8870833333333333), (8, 25.966666666666665), (9, 739.25), (10, 15.583333333333334), (11, 2.2325), (12, 0.8744166666666665), (13, 0.3875), (14, 0.8856762919278058), (15, 18.818), (16, 2.1242631343630562), (17, 1507.5), (18, 28.963636363636365), (19, 90.7), (20, 19.308333333333334), (21, 90.87499999999999), (22, 621.7727272727273), (23, 3.783333333333333), (24, 0.09583535010117865), (25, 0.0856283422459893), (26, 0.061875), (27, 0.64), (28, 0.701875), (29, 0.12513629935678616)]
+
+### 8515 3raD rows=103 cols=37
+R1: [(5, 'MENÚ')]
+R7: [(1, 'ENSAYO: DASALINIZACIÓN DE CONCENTRADO DE RO1 POR EXTRACCIÓN DIRECCIONAL UTILIZANDO ETANOL COMO SOLVENTE')]
+R8: [(1, '3ra. DESTILACIÓN FRACCIONADA')]
+R9: [(1, 'Procedimiento:')]
+R10: [(1, '1. Se hara la extracción utilizando el mismo ratio de la primera destilación: 85% etanol (88.8°GL de la 2da destilación) / 15% concentrado RO1.')]
+R11: [(1, '2. El volumen total (antes de mezcla) será de 800 ml: 680 ml etanol / 120 ml concentrado.')]
+R12: [(1, '2.1 El volumen total de etanol de la 2da destilación fue de 7478.5 ml de 12 batch. Se necesitan 8160 ml (680ml*12) para otros 12 batch por lo que el etanol de reposición sería la diferencia: 681.5 ml (8.35%).')]
+R13: [(1, '3. Se hará la mezcla en un vaso de precipitado a la temperatura de 50°C con agitación a 300 rpm (usando agitador de test de jarras) durante 5 minutos.')]
+R14: [(1, '4. Luego se dejará decantar la sal precipitada en una pera de decantación durante 20 min. Anotar las observaciones.')]
+R15: [(1, '5. Separamos el refinado (sal precipitada + mezcla etanol-agua) y el extracto (mezcla etanol-agua).')]
+R16: [(1, '6. Filtramos el refinado y el extracto en un kitasato usando filtros de 1 um, secamos la sal filtrada y calculamos el porcentaje de sal precipitada (%Psalt).')]
+R17: [(1, '7. Medimos volumenes de refinado filtrado y extracto filtrado, luego juntamos ambos (medimos conductividad eléctrica y densidad) y llevamos a calentamiento a 70°C para destilar el etanol.')]
+R18: [(1, '7.1 La destilación se hará en un equipo de destilación fraccionada con torre de fraccionamiento Vigreux.')]
+R19: [(1, '8. Cuando la temperatura ronde los 85°C en el balón, detenemos la destilación y medimos densidad y conductividad del agua y etanol separados. Reservamos hasta juntar 1600 ml de muestra.')]
+R21: [(1, 'Propiedades del concentrado RO1 y etanol destilado:')]
+R22: [(1, 'CEConc.RO1'), (2, 55.8), (3, 'ms/cm'), (4, ':conductiviad electrica del concentrado del RO1.')]
+R23: [(1, '%sol'), (2, 0.04582920821820747), (4, ':porcentaje de sólidos del concentrado.')]
+R24: [(1, 'ρConc.RO1'), (2, 1.0300000000000011), (3, 'g/ml'), (4, ':densidad del concentrado del RO1.')]
+R25: [(1, 'Wsal-concRO1'), (2, 5.66449013577045), (3, 'g'), (4, ':masa de sólidos disueltos en el concentrado de RO1.')]
+R26: [(1, 'VT'), (2, 750), (3, 'ml'), (4, ':volumen de la mezcla etanol-concentrado luego de mezclar.')]
+R27: [(1, '°GLetanol 20°C'), (2, 91.1), (4, ': grados gay lussac del 2do etanol destilado.')]
+R48: [(1, 'PROM'), (2, 50.26363636363636), (3, 15.245454545454544), (4, 2.3154545454545454), (5, 2.1818181818181817), (6, 0.8610909090909092), (7, 0.891090909090909), (8, 22.272727272727273), (9, 737.2272727272727), (10, 15.245454545454544), (11, 2.2490909090909095), (12, 0.8715454545454545), (13, 0.3963636363636364), (14, 0.8861919061108214), (15, 15.178), (16, 1.7307541581225787), (17, 1528.5), (18, 29.41818181818182), (19, 0.9824999999999999), (20, 35000), (21, 0.03562238295421348), (22, 89.67272727272727), (23, 17.063636363636366), (24, 90.3909090909091), (25, 619.2272727272727), (26, 2.0454545454545454), (27, 0.1036339129005557), (28, 0.08937165775401071), (29, 0.06483333333333334), (30, 0.6396666666666667), (31, 0.7045), (32, 0.12437129964287212)]
+
+### Piloto 7030 rows=387 cols=19
+R1: [(3, 'MENÚ')]
+R7: [(1, 'ENSAYO EN PILOTO CRISTALIZACIÓN DE SALES USANDO ETANOL COMO SOLVENTE PREVIO ALCALINIZADO DE CONCENTRADO CON Ca(OH)2')]
+R8: [(1, 'DESTILACIÓN FRACCIONADA')]
+R9: [(1, 'Objetivo:')]
+R10: [(1, 'Medir la variación de la concetración de Boro y variación de extracción de sales luego de la extracción con etanol si, previamente a la mezcla, se alcaliniza al agua de concentrado RO1 con Ca(OH)2.')]
+R12: [(1, 'Procedimiento:')]
+R13: [(1, 'Se utilizará el ratio 70/30 para el primer ensayo en Piloto, para ello se mezclarán 38.5L de alcohol a 60°C con 16.5L de agua de concetrado alcalinizado con lechada de cal al 10%.')]
+R14: [(1, '* Se preparó una solución de lechada de cal usando una cal con 81% de pureza.')]
+R15: [(1, '* Se utilizó un etanol virgen con 95°GL de pureza (medido a 20°C).')]
+R16: [(1, '1. EXTRACCIÓN: Se calentará el alcohol previamente a 60°C y en paralelo se alcalinizarán 16.5L de agua de concentrado con lechada de cal al 10% p/v.')]
+R17: [(1, '2. Se calentará 2L del concentrado alacalinizado hasta 80°C y se mezclará con el resto de concentrado alcanzando una temperatura promedio de 23°C.')]
+R18: [(1, '3. Se bombea 38.5L de alcohol caliente hacia el tanque mezclador para realizar la extracción, se enciende el agitador al 41% (300 rpm).')]
+R19: [(1, '4. Se bombea el concentrado hacia el tanque mezclador y se controlan 20 minutos (tiempo bombeo + tiempo de agitación).')]
+R20: [(1, '5. Se deja sedimentar por 90 min y se procede a retirar el sobrenadante (extracto) y luego el refinado (concentrado de sal extraída).')]
+R21: [(1, '7. FILTRACIÓN EN FILTRO PRENSA: Se filtrará primero el extracto ya que tiene menor turbidez  y finalmente se filtrará el refinado para extraer todas las sales.')]
+R22: [(1, '8. Se tomaran datos de caudal al inicio y final y tiempo de filtración total para observar el rendimiento del filtro prensa.')]
+R23: [(1, '8. Se tomaran datos de turbidez antes y después de la filtración.')]
+R24: [(1, '9. DESTILACIÓN: Se colocará la mezcla filtrada (extracto y refinado filtrados) dentro del tanque de calentamiento y se llevará a 60°C.')]
+R25: [(1, '10. Una vez alcanzada la temperatura de flasheo se bombeará esta solución hacia la torre de destilación (ingreso por la última etapa).')]
+R26: [(1, '11. Una vez lleno el calderín se prenderá la resistancia de este para empezar la evaporacion del alcohol y se regularán flujos de agua producto - destilado - alimentación.')]
+R27: [(1, '12. Se esperará cierto tiempo hasta que el producto de fondo (agua producto) se concentre hasta los 29 - 30 mS/cm para poder sacar un flujo constante de fondo.')]
+R31: [(1, 'Fase de Ensayos ratio 70/30 a pH 12.00:')]
+R92: [(2, '%Sal Precipitada:')]
+R102: [(2, '%Psalt'), (4, 0.240829346092504), (5, ': Porcentaje de sal precipitada calculado del total de concentrado usado en 2 batches de 55L.')]
+R201: [(2, 'RESULTADOS DE ANÁLISIS')]
+R205: [(2, 'Dureza total (ppm)'), (4, 1650), (5, 150), (6, 0.9090909090909091), (9, '#DIV/0!')]
+R211: [(2, 'Sulfato (ppm)'), (4, 4333.3), (5, 166.7), (6, 0.9615304733113332), (9, '#DIV/0!')]
+R219: [(1, 'Fase de Ensayos ratio 70/30 a pH 10.00:')]
+R280: [(2, '%Sal Precipitada:')]
+R290: [(2, '%Psalt'), (4, 0.19600505050505052), (5, ': Porcentaje de sal precipitada calculado del total de concentrado usado.')]
+R373: [(2, 'RESULTADOS DE ANÁLISIS')]
+R377: [(2, 'Dureza total (ppm)'), (4, 1650), (5, 120), (6, 0.9272727272727272), (9, '#DIV/0!')]
+R383: [(2, 'Sulfato (ppm)'), (4, 4333.3), (5, 191.5), (6, 0.955807352364249), (9, '#DIV/0!')]
+
+### Piloto 6040 rows=402 cols=19
+R1: [(3, 'MENÚ')]
+R7: [(1, 'ENSAYO EN PILOTO CRISTALIZACIÓN DE SALES USANDO ETANOL COMO SOLVENTE PREVIO ALCALINIZADO DE CONCENTRADO CON Ca(OH)2')]
+R8: [(1, 'DESTILACIÓN FRACCIONADA')]
+R9: [(1, 'Objetivo:')]
+R10: [(1, 'Medir la variación de la concetración de Boro y variación de extracción de sales luego de la extracción con etanol si, previamente a la mezcla, se alcaliniza al agua de concentrado RO1 con Ca(OH)2.')]
+R12: [(1, 'Procedimiento:')]
+R13: [(1, 'Se utilizará el ratio 60/40 para el primer ensayo en Piloto, para ello se mezclarán 33L de alcohol a 60°C con 22L de agua de concetrado alcalinizado con lechada de cal al 10%.')]
+R14: [(1, '* Se preparó una solución de lechada de cal usando una cal con 81% de pureza.')]
+R15: [(1, '* Se utilizó un etanol virgen con 95°GL de pureza (medido a 20°C).')]
+R16: [(1, '1. EXTRACCIÓN: Se calentará el alcohol previamente a 60°C y en paralelo se alcalinizarán 22L de agua de concentrado con lechada de cal al 10% p/v.')]
+R17: [(1, '2. Se calentará 2L del concentrado alacalinizado hasta 80°C y se mezclará con el resto de concentrado alcanzando una temperatura promedio de 23°C.')]
+R18: [(1, '3. Se bombea 33L de alcohol caliente hacia el tanque mezclador para realizar la extracción, se enciende el agitador al 41% (300 rpm).')]
+R19: [(1, '4. Se bombea el concentrado hacia el tanque mezclador y se controlan 20 minutos (tiempo bombeo + tiempo de agitación).')]
+R20: [(1, '5. Se deja sedimentar por 90 min y se procede a retirar el sobrenadante (extracto) y luego el refinado (concentrado de sal extraída).')]
+R21: [(1, '7. FILTRACIÓN EN FILTRO PRENSA: Se filtrará primero el extracto ya que tiene menor turbidez  y finalmente se filtrará el refinado para extraer todas las sales.')]
+R22: [(1, '8. Se tomaran datos de caudal al inicio y final y tiempo de filtración total para observar el rendimiento del filtro prensa.')]
+R23: [(1, '8. Se tomaran datos de turbidez antes y después de la filtración.')]
+R24: [(1, '9. DESTILACIÓN: Se colocará la mezcla filtrada (extracto y refinado filtrados) dentro del tanque de calentamiento y se llevará a 60°C.')]
+R25: [(1, '10. Una vez alcanzada la temperatura de flasheo se bombeará esta solución hacia la torre de destilación (ingreso por la última etapa).')]
+R26: [(1, '11. Una vez lleno el calderín se prenderá la resistancia de este para empezar la evaporacion del alcohol y se regularán flujos de agua producto - destilado - alimentación.')]
+R27: [(1, '12. Se esperará cierto tiempo hasta que el producto de fondo (agua producto) se concentre hasta los 29 - 30 mS/cm para poder sacar un flujo constante de fondo.')]
+R31: [(1, 'Fase de Ensayos ratio 60/40 a pH 10.00:')]
+R92: [(2, '%Sal Precipitada:')]
+R102: [(2, '%Psalt'), (4, 0.1852073863636364), (5, ': Porcentaje de sal precipitada calculado del total de concentrado usado en 1 batch de 55L.')]
+R203: [(2, 'RESULTADOS DE ANÁLISIS')]
+R207: [(2, 'Dureza total (ppm)'), (4, 1650), (5, 159), (6, 0.9036363636363637), (9, '#DIV/0!')]
+R213: [(2, 'Sulfato (ppm)'), (4, 4333.3), (5, 484), (6, 0.8883068331294857), (9, '#DIV/0!')]
+R221: [(1, 'Fase de Ensayos ratio 60/40 a pH 12.00:')]
+R282: [(2, '%Sal Precipitada:')]
+R292: [(2, '%Psalt'), (4, 0.2165724431818182), (5, ': Porcentaje de sal precipitada calculado del total de concentrado usado.')]
+R375: [(2, 'RESULTADOS DE ANÁLISIS')]
+R379: [(2, 'Dureza total (ppm)'), (4, 1650), (5, 340), (6, 0.793939393939394), (9, '#DIV/0!')]
+R385: [(2, 'Sulfato (ppm)'), (4, 4333.3), (5, 357.5), (6, 0.9174993653797336), (9, '#DIV/0!')]
+
+### CuadroPiloto rows=132 cols=15
+R1: [(3, 'MENÚ')]
+R7: [(2, 'ANÁLISIS DE LABORATORIO DE AGUA PRODUCTO PARA CADA PH ENSAYADO EN PILOTO.')]
+R9: [(4, 'RATIO: 70/30'), (6, 'RATIO: 60/40')]
+R10: [(3, 'CCRO1'), (4, 'AP\nPH 10.00'), (5, 'AP\nPH 12.00'), (6, 'AP\nPH 10.00'), (7, 'AP\nPH 12.00')]
+R11: [(2, 'CE (mS/cm)'), (3, 56.6), (4, 28.9), (5, 31), (6, 30.4), (7, 29.3)]
+R12: [(2, 'CERTIMIN'), (3, 54.83), (5, 30.74)]
+R13: [(2, 'pH'), (3, 7.91), (4, 9.75), (5, 11.79), (6, 9.74), (7, 11.56)]
+R14: [(2, 'CERTIMIN'), (3, 7.9), (5, 13)]
+R15: [(2, 'Consumo de Cal\n(kg cal/m3 ccRO)'), (4, 1.6835016835016834), (5, 3.1799476243920686), (6, 1.7396184062850728), (7, 3.367003367003367)]
+R16: [(2, '%SAL EXTRAÍDA'), (3, '-'), (4, 0.19600505050505052), (5, 0.240829346092504), (6, 0.1852073863636364), (7, 0.2165724431818182), (13, 'PH10'), (14, 'PH12')]
+R17: [(2, 'SO4-2 (ppm)'), (3, 4333.3), (4, 191.5), (5, 166.7), (6, 484), (7, 357.5), (13, 14.090909090909092), (14, 25.757575757575758), (15, 'ML LC/L CC')]
+R18: [(2, 'CERTIMIN'), (3, 4112), (5, 138), (13, 13.636363636363637), (14, 27.272727272727273), (15, 'ML LC/L CC')]
+R19: [(2, '%red. SO4-2'), (4, 0.955807352364249), (5, 0.9615304733113332), (6, 0.8883068331294857), (7, 0.9174993653797336), (13, 13.863636363636363), (14, 26.515151515151516), (15, 'ML LechadaCal/L Concentrado')]
+R20: [(2, 'Cloruros (ppm)'), (3, 16683.2), (5, 17698.5), (10, ' '), (13, 305.8), (14, 437.25)]
+R21: [(2, 'Dureza T. (ppm)'), (3, 1650), (4, 120), (5, 150), (6, 159), (7, 340)]
+R22: [(2, 'CERTIMIN'), (3, 1624), (5, 193)]
+R23: [(2, '%red. DT'), (4, 0.9272727272727272), (5, 0.9090909090909091), (6, 0.9036363636363637), (7, 0.793939393939394)]
+R24: [(2, 'Ca (ppm)'), (3, 750), (4, 121), (5, 116), (6, 161), (7, 161)]
+R25: [(2, 'CERTIMIN'), (3, 456.52), (5, 72.06)]
+R26: [(2, '%red. Ca'), (3, '-'), (4, 0.8386666666666667), (5, 0.8453333333333334), (6, 0.7853333333333333), (7, 0.7853333333333333)]
+R27: [(2, 'Mg (ppm)'), (3, 111), (4, 4), (5, 3), (6, 3), (7, 4)]
+
+### FORMULAS key pilot sheets
+Piloto 7030!D99 formula==+D98*D97/D96*1000 cached=381.47368421052636
+Piloto 7030!D102 formula==+D99/(D100*D101*1000) cached=0.240829346092504
+Piloto 7030!D107 formula==+(D131*D96)/(D131*D96+D97) cached=0.9744688045989969
+Piloto 7030!D108 formula==1-D107 cached=0.025531195401003126
+Piloto 7030!D177 formula==206.07*D176 cached=19.267545
+Piloto 7030!E177 formula==206.07*E176 cached=20.19486
+Piloto 7030!F205 formula==+(D205-E205)/D205 cached=0.9090909090909091
+Piloto 7030!I205 formula==+(G205-H205)/G205 cached=#DIV/0!
+Piloto 7030!F208 formula==+(D208-E208)/D208 cached=0.45229681978798586
+Piloto 7030!I208 formula==+(G208-H208)/G208 cached=#DIV/0!
+Piloto 7030!F209 formula==+(D209-E209)/D209 cached=0.8453333333333334
+Piloto 7030!I209 formula==+(G209-H209)/G209 cached=#DIV/0!
+Piloto 7030!F210 formula==+(D210-E210)/D210 cached=0.972972972972973
+Piloto 7030!I210 formula==+(G210-H210)/G210 cached=#DIV/0!
+Piloto 7030!F211 formula==+(D211-E211)/D211 cached=0.9615304733113332
+Piloto 6040!D99 formula==+D98*D97/D96*1000 cached=195.57900000000004
+Piloto 6040!D102 formula==+D99/(D100*D101*1000) cached=0.1852073863636364
+Piloto 6040!D108 formula==D132*97/(D107*D96) cached=0.9622400000000001
+Piloto 6040!D109 formula==1-D108 cached=0.037759999999999905
+Piloto 6040!D178 formula==206.07*D177 cached=23.182875
+Piloto 6040!E178 formula==206.07*E177 cached=22.6677
+Piloto 6040!F178 formula==206.07*F177 cached=21.019139999999997
+Piloto 6040!G178 formula==206.07*G177 cached=22.87377
+Piloto 6040!F207 formula==+(D207-E207)/D207 cached=0.9036363636363637
+Piloto 6040!I207 formula==+(G207-H207)/G207 cached=#DIV/0!
+Piloto 6040!F210 formula==+(D210-E210)/D210 cached=0.4628975265017668
+Piloto 6040!I210 formula==+(G210-H210)/G210 cached=#DIV/0!
+Piloto 6040!F211 formula==+(D211-E211)/D211 cached=0.7853333333333333
+Piloto 6040!I211 formula==+(G211-H211)/G211 cached=#DIV/0!
+Piloto 6040!F212 formula==+(D212-E212)/D212 cached=0.972972972972973
+CuadroPiloto!C11 formula==+'Piloto 7030'!D380 cached=56.6
+CuadroPiloto!D11 formula==+'Piloto 7030'!E380 cached=28.9
+CuadroPiloto!E11 formula==+'Piloto 7030'!E208 cached=31
+CuadroPiloto!F11 formula==+'Piloto 6040'!E210 cached=30.4
+CuadroPiloto!G11 formula==+'Piloto 6040'!E382 cached=29.3
+CuadroPiloto!C13 formula==+'Piloto 7030'!D379 cached=7.91
+CuadroPiloto!D13 formula==+'Piloto 7030'!E379 cached=9.75
+CuadroPiloto!E13 formula==+'Piloto 7030'!E207 cached=11.79
+CuadroPiloto!F13 formula==+'Piloto 6040'!E209 cached=9.74
+CuadroPiloto!G13 formula==+'Piloto 6040'!E381 cached=11.56
+CuadroPiloto!D15 formula==('Piloto 7030'!C226*0.1/0.81)/'Piloto 7030'!D288 cached=1.6835016835016834
+CuadroPiloto!E15 formula==('Piloto 7030'!C38*0.1/0.81)/('Piloto 7030'!D100/2) cached=3.1799476243920686
+CuadroPiloto!F15 formula==('Piloto 6040'!C38*0.1/0.81)/'Piloto 6040'!D100 cached=1.7396184062850728
+CuadroPiloto!G15 formula==('Piloto 6040'!C228*0.1/0.81)/'Piloto 6040'!D290 cached=3.367003367003367
+CuadroPiloto!D16 formula==+'Piloto 7030'!D290 cached=0.19600505050505052
+CCR70!B21 formula==+CuadrosCC!E29 cached=0.04582920821820747
+CCR70!B22 formula==+CuadrosCC!C29 cached=1.0300000000000011
+CCR70!B23 formula==+B29*B22*B21 cached=11.3289802715409
+CCR70!Q32 formula==+O32+P32 cached=0.973
+CCR70!R32 formula==+Q32/$B$23 cached=0.08588592941981162
+CCR70!Q33 formula==+O33+P33 cached=0.807
+CCR70!R33 formula==+Q33/$B$23 cached=0.07123324259176565
+CCR70!Q34 formula==+O34+P34 cached=0.807
+CCR70!R34 formula==+Q34/$B$23 cached=0.07123324259176565
+CCR70!Q35 formula==+O35+P35 cached=0.925
+CCR70!R35 formula==+Q35/$B$23 cached=0.0816490079273646
+CCR70!Q36 formula==+O36+P36 cached=0.97
+CCR70!R36 formula==+Q36/$B$23 cached=0.08562112182653368
+CCR70!Q37 formula==+O37+P37 cached=0.941
+CCR70!R37 formula==+Q37/$B$23 cached=0.0830613150915136
+CCR85!B22 formula==+CuadrosCC!E29 cached=0.04582920821820747
+CCR85!B23 formula==+CuadrosCC!C29 cached=1.0300000000000011
+CCR85!B24 formula==120*B23*B22 cached=5.66449013577045
+CCR85!O35 formula==+(0.027+0.021)/2*1000000 cached=24000
+CCR85!P35 formula==+(0.027/0.934+0.021/0.956)/2 cached=0.025437225054429143
+CCR85!S35 formula==+Q35+R35 cached=0.669
+CCR85!T35 formula==+S35/$B$24 cached=0.1181041866019609
+CCR85!N36 formula==+(0.963+0.977)/2 cached=0.97
+CCR85!O36 formula==+(0.055+0.06)/2*1000000 cached=57499.99999999999
+CCR85!P36 formula==+(0.055/0.963+0.06/0.977)/2 cached=0.05926283758002064
+CCR85!S36 formula==+Q36+R36 cached=0.7300000000000001
+CCR85!T36 formula==+S36/$B$24 cached=0.1288730287285971
+CCR85!N37 formula==+(0.957+0.954)/2 cached=0.9555
+CCR85!O37 formula==+(0.052+0.058)/2*1000000 cached=55000
+CCR85!P37 formula==+(0.052/0.957+0.058/0.954)/2 cached=0.05756655691593883
+CCR95!B21 formula==+CuadrosCC!E29 cached=0.04582920821820747
+CCR95!B22 formula==+CuadrosCC!C29 cached=1.0300000000000011
+CCR95!B23 formula==40*B22*B21 cached=1.8881633785901497
+CCR95!O32 formula==+(0.87+0.878)/2 cached=0.874
+CCR95!P32 formula==+(0.021+0.021)/2*1000000 cached=21000
+CCR95!Q32 formula==+(0.021/0.87+0.021/0.878)/2 cached=0.024027963239337053
+CCR95!T32 formula==+R32+S32 cached=0.253
+CCR95!U32 formula==+T32/$B$23 cached=0.13399264219863727
+CCR95!O33 formula==+(0.885+0.881)/2 cached=0.883
+CCR95!P33 formula==+(0.03+0.034)/2*1000000 cached=32000
+CCR95!Q33 formula==+(0.03/0.885+0.034/0.881)/2 cached=0.03624540679889956
+CCR95!T33 formula==+R33+S33 cached=0.257
+CCR95!U33 formula==+T33/$B$23 cached=0.13611110294486078
+CCR95!O34 formula==+(0.921+0.925)/2 cached=0.923
+CCR95!P34 formula==+(0.055+0.057)/2*1000000 cached=56000
