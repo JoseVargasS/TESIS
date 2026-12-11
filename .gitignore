@@ -5,3 +5,6 @@ Borrador_tesis_laboratorio_UNAC_v2.docx
 
 # Render temporal de LibreOffice Kit
 .dsh-office-*/
+
+# Caché de Python
+__pycache__/

@@ -1,0 +1,211 @@
+# Guía de estilo de la tesis (UNAC, español peruano)
+
+Documento normativo para el autor y para cualquier agente que redacte, reescriba
+o revise el borrador. Recoge las reglas aplicadas en la edición de estilo de
+diciembre de 2026 y las decisiones que **no deben revertirse** sin pedido
+explícito del autor.
+
+Complementa a `AGENTS.md` (flujo del DOCX) y a la skill
+`.agents/skills/tesis-escritura/SKILL.md`.
+
+---
+
+## 1. Regla de oro: se cambia la forma, no el fondo
+
+Se puede reescribir cualquier oración. **No se puede** alterar:
+
+- cifras, porcentajes, unidades, rangos y redondeos ya verificados;
+- citas, autores, años, títulos, DOIs y URLs;
+- términos técnicos (DSE, TSSE, SDFC, %Psalt, RO1, °GL, mS/cm, CE, TDS, TOC);
+- nombres propios, instituciones y marcas de equipo (VELP JLT4, Vigreux);
+- citas textuales entrecomilladas;
+- el contenido de los corchetes `[…]` (son pendientes del autor);
+- el significado exacto de cada afirmación, incluidas sus limitaciones reales.
+
+Si al reescribir una frase hay duda sobre si cambia el significado, no se toca.
+Estas reglas buscan prosa académica variada y honesta; no son una receta para
+evadir detectores.
+
+## 2. Cautelas: presupuesto y concentración
+
+Problema corregido: la misma advertencia repetida en resumen, metodología,
+resultados, discusión y conclusiones.
+
+Reglas:
+
+1. **Una limitación se dice una vez, en su lugar natural** (§6.6 Limitaciones o
+   el párrafo que la necesita). No se repite en cada sección.
+2. **Máximo una cautela por párrafo**; si hay dos, se agrupan o se elige la
+   relevante.
+3. Convertir el matiz en afirmación cuando el dato lo sostiene:
+   `puede no compartir la base` → `la base de cálculo no es la misma`.
+4. Prohibido el encadenado «no es… sino…», «no equivale a», «no reemplaza»,
+   «no basta» al cierre de párrafos consecutivos.
+5. Se conservan las cautelas que son **afirmaciones de método**, no de relleno:
+   «la interpretación es descriptiva», «no se extrapola a otra escala»,
+   «el n es desigual».
+
+Antes → después (casos reales):
+
+| Antes | Después |
+|---|---|
+| «…deben interpretarse con las diferencias de procedimiento y base de cálculo documentadas.» | «…arrastran diferencias de procedimiento y de base de cálculo.» |
+| «No se debe usar el promedio de la serie 85:15 de destilación simple como si fuera el resultado publicado 13.31%.» | «El promedio de la serie 85:15 de destilación simple (12.54%) no es ese resultado publicado y no debe presentarse como tal.» (una sola vez, en 5.2) |
+| «Al ser una sola corrida… no se combinan con las condiciones Ca(OH)₂ ni con la serie…» | «Una sola corrida, sin control pareado ni réplicas independientes documentadas, describe una observación.» |
+
+## 3. Discurso meta: prohibido
+
+El texto no habla de sí mismo ni anuncia lo que hará: lo hace.
+
+| No escribir | Escribir |
+|---|---|
+| «La tesis se delimita a los ensayos de laboratorio» | «El trabajo se limita a los ensayos de laboratorio» (o directamente el contenido) |
+| «En este marco, la tesis constituye el trabajo extendido…» | «Respecto de la publicación de 2024, esta tesis funciona como trabajo extendido: añade…» |
+| «El objetivo es analizar las condiciones…» | «Conviene no confundir mecanismos. La DSE emplea…» |
+| «Se reportarán tanto el n como el promedio publicado» | «Se informan el n y el promedio publicado» |
+| «Se conservarán trazabilidad y honestidad científica» | «La trazabilidad se sostiene haciendo explícitas las inconsistencias» |
+
+Excepciones legítimas: los enunciados formales del Anexo 05 («Objetivo
+general:», «Hipótesis general de trabajo:», «Problema general:») y la mención
+al trabajo extendido, que es una decisión de encuadre del proyecto
+(`AGENTS.md` §2.3).
+
+## 4. Enumeraciones
+
+- Las listas `(i)`, `(ii)`, `(iii)` en prosa **se deshacen**: pasan a oraciones
+  con verbos conjugados y estructuras distintas, no a tres incisos paralelos.
+  Ejemplo: el antiguo párrafo de delimitación pasó a «Primero se exploró la
+  temperatura… Vienen después la destilación fraccionada…».
+- Las listas que exige el formato UNAC (problemas específicos, objetivos,
+  métricas, limitaciones, conclusiones, recomendaciones, pendientes) **se
+  conservan numeradas**, pero se varía el arranque y la longitud de cada ítem:
+  nada de seis ítems con la misma plantilla («Documentar…», «Verificar…»).
+- Un ítem de una sola línea se deja como está: no se infla para «dar ritmo».
+
+## 5. Ritmo
+
+Objetivos medibles con `scripts/auditar_estilo.py` (cuerpo del documento):
+
+| Indicador | Umbral | Estado actual |
+|---|---|---|
+| Oración media | ≤ 21 palabras | 19,3 |
+| Oraciones ≥ 40 palabras | ≤ 4 % | 2,4 % |
+| Oraciones ≤ 12 palabras | ≥ 25 % | 26,7 % |
+| Oración más larga | ≤ 50 palabras | 47 |
+
+Técnicas:
+
+1. Partir la oración de 40–78 palabras en dos o tres.
+2. Intercalar frases cortas de 8 a 12 palabras entre las largas.
+3. Abrir un párrafo con el dato, no con la fórmula («A 20 °C se anotó pasaje de
+   cristales…»).
+4. Alternar párrafos de 2 y de 5 oraciones; no todos de cuatro.
+5. Cerrar con una frase breve y concreta, sin coletilla valorativa.
+
+## 6. Conectores y fórmulas: lista negra
+
+No usar (o usar una sola vez en todo el documento):
+
+`por tanto`, `por ello`, `en consecuencia`, `sin embargo`, `no obstante`,
+`asimismo`, `en este sentido`, `de manera especial`, `de una u otra manera`,
+`a buen término`, `cabe mencionar`, `es importante destacar`, `en conclusión`,
+`en resumen`, `en síntesis`, `en definitiva`, `no solo… sino también`,
+`de igual manera`, `por otro lado`, `en el mundo actual`, `desempeña un papel`,
+`resulta evidente`, `sin lugar a dudas`.
+
+Sustitutos: yuxtaponer las ideas; nombrar el dato; usar un adverbio específico
+(«a 55 °C», «en esa serie», «con ese n»); empezar por el sujeto real.
+
+## 7. Patrón «X no es Y, sino Z»
+
+Se corrigió su repetición. Alternativas:
+
+- afirmar directamente: «Los sistemas miscibles se distinguen de los solventes
+  direccionales no miscibles»;
+- separar en dos oraciones: «La DSE usa solventes inmiscibles. El etanol, en
+  cambio, es miscible»;
+- empezar por lo que la cosa es, no por lo que no es.
+
+## 8. Léxico
+
+- Adjetivo solo si mide: «98,80 % de calcio», no «alta remoción de calcio».
+- Sin tríadas decorativas («rápido, eficiente y sostenible») salvo que cada
+  término se defina o se mida.
+- Fuera el relleno: «de manera desigual», «de forma agregada», «en su
+  totalidad», «una serie de», «diversos», «Cabe destacar».
+- Verbos concretos: «se evaluó», «se anotó», «se filtró», no «se procedió a
+  realizar la evaluación de».
+
+## 9. Cifras y separadores
+
+- **Coma decimal** en español, en texto y tablas: `9,16 %`, `13,31 %`, `91,36°`.
+- **Miles con espacio** cuando el número lo amerita: `47 115,6 mg/L`,
+  `48 000 mg/L`.
+- **El abstract en inglés conserva el punto decimal** (`9.16%`): es lo correcto
+  en inglés. No «corregirlo».
+- No se tocan: DOIs y URLs (`10.1039/C1EE01027A`), código OCDE (`2.04.01`),
+  número de patente (`US 8,119,007 B2`), numeración de secciones (`2.2.5`) ni
+  pies de tabla (`Tabla 4.`). La herramienta ya los protege.
+- Los residuos de coma flotante de las tablas (`44000.00000000001`) se redondean
+  al decimal que use la columna y se agrupa el millar; el valor no cambia. Ese
+  ajuste se hace con pares explícitos en `PAIRS` y se documenta.
+- Herramienta: `python scripts/normalizar_decimales.py --dry-run|--aplicar`.
+
+## 10. Voz y bloques de autor
+
+- Impersonal o tercera persona: «se evaluó», «los registros consignan».
+- **Dedicatoria y agradecimiento no se reescriben**: son voz del autor y están
+  aprobados (`AGENTS.md` §2.8). Solo se corrigen fórmulas vacías si el autor lo
+  pide.
+- El agradecimiento no se amplía con contexto de mina ni de laboratorio.
+
+## 11. Flujo de trabajo
+
+1. Editar el DOCX existente, nunca regenerarlo:
+   `python scripts/editar_docx.py --dry-run` y luego `--aplicar` (respaldo
+   automático en `extracciones/`).
+2. Las reescrituras de párrafo completo van en `REWRITES` de
+   `scripts/reescritura_estilo.py`, como `(ancla, texto_nuevo)`. El ancla debe
+   identificar un solo párrafo o el script aborta sin guardar.
+3. Cada entrada se audita: `auditar_numeros` verifica que toda cifra del original
+   siga presente.
+4. Verificar estilo: `python scripts/auditar_estilo.py`.
+5. Si se tocó maquetación o preliminares:
+   `python scripts/verificar_paginas.py --pages '1,2'` y revisar las imágenes.
+6. El editor es idempotente: volver a correrlo no duplica ni rompe nada.
+
+## 12. Checklist antes de entregar
+
+- [ ] `auditar_estilo.py` sin alertas.
+- [ ] Ninguna cautela nueva repetida entre secciones.
+- [ ] Sin «La tesis se delimita», «El objetivo es», «Se reportarán».
+- [ ] Sin listas `(i)/(ii)/(iii)` en prosa.
+- [ ] Cifras con coma decimal; DOIs, URLs y `2.04.01` intactos.
+- [ ] Citas y referencias sin cambios.
+- [ ] Carátula completa en la página 1 y página de respeto en la 2.
+- [ ] Ninguna mención al Excel ni al piloto.
+
+## 13. Registro de la pasada (diciembre de 2026)
+
+- Reescritura de estilo: 100 párrafos (de 249 totales); tablas y referencias
+  intactas.
+- Decimales: 127 bloques normalizados a coma; 9 celdas de TDS de la tabla de
+  Ca(OH)₂ con redondeo a un decimal.
+- Métricas (mismo auditor, cuerpo del documento):
+
+| Indicador | Antes | Después |
+|---|---|---|
+| Palabras | 5 748 | 5 622 |
+| Oraciones | 260 | 292 |
+| Oración media | 22,1 | 19,3 |
+| Máximo | 78 | 47 |
+| ≤ 12 palabras | 20,4 % | 26,7 % |
+| ≥ 40 palabras | 6,9 % | 2,4 % |
+| Cautelas | 49 | 17 |
+| Discurso meta | 10 | 0 |
+| Conectores | 4 | 0 |
+| Listas (i)/(ii) | 3 | 0 |
+
+**No revertir** sin pedido del autor: la coma decimal, la desaparición del
+discurso meta, la consolidación de limitaciones en §6.6 y la separación entre
+la serie 85:15 de destilación simple y el resumen de ciclos.

@@ -16,6 +16,7 @@ de verdad**: el autor lo edita en Word y cualquier cambio se aplica con
 (regenerarlo borra las ediciones del autor).
 
 - **Entregable:** `Borrador_tesis_laboratorio_UNAC.docx` (raíz).
+- **Guía de estilo (obligatoria al redactar):** `GUIA_ESTILO.md`.
 - **Editor (usar este):** `scripts/editar_docx.py` (edición quirúrgica + respaldo).
 - **Generador inicial (NO usar):** `scripts/rewrite_lab_thesis.py` — bloqueado por
   guarda; solo corre con `--reconstruir` y advierte que pierde las ediciones.
@@ -67,6 +68,12 @@ de verdad**: el autor lo edita en Word y cualquier cambio se aplica con
    herramienta interna para ordenar y registrar datos: el documento NO cita su
    nombre, hojas, pestañas ni celdas. Se habla de "registros experimentales",
    "series" y "ensayos". No reintroducir esas referencias.
+10. **Estilo ya corregido (dic. 2026): no revertir.** El documento pasó por una
+    edición de forma (100 párrafos) y una normalización de decimales (coma en
+    español, tablas incluidas). Ver `GUIA_ESTILO.md` y §12. No devolver el
+    discurso meta ("La tesis se delimita", "El objetivo es", "Se reportarán"),
+    las listas "(i)/(ii)/(iii)" en prosa, las cautelas repetidas ni el punto
+    decimal. El abstract en inglés conserva el punto: es correcto ahí.
 
 ## 3. Mapa del repo
 
@@ -78,6 +85,7 @@ TESIS/
 ├── .agents/skills/tesis-escritura/    ← skill propia de redacción/parafraseo (sin scripts)
 ├── skills-lock.json                   ← versión fijada de la skill (commit + hash)
 ├── Borrador_tesis_laboratorio_UNAC.docx  ← entregable (FUENTE DE VERDAD: editable)
+├── GUIA_ESTILO.md                     ← reglas de redacción vigentes (§12) y registro de cambios
 ├── assets/escudo_unac.jpeg            ← escudo UNAC de la carátula (extraído del DOCX modelo del tomate)
 ├── fuentes/
 │   ├── paper/                         ← paper del equipo (2024, DWT 317:100208)
@@ -102,6 +110,9 @@ TESIS/
 │   └── data_review.txt                ← extracto antiguo INCLUYE piloto (fuera de alcance)
 └── scripts/
     ├── editar_docx.py                 ← EDITOR del DOCX (flujo actual: --dry-run / --aplicar)
+    ├── reescritura_estilo.py          ← entradas de edición de estilo (ancla → texto nuevo)
+    ├── normalizar_decimales.py        ← unifica el separador decimal a coma (español)
+    ├── auditar_estilo.py              ← mide ritmo, cautelas, meta y conectores (solo lectura)
     ├── verificar_paginas.py           ← render de control (paginación de carátula/preliminares)
     ├── renumerar_listas.py            ← reinicia la numeración de cada lista en 1 (ISO/estilo)
     ├── fix_fonts.py                   ← fija Arial explícito donde había fuentes de tema (Calibri)
@@ -128,6 +139,18 @@ cambios se definen como pares (texto viejo → texto nuevo) en `PAIRS` de
   tocar nada y guarda en el mismo archivo (preserva estilos, escudo y tablas).
   Los respaldos están en `.gitignore` (se conserva solo el último); el versionado
   real es el commit del DOCX.
+- **Reescritura de párrafos completos (estilo):** las entradas van en
+  `REWRITES` de `scripts/reescritura_estilo.py` como `(ancla, texto_nuevo)`;
+  `editar_docx.py` las aplica antes de `PAIRS`. El ancla debe identificar **un
+  solo** párrafo: si coincide con ninguno o con varios, el script aborta sin
+  guardar. Cada entrada se audita con `auditar_numeros` (toda cifra del original
+  debe seguir en el texto nuevo) y `set_text_keep_font_label` conserva negritas
+  de etiqueta tipo "Término: resto". No editar tablas ni referencias desde ahí.
+- **Separador decimal:** el documento usa coma en español, tablas incluidas; el
+  abstract en inglés conserva el punto (es lo correcto en inglés). Para
+  reaplicarlo: `python scripts/normalizar_decimales.py --dry-run|--aplicar`. No
+  toca DOIs ni URL, numeración de secciones ("2.2.5"), "Tabla 4." ni el código
+  OCDE "2.04.01".
 - Si Word tiene el archivo abierto, el guardado falla con `PermissionError`: el
   script guarda `_v2` como respaldo; pedir al autor que cierre Word y reintentar.
 - `scripts/rewrite_lab_thesis.py` está **bloqueado por guarda**: solo corre con
@@ -314,3 +337,38 @@ Resultados), `peruvian-spanish` (tono), `verification-before-completion`.
 3. No usar skills para evadir detección de IA ni antiplagio: el objetivo es
    originalidad real, cita correcta y parafraseo legítimo.
 4. Tras editar maquetación: `verificar_paginas.py` + revisión visual.
+
+## 12. Estilo de redacción (reglas vigentes)
+
+`GUIA_ESTILO.md` es el documento normativo completo; aquí queda lo que no se
+puede olvidar al escribir o editar texto.
+
+**Se conserva siempre:** cifras, unidades, citas, DOIs y URL, términos técnicos,
+nombres propios, citas textuales, el contenido de los `[corchetes]` y el
+significado exacto de cada afirmación.
+
+**Prohibido reintroducir** (todo esto se eliminó en la pasada de diciembre de
+2026 y está verificado con `scripts/auditar_estilo.py`):
+
+| Patrón | Estado |
+|---|---|
+| «La tesis se delimita…», «En este marco…», «El objetivo es analizar…», «Se reportarán…» | 0 |
+| Listas «(i), (ii), (iii)» en prosa | 0 |
+| «por tanto», «por ello», «sin embargo», «de manera especial», «de una u otra manera», «a buen término» | 0 |
+| Cautelas repetidas entre secciones (cada limitación se dice una vez; §6.6 las agrupa) | 17 marcas |
+| Encadenado «X no es Y, sino Z» al cierre de párrafos seguidos | 0 |
+| Punto decimal en español, texto y tablas | 0 (el abstract en inglés lo conserva) |
+
+**Ritmo** (cuerpo del documento, umbrales de `auditar_estilo.py`): oración media
+≤ 21 palabras; oraciones ≥ 40 palabras ≤ 4 %; oraciones ≤ 12 palabras ≥ 25 %;
+ninguna oración de más de 50 palabras. Estado actual: 19,3 / 2,4 % / 26,7 % / 47.
+
+**Listas:** las que exige el Anexo 05 (problemas, objetivos, conclusiones,
+recomendaciones, pendientes) mantienen numeración, pero cada ítem se redacta con
+sintaxis propia y longitud distinta; nada de seis ítems con la misma plantilla.
+
+**Bloques de autor:** dedicatoria y agradecimiento no se reescriben (§2.8).
+
+**Antes de cerrar cualquier edición de texto:** `python scripts/auditar_estilo.py`
+sin alertas; si se tocó maquetación o preliminares,
+`verificar_paginas.py --pages '1,2'`.
