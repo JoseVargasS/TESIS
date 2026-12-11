@@ -113,6 +113,10 @@ TESIS/
     ├── reescritura_estilo.py          ← entradas de edición de estilo (ancla → texto nuevo)
     ├── normalizar_decimales.py        ← unifica el separador decimal a coma (español)
     ├── auditar_estilo.py              ← mide ritmo, cautelas, meta y conectores (solo lectura)
+    ├── medir_ritmo.py                 ← diagnóstico de ritmo y uniformidad de una sección (solo lectura)
+    ├── verificar_reescritura.py       ← integridad de cifras, citas y términos entre dos versiones
+    ├── probar_estilo.py               ← autoprueba de medir_ritmo y verificar_reescritura
+    ├── estilo_listas.py               ← listas y umbrales compartidos por los auditores
     ├── verificar_paginas.py           ← render de control (paginación de carátula/preliminares)
     ├── renumerar_listas.py            ← reinicia la numeración de cada lista en 1 (ISO/estilo)
     ├── fix_fonts.py                   ← fija Arial explícito donde había fuentes de tema (Calibri)
