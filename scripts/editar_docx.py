@@ -11,6 +11,7 @@ Nunca regenerar con rewrite_lab_thesis.py (borra las ediciones del autor).
 import sys, shutil, datetime
 from pathlib import Path
 from docx import Document
+from docx.text.paragraph import Paragraph
 
 DOCX = Path('Borrador_tesis_laboratorio_UNAC.docx')
 BACKUP_DIR = Path('extracciones')
@@ -226,6 +227,18 @@ PAIRS = [
     ("CuadroL.Cal", "resumen con Ca(OH)₂"),
     ("EnsayoNaOH", "ensayo con NaOH"),
     ("PROM", "promedio registrado"),
+    # Tabla de Ca(OH)₂: el TDS venía con residuos de coma flotante (p. ej.
+    # 44000.00000000001). Se redondea a un decimal y se agrupa el millar con
+    # espacio, como en la tabla del artículo. No se altera ningún valor.
+    ("44000,00000000001", "44 000,0"),
+    ("46833,33333333333", "46 833,3"),
+    ("41333,333333333336", "41 333,3"),
+    ("40666,66666666667", "40 666,7"),
+    ("41533,33333333333", "41 533,3"),
+    ("45333,333333333336", "45 333,3"),
+    ("39333,33333333333", "39 333,3"),
+    ("48500,0", "48 500,0"),
+    ("44000,0", "44 000,0"),
 ]
 
 KEYWORDS = ['excel', 'xlsm', 'libro experimental', 'hoja', 'pestaña', 'cuadroscc', 'cuadrol.cal',
@@ -286,6 +299,75 @@ def transform(text):
         if old in out:
             out = out.replace(old, new)
     return out
+
+
+def set_text_keep_font_label(par, new_text):
+    """Reemplaza el texto conservando el formato del párrafo.
+
+    Si el párrafo tenía una etiqueta inicial en negrita (p. ej. "Término: resto"),
+    se reconstruyen dos runs para no perder ese énfasis.
+    """
+    runs = list(par.runs)
+    if not runs:
+        par.add_run(new_text)
+        return
+    r0 = runs[0]
+    bold_first = bool(r0.bold) and any(not r.bold for r in runs[1:])
+    name, size = r0.font.name, r0.font.size
+    for r in runs:
+        r._element.getparent().remove(r._element)
+
+    def add(t, bold):
+        if not t:
+            return
+        run = par.add_run(t)
+        run.bold = bold
+        if name:
+            run.font.name = name
+        if size:
+            run.font.size = size
+
+    if bold_first:
+        i = new_text.find(': ')
+        if i == -1:
+            add(new_text, True)
+        else:
+            add(new_text[:i + 1], True)
+            add(new_text[i + 1:], False)
+    else:
+        add(new_text, r0.bold if r0.bold else None)
+
+
+def aplicar_reescritura(doc, aplicar):
+    """Aplica la reescritura de estilo (solo forma) sobre párrafos concretos.
+
+    La coincidencia se hace por ancla de texto: el ancla debe identificar un
+    único párrafo. Así el proceso sobrevive a inserciones o borrados previos.
+    """
+    from reescritura_estilo import REWRITES, auditar_numeros, unificar_decimales
+    cambios, fallos, avisos, reescritos = [], [], [], set()
+    for ancla, nuevo in REWRITES:
+        nuevo = unificar_decimales(nuevo)
+        ancla = unificar_decimales(ancla)
+        coinciden = [i for i, p in enumerate(doc.paragraphs) if p.text.startswith(ancla)]
+        if len(coinciden) != 1:
+            # Idempotencia: si el texto nuevo ya está en el documento (corrida
+            # anterior), no es un fallo de ancla.
+            ya_aplicado = any(p.text.startswith(nuevo[:45]) for p in doc.paragraphs)
+            if not ya_aplicado:
+                fallos.append((ancla, f'{len(coinciden)} párrafos coinciden'))
+            continue
+        idx = coinciden[0]
+        p = doc.paragraphs[idx]
+        faltan = auditar_numeros(p.text, nuevo)
+        if faltan:
+            avisos.append((idx, faltan))
+        if p.text != nuevo:
+            cambios.append((idx, p.text, nuevo))
+            reescritos.add(idx)
+            if aplicar:
+                set_text_keep_font_label(p, nuevo)
+    return cambios, fallos, avisos, reescritos
 
 
 def set_text_keep_font(par, new_text):
@@ -374,8 +456,18 @@ def main():
     doc = Document(str(DOCX))
     changes = []
 
+    # 0) Reescritura de estilo (edición manual, solo forma)
+    estilo, fallos, avisos, reescritos = aplicar_reescritura(doc, aplicar)
+    if fallos:
+        print('ABORTADO: las anclas de reescritura no identifican un único párrafo.')
+        for ancla, txt in fallos:
+            print(f'  [{txt}] {ancla[:70]}')
+        sys.exit(1)
+
     # 1) Reemplazos de texto
     for i, p in enumerate(doc.paragraphs):
+        if i in reescritos:
+            continue
         new = transform(p.text)
         if new != p.text:
             changes.append((f'P{i}', p.text, new))
@@ -392,14 +484,23 @@ def main():
                     p._element.getparent().remove(p._element)
                 break
 
-    # 2) Inserciones después de ancla (una sola vez por ancla)
+    # 2) Inserciones después de ancla (una sola vez por ancla y sin duplicar)
     inserts = []
     for anchor, texts in INSERT_AFTER:
         for p in doc.paragraphs:
             if p.text.strip().upper().startswith(anchor.upper()):
-                inserts.append((anchor, p, texts))
-                if aplicar:
-                    insert_after(p, texts)
+                ya_esta = False
+                nxt = p._p.getnext()
+                while nxt is not None:
+                    nxt_par = Paragraph(nxt, p._parent)
+                    if nxt_par.text.strip():
+                        ya_esta = nxt_par.text.strip().upper().startswith(texts[0].upper())
+                        break
+                    nxt = nxt.getnext()
+                if not ya_esta:
+                    inserts.append((anchor, p, texts))
+                    if aplicar:
+                        insert_after(p, texts)
                 break
 
     # 3) Reglas por fila de tabla
@@ -434,7 +535,16 @@ def main():
     # 4) Referencias en ISO 690 autor-fecha (alfabéticas y sin numerar)
     ref_changes = reformat_references(doc, aplicar)
 
-    print(f'CAMBIOS PROPUESTOS: {len(changes)}')
+    print(f'REESCRITURA DE ESTILO: {len(estilo)} párrafos')
+    for idx, old, new in estilo[:5]:
+        print(f'  [P{idx}] ANTES: {old[:110]}')
+        print(f'        AHORA: {new[:110]}')
+    if avisos:
+        print(f'\nAVISO: cifras del original que no aparecen en el texto nuevo: {len(avisos)}')
+        for idx, faltan in avisos:
+            print(f'  [P{idx}] {faltan}')
+
+    print(f'\nCAMBIOS PROPUESTOS: {len(changes)}')
     for ref, old, new in changes[:200]:
         print(f'\n[{ref}]')
         print(f'  ANTES: {old[:200]}')
