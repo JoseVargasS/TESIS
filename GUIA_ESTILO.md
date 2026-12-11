@@ -1,4 +1,4 @@
-# Guía de estilo de la tesis (UNAC, español peruano)
+# Guía de estilo del borrador (español latino)
 
 Documento normativo para el autor y para cualquier agente que redacte, reescriba
 o revise el borrador. Recoge las reglas aplicadas en la edición de estilo de
@@ -23,8 +23,8 @@ Se puede reescribir cualquier oración. **No se puede** alterar:
 - el significado exacto de cada afirmación, incluidas sus limitaciones reales.
 
 Si al reescribir una frase hay duda sobre si cambia el significado, no se toca.
-Estas reglas buscan prosa académica variada y honesta; no son una receta para
-evadir detectores.
+Estas reglas buscan prosa académica variada y honesta; no autorizan a cambiar el
+sentido de una afirmación para ganar fluidez.
 
 ## 2. Cautelas: presupuesto y concentración
 
@@ -76,10 +76,11 @@ al trabajo extendido, que es una decisión de encuadre del proyecto
   con verbos conjugados y estructuras distintas, no a tres incisos paralelos.
   Ejemplo: el antiguo párrafo de delimitación pasó a «Primero se exploró la
   temperatura… Vienen después la destilación fraccionada…».
-- Las listas que exige el formato UNAC (problemas específicos, objetivos,
-  métricas, limitaciones, conclusiones, recomendaciones, pendientes) **se
-  conservan numeradas**, pero se varía el arranque y la longitud de cada ítem:
-  nada de seis ítems con la misma plantilla («Documentar…», «Verificar…»).
+- Las listas que exige el formato institucional, Anexo 05 (problemas
+  específicos, objetivos, métricas, limitaciones, conclusiones, recomendaciones,
+  pendientes), **se conservan numeradas**, pero se varía el arranque y la
+  longitud de cada ítem: nada de seis ítems con la misma plantilla
+  («Documentar…», «Verificar…»).
 - Un ítem de una sola línea se deja como está: no se infla para «dar ritmo».
 
 ## 5. Ritmo
@@ -101,6 +102,24 @@ Técnicas:
    cristales…»).
 4. Alternar párrafos de 2 y de 5 oraciones; no todos de cuatro.
 5. Cerrar con una frase breve y concreta, sin coletilla valorativa.
+
+### 5.1 Uniformidad de sección
+
+Para una sección suelta, `scripts/medir_ritmo.py --texto seccion.txt` mide la
+variación dentro del fragmento. Se marca el texto cuando aparezca cualquiera de
+estas señales:
+
+| Señal | Umbral |
+|---|---|
+| Rango de longitud (máx − mín) | ≥ 18 palabras |
+| Desviación estándar | ≥ 5 palabras |
+| Oraciones en banda media (10–22 palabras) | < 55 % |
+| Frases de 6 palabras o menos en 150 | al menos una |
+| Arranques distintos | ≥ 60 % |
+| Tramos de tres oraciones casi iguales | diferencia > 4 palabras |
+
+Máximo dos pasadas de edición: si la segunda deja el texto entrecortado, se
+conserva la versión anterior. La legibilidad manda sobre la métrica.
 
 ## 6. Conectores y fórmulas: lista negra
 
@@ -169,17 +188,24 @@ Se corrigió su repetición. Alternativas:
    identificar un solo párrafo o el script aborta sin guardar.
 3. Cada entrada se audita: `auditar_numeros` verifica que toda cifra del original
    siga presente.
-4. Verificar estilo: `python scripts/auditar_estilo.py`.
-5. Si se tocó maquetación o preliminares:
+4. Comparación de versiones:
+   `python scripts/verificar_reescritura.py --original orig.txt --reescrito nuevo.txt --terminos "%Psalt,°GL,TDS"`
+   confirma que no se perdieron cifras, citas, DOI, URL, términos ni pendientes
+   entre corchetes.
+5. Verificar estilo: `python scripts/auditar_estilo.py` (documento) o
+   `python scripts/medir_ritmo.py --texto seccion.txt` (sección).
+6. Si se tocó maquetación o preliminares:
    `python scripts/verificar_paginas.py --pages '1,2'` y revisar las imágenes.
-6. El editor es idempotente: volver a correrlo no duplica ni rompe nada.
+7. El editor es idempotente: volver a correrlo no duplica ni rompe nada.
 
 ## 12. Checklist antes de entregar
 
 - [ ] `auditar_estilo.py` sin alertas.
+- [ ] `verificar_reescritura.py` sin hallazgos (cifras, citas, DOI, términos).
 - [ ] Ninguna cautela nueva repetida entre secciones.
 - [ ] Sin «La tesis se delimita», «El objetivo es», «Se reportarán».
 - [ ] Sin listas `(i)/(ii)/(iii)` en prosa.
+- [ ] Sin tríadas decorativas ni oraciones espejo.
 - [ ] Cifras con coma decimal; DOIs, URLs y `2.04.01` intactos.
 - [ ] Citas y referencias sin cambios.
 - [ ] Carátula completa en la página 1 y página de respeto en la 2.
@@ -209,3 +235,11 @@ Se corrigió su repetición. Alternativas:
 **No revertir** sin pedido del autor: la coma decimal, la desaparición del
 discurso meta, la consolidación de limitaciones en §6.6 y la separación entre
 la serie 85:15 de destilación simple y el resumen de ciclos.
+
+## 14. Registro de herramientas (diciembre de 2026)
+
+- Guía de estilo en «español latino» y sin referencias cerradas a la institución.
+- Herramientas nuevas: `medir_ritmo.py` (§5.1), `verificar_reescritura.py`,
+  `probar_estilo.py` y `estilo_listas.py`; `auditar_estilo.py` usa las listas
+  compartidas y conserva sus umbrales.
+- El texto del documento no cambió: la pasada fue de reglas y herramientas.
