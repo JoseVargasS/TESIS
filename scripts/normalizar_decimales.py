@@ -1,12 +1,13 @@
 # -*- coding: utf-8 -*-
-"""Normaliza el separador decimal en el DOCX: punto -> coma (convención en español).
+"""Normaliza el formato numérico del DOCX: punto -> coma y espacio antes de «%».
 
 Uso:
     python scripts/normalizar_decimales.py --dry-run
     python scripts/normalizar_decimales.py --aplicar
 
 Reglas:
-- Solo cambia el separador decimal. No agrupa miles ni redondea.
+- Solo cambia el separador decimal y el espaciado del porcentaje («13,31 %»).
+  No agrupa miles ni redondea.
 - No toca numeración de secciones ni de tablas ("1.1", "2.2.5", "Tabla 4.").
 - No toca DOIs ni URL (10.1039/..., https://...) ni el código OCDE 2.04.01.
 - No toca el abstract (texto en inglés, donde el punto decimal es lo correcto).
@@ -24,13 +25,14 @@ BACKUP_DIR = Path('extracciones')
 
 PROTEGIDO = re.compile(r'(https?://\S+|2\.04\.01)')
 DECIMAL = re.compile(r'(?<=\d)\.(?=\d)')
+PORCENTAJE = re.compile(r'(?<=\d)%')
 ABSTRACTO = 'This study assessed salt precipitation'
 
 
 def convertir(texto):
     partes = PROTEGIDO.split(texto)
     for i in range(0, len(partes), 2):  # posiciones pares: texto no protegido
-        partes[i] = DECIMAL.sub(',', partes[i])
+        partes[i] = PORCENTAJE.sub(' %', DECIMAL.sub(',', partes[i]))
     return ''.join(partes)
 
 
