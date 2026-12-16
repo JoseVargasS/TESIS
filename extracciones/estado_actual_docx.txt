@@ -1,0 +1,249 @@
+[0] UNIVERSIDAD NACIONAL DEL CALLAO
+[1] FACULTAD DE INGENIERÍA QUÍMICA
+[2] ESCUELA PROFESIONAL DE INGENIERÍA QUÍMICA
+[3] 
+[4] 
+[5] 
+[6] DESALINIZACIÓN DE CONCENTRADO DE ÓSMOSIS INVERSA MEDIANTE ETANOL A ESCALA DE LABORATORIO: EFECTO DE LA TEMPERATURA, LA RELACIÓN DE SOLVENTE, LA RECUPERACIÓN Y LOS PRETRATAMIENTOS
+[7] 
+[8] 
+[9] TESIS PARA OPTAR EL TÍTULO PROFESIONAL DE INGENIERO QUÍMICO
+[10] 
+[11] AUTORES: 
+[12] VARGAS SAAVEDRA, JOSÉ ANTONIO
+[13] TRUJILLO MONTES, MIRIAN MARGARITA
+[14] ASESOR: [NOMBRES Y APELLIDOS DEL ASESOR]
+[15] LÍNEA DE INVESTIGACIÓN: [confirmar con la Facultad según RCU N.° 142-2026-CU]
+[16] 
+[17] CALLAO, PERÚ
+[18] 2027
+[19] PÁGINA DE RESPETO
+[20] 
+[21] INFORMACIÓN BÁSICA
+[22] Tabla 1. Campo — Información
+[23] Fuente: elaboración propia.
+[24] HOJA DE REFERENCIA DEL JURADO Y APROBACIÓN
+[25] [Incorporar acta de sustentación y datos del jurado en la versión final.]
+[26] DEDICATORIA
+[27] A nuestros padres, por su amor, su esfuerzo y su apoyo incondicional en cada etapa de nuestras vidas; a nuestros hermanos, por estar siempre presentes y alentarnos a seguir adelante. A Dios, por darnos salud y la fortaleza para llegar hasta aquí. Este logro también es de ustedes.
+[28] AGRADECIMIENTO
+[29] Agradezco a Edgar Vásquez la confianza que puso en este trabajo, la gestión de los materiales y reactivos necesarios y su empeño para que las pruebas experimentales se realizaran en su totalidad. Ese respaldo fue decisivo para llevar la investigación hasta el cierre. Extiendo el agradecimiento a todas las personas que, desde su propio lugar, contribuyeron a completar este trabajo.
+[30] ÍNDICE
+[31] Contenido: Información básica; Hoja de jurado; Dedicatoria; Agradecimientos; Índices; Resumen; Abstract; Introducción; I. Planteamiento del problema; II. Marco teórico; III. Hipótesis y variables; IV. Metodología; Resultados; V. Discusión de resultados; VI. Conclusiones; VII. Recomendaciones; VIII. Referencias bibliográficas; Anexos. [Actualizar la tabla de contenido automática en Word al cerrar la versión final.]
+[32] [Completar el índice de tablas al actualizar los campos de Word.] Abarca información básica, variables, grupos experimentales de laboratorio, comparación térmica, comparación de relaciones de solvente, ciclos de etanol, calidad del agua producto y subestudios alcalinos de laboratorio.
+[33] [Actualizar el índice de figuras con los campos de Word tras incorporar los esquemas y fotografías de laboratorio verificados.] Cada figura llevará número, pie y fuente. No se incluyen figuras de terceros sin atribución y autorización.
+[34] Abreviaturas: CE, conductividad eléctrica; DSE, extracción direccional con solvente; °GL, grados Gay-Lussac; RO, ósmosis inversa; SDFC, cristalización fraccionada impulsada por solvente; SED, desalación por extracción con solventes; TDS, sólidos disueltos totales; TOC, carbono orgánico total.
+[35] RESUMEN
+[36] Se evaluó, a escala de laboratorio, la precipitación de sales y la calidad del agua obtenida al tratar concentrado de ósmosis inversa (RO1) con etanol y separar después por destilación. El análisis cubrió los ensayos exploratorios de relación 70:30 a 20, 40 y 55 °C y las comparaciones de proporción 70:30, 85:15 y 95:5. Cubrió también los ciclos de destilación fraccionada con reuso del etanol. Como subestudios separados, incluyó los pretratamientos de laboratorio con NaOH y Ca(OH)₂. En los ensayos 70:30 la sal precipitada fue 9,16 % a 20 °C, 7,81 % a 40 °C y 7,02 % a 55 °C. Las comparaciones de proporción, registradas a unos 50 °C, dan 12,54 % en 85:15 y 13,47 % en 95:5; la serie 70:30, en cambio, se documentó a 20, 40 y 55 °C. Todos esos valores corresponden al indicador interno %Psalt. Arrastran diferencias de procedimiento y de base de cálculo. En la serie de recuperación, el resumen de ciclos reporta 13,31 % de sal precipitada en el ciclo 1 y 12,44 % en el ciclo 3. El ensayo exploratorio con NaOH —una sola corrida— registra 15,31 % de %Psalt y 200 mg/L de boro; no se suma a las otras series. El análisis articula la publicación previa de 2024 con los registros experimentales e identifica los datos faltantes. Las conclusiones son descriptivas: la validación de balances, métodos, informes analíticos y comparabilidad entre grupos sigue pendiente.
+[37] Palabras clave: concentrado de ósmosis inversa; etanol; cristalización inducida por solvente; precipitación de sales; laboratorio.
+[38] ABSTRACT
+[39] This study assessed salt precipitation and product-water quality at laboratory scale when reverse osmosis concentrate (RO1) is treated with ethanol and then separated by distillation. The analysis covered the exploratory 70:30 tests at 20, 40 and 55 °C, the ratio comparisons at 70:30, 85:15 and 95:5, the fractional-distillation cycles with ethanol reuse and, as separate substudies, the laboratory pretreatments with NaOH and Ca(OH)₂. In the 70:30 tests salt precipitation was 9.16% at 20 °C, 7.81% at 40 °C and 7.02% at 55 °C. The ratio comparisons, recorded at about 50 °C, give 12.54% for 85:15 and 13.47% for 95:5; the 70:30 series, by contrast, was documented at 20, 40 and 55 °C. All these values come from the project’s internal %Psalt indicator and carry procedural and calculation-base differences. In the solvent-recovery series the cycle summary reports about 13.31% in cycle 1 and 12.44% in cycle 3. The single exploratory NaOH run records 15.31% %Psalt, pH 11.85, product conductivity 25.6 mS/cm and boron 200 mg/L; it is not pooled with the main series. The discussion separates solvent effects from alkaline pretreatment and weighs precipitation, filtration, solvent recovery and product quality against one another. Results from the 2024 publication by Vásquez Salazar et al., in which one of the thesis authors took part, are presented together with the experimental records. Findings are descriptive: mass balances, methods and analytical reports still require validation.
+[40] Keywords: reverse osmosis concentrate; ethanol; solvent-induced crystallization; salt precipitation; laboratory.
+[41] INTRODUCCIÓN
+[42] Los concentrados de ósmosis inversa (RO) reúnen una carga alta de sólidos disueltos y una mezcla de iones con solubilidades y potencial de incrustación muy distintos. Las membranas y los procesos térmicos convencionales encuentran ahí su límite: salinidad elevada, presiones altas, incrustaciones y consumo energético. De ahí el interés por rutas complementarias de separación que precipiten sales, recuperen solvente o acondicionen la corriente para las etapas posteriores (Shah et al., 2022; Foo et al., 2022).
+[43] El etanol actúa como solvente miscible: altera la solubilidad de las sales en la mezcla acuosa y provoca precipitación. Vásquez Salazar et al. (2024) publicaron las pruebas de laboratorio con concentrado de agua de mina de ese mismo programa experimental, en el que participó uno de los tesistas. Cubrieron la variación de temperatura a relación 70:30, las pruebas de proporción etanol/concentrado, la destilación fraccionada y los ciclos de reuso. Los registros experimentales asociados y los datos complementarios de laboratorio permiten reconstruir los grupos y sus promedios con detalle.
+[44] El trabajo se limita a los ensayos de laboratorio. Primero se exploró la temperatura con mezcla 70:30 y luego se compararon varias relaciones de mezcla. Vienen después la destilación fraccionada con recuperación y reuso del etanol y los registros exploratorios de alcalinización previa con NaOH y Ca(OH)₂, que se presentan aparte porque cambian la alimentación, la química y el número de corridas. Respecto de la publicación de 2024, esta tesis funciona como trabajo extendido: añade procedimientos detallados, corridas adicionales, ciclos de reuso documentados y los subestudios alcalinos que el artículo no incluye.
+[45] Conviene no confundir mecanismos. La extracción direccional (DSE) emplea solventes inmiscibles cuya capacidad de disolver agua depende de la temperatura; la cristalización fraccionada inducida por etanol responde a otra lógica, la de un solvente miscible que reduce la solubilidad de las sales. Los artículos sobre DSE, solventes direccionales y extracción por cambio térmico entran aquí como contexto tecnológico de contraste. Ninguno describe el mecanismo del ensayo con etanol.
+[46] I. PLANTEAMIENTO DEL PROBLEMA
+[47] 1.1 Descripción de la realidad problemática
+[48] Los concentrados de RO pueden contener sales y especies disueltas en concentraciones que dificultan el tratamiento posterior. En sistemas multicomponentes, la conductividad o la masa precipitada no bastan para describir el desempeño: los iones se reparten de forma desigual entre sólido, refinado, extracto y agua producto. El ensayo con etanol exige, además, seguir la secuencia completa: contacto, precipitación, sedimentación, filtración, secado de sólidos y destilación del etanol.
+[49] El estudio previo de Vásquez Salazar et al. (2024), en el que participó uno de los tesistas, describe ensayos preliminares a relación 70:30 y 20, 40 y 55 °C; después se eligieron condiciones de filtrabilidad y proporciones distintas. El proyecto añade repeticiones a 85:15 con etanol recuperado en ciclos sucesivos, pruebas exploratorias 95:5 y otros ensayos de composición y pretratamiento. Hay promedios para varias series, pero los filtros, las temperaturas, el tipo de destilación, la concentración de etanol y las muestras no coinciden. Los registros no admiten un promedio común ni una lectura de factorial uniforme.
+[50] Queda por establecer qué tendencias muestran la temperatura, la relación de solvente, los ciclos de recuperación y los pretratamientos alcalinos sobre la precipitación, la operabilidad de la separación y la calidad del agua. También hasta dónde llegan esas tendencias: qué conclusiones resisten los datos de laboratorio y sus límites de trazabilidad sin extrapolar a otra escala ni atribuir causalidad. La matriz principal la forman los ensayos de extracción sin alcalinización. Los registros de Ca(OH)₂ y NaOH cambian la química de la alimentación y se analizan como subestudios exploratorios independientes.
+[51] 1.2 Formulación del problema
+[52] Problema general: ¿Qué comportamiento presentan, a escala de laboratorio, la precipitación de sales, la separación sólido-líquido y las características del agua producto al variar la temperatura de extracción, la relación etanol/concentrado, el ciclo de recuperación del etanol y los pretratamientos alcalinos en el tratamiento de concentrado RO1?
+[53] Problemas específicos:
+[54] ¿Cómo varían el porcentaje de sal precipitada y la filtrabilidad observada en los ensayos 70:30 al cambiar la temperatura?
+[55] ¿Qué diferencias se registran entre las relaciones etanol/concentrado ensayadas en las condiciones seleccionadas?
+[56] ¿Cómo varían los indicadores de precipitación y recuperación del solvente durante ciclos sucesivos de destilación fraccionada y reuso del etanol?
+[57] ¿Qué tendencias muestran los ensayos con alcalinización previa mediante NaOH o Ca(OH)₂, analizados aparte de los ensayos sin alcalinización?
+[58] ¿Qué limitaciones de procedimiento, medición, cálculo y muestreo condicionan la interpretación de los resultados de laboratorio?
+[59] 1.3 Objetivos
+[60] Objetivo general: evaluar, con los ensayos de laboratorio documentados, cómo varían la precipitación de sales, la separación sólido-líquido y las características del agua producto según la temperatura, la relación etanol/concentrado, la recuperación del etanol y los pretratamientos alcalinos del concentrado RO1.
+[61] Objetivos específicos:
+[62] Sistematizar los procedimientos, condiciones, repeticiones y mediciones de las series de laboratorio seleccionadas.
+[63] Cuantificar los porcentajes de sal precipitada en los ensayos de temperatura 70:30 y en los grupos de relación etanol/concentrado metodológicamente comparables.
+[64] Analizar los registros de destilación fraccionada y reuso del etanol en ciclos sucesivos, considerando grado alcohólico, pérdidas volumétricas y sal precipitada.
+[65] Describir por separado las condiciones y respuestas de los ensayos exploratorios con alcalinización por NaOH y Ca(OH)₂, sin combinar ambos reactivos.
+[66] Examinar la calidad del agua producto mediante los parámetros disponibles, identificando procedencia analítica, limitaciones y necesidad de verificación.
+[67] Establecer las limitaciones que impiden comparar grupos o inferir causalidad y formular recomendaciones para reproducibilidad experimental.
+[68] 1.4 Justificación
+[69] 1.4.1 Teórica
+[70] La tesis separa la cristalización fraccionada inducida por etanol de la DSE y la TSSE, y explica cómo un solvente orgánico altera la solubilidad, el reparto de agua y sales y la formación de sólidos. Comparar con los estudios de solventes direccionales aclara qué comparten ambos campos en motivación y qué los distingue en termodinámica.
+[71] 1.4.2 Práctica
+[72] Ordenar las condiciones de laboratorio sirve para elegir temperatura y relación de solvente, y para ver los compromisos entre precipitación, filtrabilidad, recuperación alcohólica y calidad del producto antes de plantear cualquier evaluación a otra escala.
+[73] 1.4.3 Metodológica
+[74] El método mantiene separadas las series experimentales y las fuentes analíticas, deja constancia de incertidumbres y errores y no extrapola los ensayos de laboratorio a otra escala. Los promedios aparecen solo dentro de grupos con procedimiento identificable.
+[75] 1.5 Delimitantes de la investigación
+[76] Teórica: cristalización inducida por solvente miscible, precipitación de sales, sedimentación/filtración, destilación y recuperación de etanol, y calidad de agua de proceso.
+[77] Experimental principal: ensayos de laboratorio sin alcalinización (serie 70:30 a 20, 40 y 55 °C; series 85:15 y 95:5; ciclos de recuperación de etanol).
+[78] Subestudios exploratorios: el ensayo con NaOH y los ensayos con Ca(OH)₂, separados de las series principales y sujetos a confirmación de pertenencia y trazabilidad.
+[79] Lugar y fechas: [pendientes de confirmar en el cuaderno y las bitácoras].
+[80] No se concluye potabilidad, cumplimiento normativo, viabilidad económica ni rendimiento industrial con los datos recibidos.
+[81] II. MARCO TEÓRICO
+[82] 2.1 Antecedentes de investigación
+[83] 2.1.1 Publicación previa del equipo de investigación (estudio base)
+[84] Vásquez Salazar et al. (2024) evaluaron el etanol como solvente para tratar concentrado de RO de agua de mina pretratada. El estudio pertenece al mismo programa experimental del que surge esta tesis, y uno de los tesistas participó en él; aquí se desarrolla, por ambos tesistas, como trabajo extendido. El artículo reportó un TDS inicial de 47 115,6 mg/L. Los ensayos preliminares 70:30 se hicieron a 300 rpm durante 5 min, con 20 min de sedimentación, y cubrieron 20, 40 y 55 °C; la sal precipitada fue 9,16 %, 7,81 % y 7,02 %, respectivamente. La temperatura más baja dejó el mayor porcentaje gravimétrico, aunque también cristales pequeños y filtración lenta. A 40–55 °C la torta resultó más robusta y filtró mejor. Los ensayos posteriores compararon las proporciones 70:30, 85:15 y 95:5; para 85:15 con etanol 96°GL en la serie de destilación fraccionada se reportó 13,31 %. La salinidad del agua producto bajó entre 44 y 48 % según el ciclo, con remoción elevada de sulfato y calcio; boro y litio quedaron como limitaciones. Los valores del artículo se citan como resultados publicados.
+[85] 2.1.2 Extracción direccional con solventes y ácidos grasos
+[86] Bajpayee et al. (2011) describieron directional solvent extraction (DSE) con ácido decanoico: el solvente orgánico disuelve una parte del agua de la salmuera, rechaza los iones y libera el agua al enfriarse, aprovechando la dependencia térmica de la solubilidad. El artículo demuestra el concepto a baja temperatura y no analiza precipitación inducida por etanol. La patente US 8,119,007 B2 (Bajpayee et al., 2012) detalla la secuencia de calentamiento, extracción y enfriamiento con precipitación de agua. Su carácter patentario la convierte en descripción de un procedimiento divulgado; no es validación independiente de desempeño.
+[87] Sanap et al. (2015) estudiaron la partición de agua en ácido octanoico y la modelaron con e-UNIQUAC. Para la configuración modelada reportaron un consumo eléctrico equivalente cercano a 30 kWh/m³ de agua libre de sal, frente a 3–5 kWh/m³ de la RO, y un contactor severamente pinzado con alrededor de tres etapas teóricas efectivas. Son resultados de un proceso específico con ácido octanoico. No describen el proceso con etanol. El antecedente enseña que ninguna extracción con solventes es eficiente por definición: solvente, equilibrio, diseño del contacto, pérdidas y recuperación deciden la viabilidad.
+[88] 2.1.3 Extracción por cambio de temperatura (TSSE)
+[89] Boo et al. (2019, 2020) describieron la desalación de salmueras hipersalinas por extracción con solvente de cambio térmico (TSSE), sin membrana ni evaporación del agua, y la extendieron a salmueras de salinidad ultraalta en esquemas de descarga líquida cero. Trabajaron con soluciones de NaCl de alta salinidad y ciclos de extracción semicontinua. El mecanismo descansa en la dependencia térmica de la solubilidad y partición del agua en solventes amínicos. Forma una familia distinta de la DSE con ácidos grasos y de la cristalización inducida por etanol. Sus eficiencias no se trasladan a esta tesis; aportan contexto tecnológico.
+[90] 2.1.4 Solventes iónicos y revisiones de separaciones impulsadas por solvente
+[91] Guo et al. (2021) presentaron el líquido iónico [emim][Tf₂N] como solvente direccional, con mayor rendimiento de agua que el ácido decanoico en las condiciones estudiadas, y lo acompañaron con simulaciones moleculares y análisis energético. Foo et al. (2022) revisaron las separaciones acuosas impulsadas por solvente y distinguieron la extracción de agua de la cristalización fraccionada. Shah et al. (2022) revisaron las tecnologías para salmueras de alta salinidad, con sus desafíos de incrustación, energía y manejo. Las tres fuentes sitúan el experimento con etanol: la motivación es la separación de salmueras, pero el mecanismo de la publicación previa es una cristalización inducida por solvente miscible, no una extracción con solvente direccional del tipo DSE o TSSE.
+[92] 2.1.5 Texto de intercambio iónico/solvent extraction
+[93] El libro editado por Sengupta (2007) reúne capítulos sobre resinas de intercambio iónico, extracción, sorción y procesos de separación. En el material textual extraído no aparece un capítulo dedicado a desalación de concentrados con etanol. Puede sostener conceptos generales de extracción o transferencia una vez citado el capítulo pertinente con autores y páginas; hasta entonces no se usa como autoridad sobre DSE o cristalización inducida por etanol.
+[94] 2.2 Bases teóricas
+[95] 2.2.1 Diferencia entre DSE, TSSE y SDFC
+[96] La DSE emplea un solvente orgánico de baja miscibilidad acuosa que disuelve agua de forma selectiva y rechaza sales; los cambios de temperatura cargan y descargan el agua. La TSSE usa solventes cuya solubilidad de agua cambia fuertemente con la temperatura y separa agua y solvente mediante ciclos térmicos, a menudo con aminas. La SDFC, en cambio, añade un solvente miscible que actúa como antisolvente, reduce la solubilidad de las sales y precipita sólidos. La publicación previa clasifica el proceso con etanol dentro de la SDFC. Algunos rótulos del proyecto conservan la expresión “extracción direccional”; se mantiene como nomenclatura histórica del registro, junto a la descripción precisa del mecanismo observado.
+[97] 2.2.2 Etanol como antisolvente y precipitación de sales
+[98] El etanol es miscible con agua. Su adición modifica las interacciones del medio, la actividad del agua y el equilibrio de solubilidad de los electrolitos; la reducción de solubilidad lleva a sobresaturación, nucleación y crecimiento cristalino. La cantidad de precipitado y su separación dependen de la composición de la salmuera, la proporción de etanol, el °GL, la temperatura, la velocidad de adición, la intensidad de mezcla, el tiempo de contacto y la sedimentación. En un sistema multicomponente no cabe asignar el sólido a una sal concreta sin análisis mineralógico o químico del precipitado. Los sistemas miscibles como este se distinguen de los solventes direccionales no miscibles, y por eso los hallazgos DSE y TSSE entran como contexto comparativo y no como fundamento mecanístico.
+[99] 2.2.3 Nucleación, crecimiento, aglomeración y filtrabilidad
+[100] La nucleación forma núcleos sólidos en una solución sobresaturada y el soluto los hace crecer. La temperatura y la velocidad con que cambia la composición modifican la densidad de núcleos y la morfología. Una población grande de cristales finos retiene líquido, obstruye el medio y filtra despacio; las partículas agregadas y las tortas permeables facilitan la operación. Un porcentaje mayor de masa precipitada no garantiza mejor desempeño global: hay que leerlo junto con la masa recuperada, la turbidez y las observaciones, el volumen de refinado y los resultados de filtración.
+[101] 2.2.4 Variables de proceso a escala de laboratorio
+[102] La relación de solvente fija la cantidad de etanol frente al concentrado. En el proyecto, algunas series combinan relación nominal y volúmenes totales sobre bases distintas; cada grupo se analiza con sus volúmenes y etiquetas originales. La temperatura afecta solubilidad, velocidad de nucleación, crecimiento y viscosidad. La agitación (300 rpm en varios protocolos) promueve la mezcla, aunque no uniformiza por sí sola el historial térmico ni la velocidad de adición. Los tiempos reportados de contacto (5 min) y sedimentación (20 min) corresponden a cada ensayo y no se presumen en todos los grupos.
+[103] 2.2.5 Sedimentación y filtración al vacío
+[104] La sedimentación separa sólidos por gravedad. El volumen de refinado no equivale a masa seca ni a eficiencia de recuperación si faltan densidad y composición. La filtración de laboratorio con papel o membrana —0,45 o 1 µm según el ensayo— depende del tamaño de partícula, la carga de torta, la presión de vacío, el área y las propiedades del filtro. Comparar caudales o número de filtros exige conservar el tipo de papel y el área. Las observaciones cualitativas no sustituyen mediciones replicadas.
+[105] 2.2.6 Destilación simple y fraccionada; recuperación de etanol
+[106] La destilación separa por equilibrio vapor-líquido y volatilidad relativa. Una columna Vigreux aporta contacto vapor-líquido y permite la separación fraccionada, cuya eficiencia depende de la carga, el calentamiento, el reflujo, la geometría, las pérdidas y el control térmico. El °GL del destilado se refiere a temperatura estándar corregida. El balance de etanol exige volumen y grado alcohólico de alimentación, destilado, agua producto y pérdidas. Los ciclos de recuperación muestran etanol destilado próximo a 91,36°, 90,88° y 90,39°GL, en las series que el artículo vincula al reuso; los ciclos se presentan con la nomenclatura de la publicación previa.
+[107] 2.2.7 Calidad del agua producto
+[108] La conductividad eléctrica mide de forma agregada la movilidad y la cantidad de iones; no reemplaza el TDS ni la especiación individual. El pH es una escala logarítmica. La dureza representa sobre todo calcio y magnesio expresados sobre una base dada. Sulfatos, cloruros, metales, boro y otros analitos exigen procedimientos químicos específicos. Los reportes experimentales contienen concentraciones de agua producto, extracto, refinado y sales; algunos valores quedan bajo el límite de detección o arrastran unidades incompletas. El uso del agua depende del análisis completo y de la norma aplicable, no de una sola medida.
+[109] 2.2.8 Métricas de desempeño
+[110] Porcentaje de sal precipitada (métrica interna %Psalt): se conserva la fórmula y el denominador de cada serie. Llamarlo “remoción de TDS” exige demostrar equivalencia.
+[111] Reducción de analito: (C_feed − C_producto)/C_feed × 100, aplicable cuando muestras, base, método y unidades son comparables.
+[112] Pérdida volumétrica de etanol: se usa la fórmula declarada en cada serie, con las entradas volumétricas y la corrección por temperatura verificadas.
+[113] Grado alcohólico recuperado: se compara el °GL corregido a temperatura de referencia y se distinguen alimentación, destilado y residuo.
+[114] Filtrabilidad: se describen caudal, turbidez y observaciones donde estén registrados; la permeabilidad exige presión, área y tiempo completos.
+[115] 2.2.9 Seguridad y ética
+[116] El etanol es inflamable y se calienta durante el proceso. Los protocolos describen solo las medidas de seguridad realmente implementadas; no se añaden ventilación, EPP, puesta a tierra, calibración, permisos ni disposición de residuos que no consten. La Directiva N.° 004 de la UNAC fija la responsabilidad de los autores sobre la información que emiten (Universidad Nacional del Callao, 2022). Los datos crudos, los promedios, los resultados de terceros y las afirmaciones interpretativas se presentan por separado.
+[117] 2.3 Marco conceptual
+[118] Tabla 2. Término — Uso en esta tesis
+[119] Fuente: elaboración propia.
+[120] 2.4 Definición de términos básicos
+[121] Antisolvente: componente que, al añadirse, disminuye la solubilidad de uno o más solutos en el medio.
+[122] Sobresaturación: estado en el que la concentración excede el equilibrio de solubilidad en las condiciones dadas.
+[123] Torta de filtración: capa de sólidos retenida y acumulada en el medio filtrante.
+[124] Agua producto: corriente acuosa recogida tras la destilación, según el registro. El nombre no implica calidad para consumo.
+[125] Recuperación de etanol: fracción del etanol de alimentación recuperada como destilado, calculada con datos y base especificados.
+[126] III. HIPÓTESIS Y VARIABLES
+[127] 3.1 Hipótesis
+[128] Hipótesis general de trabajo: en las series de laboratorio analizadas, la temperatura, la relación etanol/concentrado y el ciclo de recuperación del etanol se asocian con diferencias en el porcentaje de sal precipitada y en las características de separación y del agua producto.
+[129] Las hipótesis específicas se contrastan como tendencias descriptivas. La lectura causal exigiría réplicas independientes, aleatorización y control de variables, condiciones que el diseño documentado no reúne. Si el asesor pide prueba inferencial, habrá que definir el diseño estadístico sobre datos crudos y un plan experimental comprobable.
+[130] 3.1.1 Operacionalización de variables
+[131] Tabla 3. Variable — Definición / indicadores
+[132] Fuente: elaboración propia.
+[133] IV. METODOLOGÍA DEL PROYECTO
+[134] 4.1 Diseño metodológico
+[135] Investigación aplicada, cuantitativa, experimental de laboratorio, con análisis retrospectivo de series ya ejecutadas. El material se organiza por serie de ensayo, no como factorial global: entre series cambian la relación, la temperatura, el filtro y el régimen de destilación. La unidad de análisis es el ensayo individual cuando existen valores crudos y la serie o grupo cuando solo se conserva un promedio. Las réplicas técnicas no se cuentan como réplicas experimentales independientes.
+[136] 4.2 Método de investigación
+[137] Método analítico y comparativo. Se identifica la pregunta y los grupos, se extraen los datos crudos y las fórmulas, se verifican denominadores y unidades, se reconstruyen los promedios y se reporta la variabilidad cuando es posible.
+[138] 4.3 Población y muestra
+[139] La población conceptual abarca los ensayos de laboratorio de desalación y cristalización de concentrado RO por contacto con etanol. La muestra documental reúne los ensayos de las series 70:30 (20, 40 y 55 °C), 85:15 y 95:5, los ciclos de recuperación de etanol y los subestudios alcalinos. Los grupos con lechada de cal entran solo si se confirma que se ejecutaron dentro del mismo programa de laboratorio y que existe pregunta y objetivo que los incluyan.
+[140] 4.4 Lugar de estudio y periodo desarrollado
+[141] Lugar: [completar según la bitácora]. Periodo: [verificar con los registros primarios; no inferir fechas por las marcas temporales de los archivos].
+[142] 4.5 Técnicas e instrumentos
+[143] Los registros experimentales consignan vasos de precipitado, prueba de jarras VELP JLT4, pera de decantación, filtros y kitasato con bomba de vacío, balanza analítica, estufa, conductímetro y sistema de destilación fraccionada con columna Vigreux. Marca, modelo, resolución, calibración y condición de uso se documentan solo cuando constan en los registros. Cada protocolo se reconstruye desde las instrucciones y anotaciones específicas, manteniendo la distinción entre ensayo exploratorio, serie de relaciones y ciclos de destilación.
+[144] 4.6 Análisis y procesamiento de datos
+[145] Se mantienen una tabla maestra y una copia inalterada de los registros con serie/ensayo, grupo experimental, variables, unidad, fórmula original, valor recalculado, fuente analítica y comentario de calidad. Los promedios ya consignados se distinguen de los recalculados. Cuando una fórmula de promedio cubre solo un subconjunto de ensayos por datos faltantes, se reporta ese n y no se atribuye el promedio a todas las filas. No se aplican pruebas inferenciales sin diseño y datos apropiados.
+[146] Para 70:30, los resúmenes del proyecto reportan %Psalt de 9,162 % a 20°C, 7,808 % a 40°C y 7,016 % a 55°C, valores que coinciden con los publicados. El número de ensayos por condición es desigual: una medición visible a 20°C, siete a 40°C y seis a 55°C. Los resultados se reportan como promedio registrado, con ese n y sin base para una inferencia estadística equilibrada.
+[147] En la serie 85:15 de destilación simple, los nueve ensayos dan una media recalculada de 12,54 % (DE 0,58 puntos porcentuales), igual al promedio registrado (12,54 %). En la serie 95:5, cinco ensayos producen una media de 13,47 %, también coincidente con el promedio registrado. Las desviaciones describen la dispersión de los ensayos registrados; no son intervalos de confianza ni la variabilidad de un diseño de réplicas independientes confirmado.
+[148] En los ciclos de la serie 85:15 el promedio reportado es 13,31 %; los diez ensayos con %Psalt numérico dan 13,31 % (rango 12,78–15,15 %). Se informan el n y el promedio publicado, sin haber verificado todavía si se trata de réplicas independientes o de corridas agrupadas.
+[149] 4.7 Aspectos éticos
+[150] La trazabilidad y la honestidad científica se sostienen haciendo explícitas las inconsistencias. Los resultados se presentan como registros de laboratorio, sin extrapolar a otra escala ni declarar cumplimientos normativos no medidos. Los trabajos de terceros se citan, y sus figuras se reproducen solo cuando procede y con la atribución o el permiso correspondiente.
+[151] RESULTADOS
+[152] Los resultados se transcriben de los registros experimentales del proyecto. Las tablas resumen distinguen datos originales de métricas recalculadas.
+[153] 5.1 Ensayo exploratorio de temperatura a 70:30
+[154] Tabla 4. Temperatura nominal — T mezcla media registrada
+[155] Fuente: elaboración propia.
+[156] Cambian las observaciones de filtración con la temperatura. A 20°C se anotó pasaje de cristales, obstrucción de filtros y necesidad de usar varios; a temperaturas mayores la torta se describe más compacta y la filtración mejora. La publicación previa consigna %Psalt de 9,16 %, 7,81 % y 7,02 % a 20, 40 y 55 °C, respectivamente. Desigual es el número de observaciones y la comparación se mantiene descriptiva.
+[157] 5.2 Comparación por relación etanol/concentrado
+[158] Tabla 5. Relación nominal — Condición aproximada
+[159] Fuente: elaboración propia.
+[160] Constan en el cuadro de proporciones de la publicación previa 7,81 % para 70:30, 13,31 % para 85:15 y 13,47 % para 95:5. En 85:15 con solvente virgen, el resumen de ciclos presenta 13,31 %. Esa serie emplea destilación fraccionada, con recuperación y varias corridas. El promedio de la serie 85:15 de destilación simple (12,54 %) no es ese resultado publicado y no debe presentarse como tal. Corresponden a la relación 95:5 los volúmenes de la publicación previa (760 mL de etanol y 40 mL de concentrado).
+[161] 5.3 Ciclos de destilación y reuso de etanol (85:15)
+[162] Tabla 6. Ciclo — °GL etanol destilado promedio
+[163] Fuente: elaboración propia.
+[164] El resumen de ciclos informa 96°GL para etanol virgen en el ciclo 0, y alrededor de 91,36°, 90,88° y 90,39°GL en los ciclos 1–3; el detalle de la serie lista datos por ciclo y promedios. Aumentan los porcentajes de pérdida entre ciclos según las definiciones internas del proyecto. Cerrar el balance global exige definir si “pérdida de etanol” y “pérdida volumétrica” se calculan con volumen total o con etanol absoluto, y cómo se numera el ciclo inicial.
+[165] 5.4 Agua producto y parámetros analíticos
+[166] Tabla 7. Corriente/ciclo publicado — pH
+[167] Fuente: Vásquez Salazar et al. (2024), Tabla 8.
+[168] Los resultados de la publicación previa describen una remoción de TDS entre 43,94 % y 48,03 %, alta reducción de sulfato y calcio, y una concentración residual de boro cercana a 482–494 mg/L. La misma publicación informa TOC <1 mg/L para el producto. El agua producto no se presenta como potable ni apta para reúso sin la norma y los análisis completos.
+[169] Sostienen las conclusiones del artículo las eficiencias medias publicadas para el proceso SED (columna SED de la Tabla 9 de la publicación previa). Los iones que causan incrustación se retiran casi por completo: calcio 98,80 % y sulfatos 92,99 %. Arsénico y manganeso alcanzan 97,32 % y 95,58 %. Entre los monovalentes la remoción se modera: cloruros 13,01 %, sodio 25,56 % y potasio 15,41 %. Hierro (4,67 %), litio (8,16 %) y boro (11,03 %) quedan como limitaciones, lo que motiva el post-tratamiento por membranas según el uso final del agua. La tesis extiende estos resultados con el detalle de corridas, los ciclos de reuso y los subestudios alcalinos del proyecto.
+[170] Tabla 8. Parámetro (proceso SED) — Remoción media publicada (%)
+[171] Fuente: Vásquez Salazar et al. (2024), Tabla 9, columna SED.
+[172] 5.5 Ensayos de laboratorio con pretratamiento alcalino
+[173] Se realizaron los ensayos con lechada de Ca(OH)₂ en ratios y pH nominales distintos y se incluyen como subestudio exploratorio, aparte de la serie principal sin alcalinización. El pH medido y la respuesta no siempre acompañan al rótulo nominal; los resultados internos y externos también difieren. El cuadro siguiente reproduce los valores resumidos. No es una prueba causal.
+[174] Tabla 9. Relación / pH nominal — % sal extraída reportado
+[175] Fuente: elaboración propia.
+[176] Como registro separado, el ensayo exploratorio con NaOH consigna una corrida de relación 85:15, etanol de 96°GL, pH del concentrado alcalinizado 11,85, %Psalt 15,31 %, CE del producto 25,6 mS/cm, TDS 48 000 mg/L, boro 200 ppm y alcohol residual del agua producto 8,1°GL. Una sola corrida, sin control pareado ni réplicas independientes documentadas, describe una observación; no se combina con las condiciones de Ca(OH)₂ ni con la serie de etanol sin pretratamiento.
+[177] 5.6 Observaciones/errores de datos
+[178] Los datos de temperatura de la serie 70:30 coinciden con los valores publicados (9,16 %, 7,81 % y 7,02 %); el n por temperatura es desigual y la lectura es descriptiva.
+[179] El promedio de la serie 85:15 es 13,31 %; los conteos de ensayos y los promedios de cada ensayo individual deben coincidir con ese valor.
+[180] El detalle de volúmenes de la publicación previa (760 mL de etanol y 40 mL de concentrado) corresponde a la relación 95:5.
+[181] Aparece la entrada a veces como 800 mL de premezcla y a veces como 750 mL tras la mezcla; la contracción de mezcla impide asumir equivalencia volumétrica.
+[182] Mezclan los ensayos destilación simple y fraccionada, filtros de distinta porosidad y muestras de agua diferentes; se comparan por grupos y no en bloque.
+[183] Las fórmulas de los registros deben auditarse.
+[184] V. DISCUSIÓN DE RESULTADOS
+[185] 6.1 Efecto de temperatura: precipitación versus filtrabilidad
+[186] Marcan una diferencia los registros de laboratorio y la publicación previa entre maximizar la masa precipitada y obtener un sólido operable. En el ensayo 70:30 la menor temperatura acompaña al mayor %Psalt, mientras el registro cualitativo describe cristales finos, pasaje y dificultad de filtración; a 40–55°C las tortas son más compactas. Elegir condición exige mirar masa seca y separación a la vez. Una temperatura no se declara óptima por un solo indicador.
+[187] 6.2 Relación del solvente
+[188] Reporta la serie 85:15 con etanol virgen 13,31 % de %Psalt, frente a 7,81 % de la serie 70:30 en la publicación previa; allí 95:5 se informa con 13,47 %. Los ensayos 85:15 y 95:5 de destilación simple contienen respuestas distintas y no se mezclan con el resumen de ciclos, que resume una serie fraccionada y cíclica. Afirmar una relación óptima exige verificar que la base de cálculo, la muestra, la temperatura y el procedimiento sean equivalentes.
+[189] 6.3 Reutilización de etanol
+[190] La publicación previa y el resumen de la serie 85:15 indican que el etanol recuperado conserva un grado alcohólico cercano a 90°GL en los ciclos posteriores, con un descenso leve de la fracción precipitada frente al etanol virgen. Eso respalda técnicamente el reuso a escala de laboratorio en esas corridas. Falta convertir en balance de etanol absoluto los volúmenes y las pérdidas consignados, para medir la recuperación con consistencia. Requiere método analítico el etanol residual en el producto: los grados alcohólicos del producto no equivalen a TOC.
+[191] 6.4 Contexto respecto de DSE/TSSE y límites de extrapolación
+[192] Estudian DSE y TSSE los documentos sobre ácido decanoico, ácido octanoico y líquidos iónicos, donde el agua se reparte a una fase orgánica y se recupera por temperatura. Los ensayos con etanol inducen precipitación de sales en medio miscible y separan después por filtración y destilación. Los estudios DSE y TSSE prometen operación a baja temperatura y muestran también sus límites: productividad, pinzamiento, consumo energético o económico y dependencia del solvente. Delimitan la literatura; no predicen el sistema con etanol.
+[193] 6.5 Subestudios de alcalinización en laboratorio
+[194] Ordena el resumen con Ca(OH)₂ los ensayos a 85:15, 70:30 y 50:50 con etiquetas de pH 8,5, 10 y 12. En 85:15 los porcentajes de sal extraída son 16,90 %, 24,88 % y 28,14 %; la CE del agua producto, 30,9, 29,3 y 30,1 mS/cm; el pH medido de producto, 8,26, 9,41 y 11,52. En 70:30 se reportan 14,47 %, 25,14 % y 25,87 % de sal extraída. En 50:50, 8,88 %, 18,25 % y 23,63 %. Son valores del cuadro resumen. Hay inconsistencias analíticas visibles entre los datos internos y CERTIMIN. El pH real no siempre acompaña a la etiqueta. Se presentan como exploratorios y separados del núcleo sin alcalinización. No hay información suficiente para una comparación causal. El ensayo con NaOH es una sola corrida a pH 11,85, con %Psalt 15,31 %, CE de producto 25,6 mS/cm, TDS 48 000 mg/L, boro 200 ppm y alcohol residual consignado 8,1°GL. Tampoco se compara directamente con las series de Ca(OH)₂ ni con las no alcalinizadas.
+[195] 6.6 Limitaciones
+[196] Los registros del proyecto conservan promedios y datos parciales. El número exacto y la naturaleza de las réplicas deben reconstruirse desde los datos crudos y las bitácoras.
+[197] Los subestudios con NaOH y Ca(OH)₂ cambian la composición y el pH del feed; se reportan por separado y no como un único factor de “alcalinización”.
+[198] El capítulo sobre intercambio iónico y extracción de solventes no quedó extraído correctamente en varias páginas; no se usa para afirmaciones sin revisar el capítulo pertinente y su página.
+[199] No se dispone de todos los certificados o reportes analíticos originales, ni de información completa sobre incertidumbre, calibración y control de calidad.
+[200] Los subestudios con NaOH y Ca(OH)₂ cuentan con muy poca replicación y un feed modificado. No estiman el efecto de alcalinizar.
+[201] Es conceptual la comparación de los procesos DSE y TSSE con el etanol, no una comparación de rendimiento bajo condiciones comunes.
+[202] VI. CONCLUSIONES
+[203] En el grupo experimental 70:30 los valores resumidos de %Psalt son 9,16 %, 7,81 % y 7,02 % a 20, 40 y 55 °C. Coinciden con la tabla de la publicación previa. El n por temperatura es desigual. La lectura es descriptiva.
+[204] La publicación previa y el resumen de ciclos reportan 13,31 % para el ciclo 85:15 con etanol virgen en la serie fraccionada. Los ensayos 85:15 de destilación simple pertenecen a otra serie. Se mantienen separados.
+[205] Los ciclos sucesivos registran grados de etanol recuperado próximos a 91,36°, 90,88° y 90,39°GL, y %Psalt del resumen de ciclos entre 13,31 % y 12,44 %. La recuperación exige el balance de etanol absoluto. Exige también la conciliación de ciclos.
+[206] La caracterización publicada del agua producto reporta TDS de aproximadamente 24,5–26,4 g/L y boro cercano a 482–494 mg/L. Con eso no se califica la corriente para consumo ni para otro uso. Falta un análisis normativo integral.
+[207] Los registros con Ca(OH)₂ muestran % de sal extraída entre 8,88 % y 28,14 %. El pH de producto y el pH nominal no son homogéneos. Son subestudios exploratorios. El único registro con NaOH (15,31 % de %Psalt, pH 11,85) tampoco permite atribuir un efecto causal.
+[208] Los trabajos de DSE, TSSE y solventes iónicos comparten la motivación. Difieren en mecanismo. Sostienen el marco comparativo. No son resultados del proceso con etanol.
+[209] VII. RECOMENDACIONES
+[210] Definir con el asesor si el subestudio de alcalinización de laboratorio (NaOH/Ca(OH)₂) formará parte del objetivo final. Si se incluye, mantenerlo separado de la serie principal sin pretratamiento.
+[211] Documentar el n por temperatura de la serie 70:30.
+[212] Verificar en la bitácora qué corridas componen cada ensayo de las series 85:15 y 95:5: las medias recalculadas coinciden con los promedios registrados, pero los n y las condiciones por ensayo siguen sin documentarse.
+[213] Precisar qué corridas componen el 13,31 % del resumen 85:15 (16 ensayos, 10 valores numéricos de %Psalt).
+[214] Solicitar los reportes originales con unidades y métodos de agua producto, sal precipitada y alimentación. Comparar los datos internos y externos sin combinarlos de oficio.
+[215] Reconstruir las definiciones y ecuaciones de %Psalt, pérdida volumétrica y pérdida de etanol. Efectuar balances de masa por corrida y por ciclo.
+[216] Registrar número y tipo de ensayos independientes, muestras compuestas y réplicas técnicas; acordar con el asesor la estadística descriptiva o inferencial que corresponda.
+[217] Validar el título, la línea de investigación vigente, el estilo bibliográfico y la estructura conforme al Anexo 05 de la Directiva UNAC (Universidad Nacional del Callao, 2022, 2026).
+[218] VIII. REFERENCIAS BIBLIOGRÁFICAS
+[219] BAJPAYEE, A.; LUO, T.; MUTO, A.; CHEN, G. Very low temperature membrane-free desalination by directional solvent extraction. En: Energy & Environmental Science. 2011, vol. 4, pp. 1672–1675. Disponible en: https://doi.org/10.1039/C1EE01027A.
+[220] BAJPAYEE, A.; KRAEMER, D.; MUTO, A. J.; CHEN, G.; LIENHARD, J. H.; MIKIC, B. B. Water desalination using directional solvent extraction. Patente US 8,119,007 B2. Estados Unidos: United States Patent and Trademark Office, 2012.
+[221] BOO, C.; BILLINGE, I. H.; CHEN, X.; SHAH, K.; YIP, N. Y. Zero liquid discharge of ultrahigh-salinity brines with temperature swing solvent extraction. En: Environmental Science & Technology. 2020, vol. 54, pp. 9124–9131. Disponible en: https://doi.org/10.1021/acs.est.0c02555.
+[222] BOO, C.; WINTON, R. K.; CONWAY, K. M.; YIP, N. Y. Membrane-less and non-evaporative desalination of hypersaline brines by temperature swing solvent extraction. En: Environmental Science & Technology Letters. 2019, vol. 6, pp. 359–364. Disponible en: https://doi.org/10.1021/acs.estlett.9b00182.
+[223] FOO, Z. H.; STETSON, C.; DACH, E.; DESHMUKH, A.; LEE, H.; MENON, A. K.; PRASHER, R.; YIP, N. Y.; LIENHARD, J. H.; WILSON, A. D. Solvent-driven aqueous separations for hypersaline brine concentration and resource recovery. En: Trends in Chemistry. 2022, vol. 4, n.º 12, pp. 1078–1093. Disponible en: https://doi.org/10.1016/j.trechm.2022.09.004.
+[224] GUO, J.; TUCKER, Z. D.; WANG, Y.; ASHFIELD, B. L.; LUO, T. Ionic liquid enables highly efficient low temperature desalination by directional solvent extraction. En: Nature Communications. 2021, vol. 12, 437. Disponible en: https://doi.org/10.1038/s41467-020-20706-y.
+[225] SANAP, D. B.; KADAM, K. D.; NARAYAN, M.; KASTHURIRANGAN, S.; NEMADE, P. R.; DALVI, V. H. Analysis of saline water desalination by directed solvent extraction using octanoic acid. En: Desalination. 2015, vol. 357, pp. 150–162. Disponible en: https://doi.org/10.1016/j.desal.2014.11.020.
+[226] SENGUPTA, A. K. (ed.). Ion exchange and solvent extraction: A series of advances. Estados Unidos: CRC Press, 2007. [Verificar capítulo y páginas específicas; el PDF suministrado presenta el texto con codificación defectuosa.]
+[227] SHAH, K. M.; BILLINGE, I. H.; CHEN, X.; FAN, H.; HUANG, Y.; WINTON, R. K.; YIP, N. Y. Drivers, challenges, and emerging technologies for desalination of high-salinity brines: A critical review. En: Desalination. 2022, vol. 538, 115827. Disponible en: https://doi.org/10.1016/j.desal.2022.115827.
+[228] UNIVERSIDAD NACIONAL DEL CALLAO. Resolución Rectoral N.° 319-22-R: Directiva N.° 004 para la elaboración de proyecto e informe final de investigación. Callao: UNAC, 2022. Disponible en: https://www.gob.pe/institucion/unac/normas-legales/5682674-319-22-r.
+[229] UNIVERSIDAD NACIONAL DEL CALLAO. Resolución de Consejo Universitario N.° 142-2026-CU: Aprobación de las líneas de investigación de la Universidad Nacional del Callao. Callao: UNAC, 2026.
+[230] VÁSQUEZ SALAZAR, E. E.; HERNÁNDEZ, G. R.; VARGAS SAAVEDRA, J. A.; VILLEGAS ROMERO, H. J. Ethanol extraction desalination test using pre-treated mine wastewater concentrated by reverse osmosis. En: Desalination and Water Treatment. 2024, vol. 317, 100208. Disponible en: https://doi.org/10.1016/j.dwt.2024.100208.
+[231] ANEXOS
+[232] Anexo 1. Matriz de consistencia preliminar
+[233] Tabla 10. Problema general — Objetivo general
+[234] Fuente: elaboración propia.
+[235] Anexo 2. Series experimentales consideradas
+[236] Tabla 11. Grupo incluido (laboratorio) — Uso previsto
+[237] Fuente: elaboración propia.
+[238] Anexo 3. Documentos teóricos entregados: lectura y uso crítico
+[239] Tabla 12. PDF — Contribución teórica
+[240] Fuente: elaboración propia.
+[241] Anexo 4. Pendientes esenciales para cierre de la tesis
+[242] Confirmar título final, autor, asesor, ORCID/DNI, laboratorio, periodo y línea de investigación oficiales; el tema OCDE ya está definido (2.04.01 – Ingeniería química).
+[243] La tesis se orienta como trabajo extendido de la publicación previa. Se mantiene la citación explícita de la publicación del equipo y el alcance exclusivo de laboratorio.
+[244] Documentar el n por ensayo y la definición del %Psalt en la serie 70:30 (20/40/55 °C).
+[245] Documentar qué corridas componen el 13,31 % del resumen 85:15 (16 ensayos, 10 valores numéricos de %Psalt), con el valor publicado como referencia.
+[246] Recuperar reportes analíticos, métodos, límites de detección, fechas, número de muestras y cadena de custodia; separar los resultados internos de los externos.
+[247] Calcular la masa de solvente recuperada sobre etanol absoluto y cerrar los balances cuando las entradas y salidas sean compatibles.
+[248] Aplicar el estilo bibliográfico de la Facultad: lista numerada en orden alfabético con elementos ISO 690 y citas autor-año en el texto, conforme a la tesis UNAC FIQ de 2018 usada como referencia de formato; actualizar la tabla de contenido y las páginas en Word.
