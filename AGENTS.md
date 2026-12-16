@@ -29,18 +29,21 @@ de verdad**: el autor lo edita en Word y cualquier cambio se aplica con
    `CuadroPiloto S.Ext`) están EXCLUIDAS de datos, resultados, hipótesis y
    conclusiones. **En el documento no se menciona el piloto** (ni siquiera para
    excluirlo): la tesis solo describe los ensayos de laboratorio.
-2. **El paper publicado es la fuente de verdad.** Ante cualquier diferencia
-   menor entre el Excel y el artículo (p. ej., rótulo 50 °C en las hojas vs
-   55 °C publicado), prevalece la versión publicada; los registros del Excel se
-   ajustan a posteriori por el autor. No presentar ambas fuentes "en pie de
-   igualdad". **En el texto de la tesis NO se mencionan ajustes, diferencias ni
-   validaciones entre publicación y registros**: la publicación se presenta como
-   referencia principal y los registros como documentación. Las fuentes de las
-   tablas propias dicen "Fuente: elaboración propia."
-3. **El paper es del propio equipo** (incluye al autor de la tesis). La tesis se
-   redacta como **trabajo extendido** de esa publicación: voz de continuidad
-   ("nuestra publicación previa (Vásquez Salazar et al., 2024)…"), auto-citado
-   explícito. NO tratarlo como antecedente externo.
+2. **Los ensayos de laboratorio son la evidencia primaria.** Los registros
+   experimentales del proyecto y la publicación previa describen el mismo
+   programa; cuando discrepan (p. ej., rótulo 50 °C en las hojas vs 55 °C
+   publicado), no se silencia la diferencia ni se ajusta un registro en
+   silencio: se documenta con una nota breve y se consulta con el asesor qué
+   versión va en cada tabla. Las fuentes de las tablas propias dicen "Fuente:
+   elaboración propia."
+3. **Autoría y evidencia: el trabajo es del autor.** El programa experimental y
+   los registros del libro de cálculo (`fuentes/datos/ETANOL-CCRO1-TESIS.xlsx`) son
+   propios, y la publicación previa es del equipo: el tesista es coautor de
+   Vásquez Salazar et al. (2024) y su nombre completo figura en la entrada de la
+   bibliografía. La tesis es un **trabajo extendido** sobre esos datos y esa
+   publicación, no material de terceros: voz de continuidad ("nuestra publicación
+   previa (Vásquez Salazar et al., 2024)…"), auto-citado explícito, y NO tratar el
+   paper como antecedente externo.
 4. **Orden de autores en citas: NO se altera.** Se cita "Vásquez Salazar et al.,
    2024" porque ese es el orden publicado; el nombre del tesista figura completo
    en la entrada de la bibliografía.
@@ -89,7 +92,7 @@ TESIS/
 ├── assets/escudo_unac.jpeg            ← escudo UNAC de la carátula (extraído del DOCX modelo del tomate)
 ├── fuentes/
 │   ├── paper/                         ← paper del equipo (2024, DWT 317:100208)
-│   ├── datos/ETANOL-CC-ASCM.xlsm      ← libro experimental (30 pestañas, VBA)
+│   ├── datos/ETANOL-CCRO1-TESIS.xlsx  ← libro de trabajo vigente (14 hojas, sin macros; el maestro original de 30 hojas con macros quedó en respaldo externo del autor)
 │   ├── normativa/                     ← Directiva 004 (RR 319-22-R) + RCU 142-2026-CU (líneas)
 │   ├── teoria/                        ← 6 PDF de DSE/TSSE/solventes (ver §6)
 │   └── formato_referencia/            ← tesis UNAC FIQ 2018 (modelo de citación) y
@@ -111,13 +114,14 @@ TESIS/
 └── scripts/
     ├── editar_docx.py                 ← EDITOR del DOCX (flujo actual: --dry-run / --aplicar)
     ├── reescritura_estilo.py          ← entradas de edición de estilo (ancla → texto nuevo)
-    ├── normalizar_decimales.py        ← unifica el separador decimal a coma (español)
+    ├── normalizar_decimales.py        ← unifica el separador decimal (coma) y el espacio antes de «%»
     ├── auditar_estilo.py              ← mide ritmo, cautelas, meta y conectores (solo lectura)
     ├── medir_ritmo.py                 ← diagnóstico de ritmo y uniformidad de una sección (solo lectura)
+    ├── detectar_lenguaje_proceso.py   ← marca párrafos que hablan de archivos o de pendientes (solo lectura)
     ├── verificar_reescritura.py       ← integridad de cifras, citas y términos entre dos versiones
-    ├── probar_estilo.py               ← autoprueba de medir_ritmo y verificar_reescritura
+    ├── probar_estilo.py               ← autoprueba de medir_ritmo, verificar_reescritura y del detector
     ├── estilo_listas.py               ← listas y umbrales compartidos por los auditores
-    ├── verificar_paginas.py           ← render de control (paginación de carátula/preliminares)
+    ├── verificar_paginas.py           ← render de control (paginación de carátula/preliminares; PNG en %TEMP%)
     ├── renumerar_listas.py            ← reinicia la numeración de cada lista en 1 (ISO/estilo)
     ├── fix_fonts.py                   ← fija Arial explícito donde había fuentes de tema (Calibri)
     ├── rewrite_lab_thesis.py          ← generador inicial (BLOQUEADO; solo con --reconstruir)
@@ -175,6 +179,9 @@ Después de **cualquier** edición en esas páginas, renderizar y revisar:
 
 - Leer las imágenes: la página 1 debe contener **toda** la carátula; la 2, la
   página de respeto.
+- Las imágenes se escriben en `%TEMP%\tesis-render`, **nunca en el repo**. Se
+  reemplazan en cada corrida (no se acumulan) y quedan en disco para revisarlas;
+  `verificar_paginas.py --limpiar` las borra de inmediato.
 - Si algo se desbordó: **compensar** quitando párrafos vacíos o ajustando el
   espaciado, volver a renderizar y recién entonces entregar.
 - **Nunca entregar un documento cuya carátula esté partida.**
@@ -195,8 +202,9 @@ Después de **cualquier** edición en esas páginas, renderizar y revisar:
 
 | Subestudio | Datos clave | Fuente |
 |---|---|---|
-| NaOH (1 sola corrida, 85:15) | %Psalt 15.31%, pH concentrado 11.85, CE producto 25.6 mS/cm, TDS 48000, B 200 ppm, alcohol producto 8.1°GL | EnsayoNaOH fila 40 |
-| Ca(OH)₂ (CuadroL.Cal) | % sal extraída 8.88–28.14% según ratio (85:15, 70:30, 50:50) y pH nominal 8.5/10/12; CE producto ~29.3–34.2 mS/cm; pH producto 8.26–12.11 | CuadroL.Cal fila 20 |
+| Ca(OH)₂ (CuadroL.Cal) — único subestudio alcalino que se reportará | % sal extraída 8.88–28.14% según ratio (85:15, 70:30, 50:50) y pH nominal 8.5/10/12; CE producto ~29.3–34.2 mS/cm; pH producto 8.26–12.11 | CuadroL.Cal fila 20 |
+
+> NaOH: hubo una corrida exploratoria con soda cáustica (85:15; 15.31 %Psalt, pH concentrado 11.85, CE producto 25.6 mS/cm, TDS 48000, B 200 ppm, alcohol producto 8.1 °GL; hoja EnsayoNaOH fila 40 del libro maestro retirado). El autor decidió NO reportar NaOH y retiró esa hoja del libro de trabajo vigente; el registro queda en el respaldo externo y en el historial git.
 
 **Producto y remociones (citados del paper):**
 
@@ -206,28 +214,44 @@ Después de **cualquier** edición en esas páginas, renderizar y revisar:
   Mn 95.58; Mg 30.71; Cl 13.01; Na 25.56; K 15.41; Fe 4.67; Li 8.16; B 11.03 (%).
 - Feed (paper Tabla 1): TDS 47 115.6 mg/L; CE 55 800 µS/cm; pH 7.10.
 
-## 6. Pestañas del Excel (30) y su estatus
+## 6. Libro de datos y pestañas vigentes
 
-- **En alcance (serie principal):** CCR70, CCR85, CCR95, CuadrosDSimple,
-  CuadrosCC, 8515 1raD, 8515 2daD, 8515 3raD.
-- **En alcance (subestudios alcalinos, separados):** EnsayoNaOH, 8515 L.Cal,
-  7030 L.Cal, 5050 L.Cal, CuadroL.Cal.
-- **EXCLUIDOS (piloto — no usar jamás):** Piloto 7030, Piloto 6040,
-  CuadroPiloto, Piloto 7030 frio, CuadroPiloto S.Ext.
-- **Contexto/soporte (usar con criterio):** CuadrosASC, GráficasCC,
-  Redestilación, EnsayoNaOH (ya listado), E.Térm., Equipos, DensidadEtanol,
-  GLussac-T.
+El libro de trabajo que se usa es `fuentes/datos/ETANOL-CCRO1-TESIS.xlsx`
+(sin macros, 14 hojas visibles). El libro maestro anterior, con macros y 30
+hojas, se retiró de la carpeta de trabajo por decisión del autor; su contenido
+completo y las hojas que se quitaron quedan en el respaldo externo del autor y
+en el historial git.
+
+**Hojas vigentes (14):**
+- Serie principal, destilación simple y ciclos (paper): CCR70, CCR85, CCR95,
+  CuadrosDSimple, GráficasCC, CuadrosCC, 8515 1raD, 8515 2daD, 8515 3raD.
+- Subestudio de lechada de cal Ca(OH)₂, siempre separado de la serie principal:
+  8515 L.Cal, 7030 L.Cal, 5050 L.Cal, CuadroL.Cal.
+- Equipos (materiales y equipo del ensayo): Equipos.
+
+**Hojas retiradas del xlsx de trabajo** (su registro sigue en el respaldo
+externo y en el historial git); reglas de alcance que se mantienen para la tesis:
+- Piloto (Piloto 7030, Piloto 6040, CuadroPiloto, Piloto 7030 frio, CuadroPiloto
+  S.Ext): datos EXCLUIDOS de la tesis; no usar ni mencionar en el DOCX (§2.1).
+- Agua salada cruda (ASCR85 01/02/03.1D/03.2D/03.3D, CuadrosASC): no es el
+  concentrado RO1; no entra al paper ni a la tesis.
+- NaOH (EnsayoNaOH): el autor reporta solo cal como subestudio alcalino; no se
+  usará NaOH (§5).
+- Soporte de cálculo no citado como resultado (Redestilación, E.Térm.,
+  DensidadEtanol, GLussac-T): fuera del xlsx; si se necesitan, en el respaldo.
 
 **Quirks conocidos del libro/paper:**
-- Fórmulas `#DIV/0!` en pestañas de piloto (excluidas); auditar fórmulas antes
-  de citar cualquier celda.
+- Auditar fórmulas antes de citar cualquier celda; el libro puede arrastrar
+  errores de cálculo heredados (en el maestro había `#DIV/0!` en las hojas de
+  piloto, ya retiradas del trabajo).
 - Volúmenes: 800 mL premezcla vs 750 mL tras mezcla (contracción); no
   equipararlos.
 - Filtros 0.45 µm y 1.0 µm según hoja; no mezclar ensayos con filtros distintos.
 - Erratum del paper: "95:15" en el texto con volúmenes 760:40 mL (que es 95:5).
 - Anomalía del paper: su Tabla 4 lista 70:30 = 7.81% (coincide con el valor de
   40 °C de su Tabla 2, no con el de 55 °C = 7.02%).
-- Hojas 85:15/95:5 rotuladas a 50 °C vs 55 °C publicado → prevalece el paper (§2.2).
+- Hojas 85:15/95:5 rotuladas a 50 °C vs 55 °C publicado → se documenta y se
+  consulta con el asesor (§2.2).
 - N desiguales por serie (20 °C tiene 1 solo ensayo visible): interpretación
   descriptiva, sin inferencia.
 
@@ -338,8 +362,12 @@ Resultados), `peruvian-spanish` (tono), `verification-before-completion`.
 1. Cargar `tesis-escritura` al redactar o reescribir capítulos;
    `academic-writing` para diseño, estructura, citas y ética.
 2. No agregar al documento declaraciones sobre herramientas de escritura ni IA.
-3. No usar skills para evadir detección de IA ni antiplagio: el objetivo es
-   originalidad real, cita correcta y parafraseo legítimo.
+3. Las skills y herramientas de redacción se usan para mejorar la calidad del
+   texto: fluidez, ritmo, claridad, eliminación de muletillas y fórmulas de
+   plantilla, parafraseo y citas. En este trabajo el contenido, los datos y las
+   ideas son del autor (§2.3): mejorar el estilo es edición legítima. El único
+   límite de fondo es no hacer pasar ideas, datos ni texto ajenos por propios; lo
+   que no sea del autor se cita o se deja entre [corchetes].
 4. Tras editar maquetación: `verificar_paginas.py` + revisión visual.
 
 ## 12. Estilo de redacción (reglas vigentes)

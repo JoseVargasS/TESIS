@@ -89,9 +89,9 @@ Objetivos medibles con `scripts/auditar_estilo.py` (cuerpo del documento):
 
 | Indicador | Umbral | Estado actual |
 |---|---|---|
-| Oración media | ≤ 21 palabras | 19,3 |
-| Oraciones ≥ 40 palabras | ≤ 4 % | 2,4 % |
-| Oraciones ≤ 12 palabras | ≥ 25 % | 26,7 % |
+| Oración media | ≤ 21 palabras | 18,1 |
+| Oraciones ≥ 40 palabras | ≤ 4 % | 1,6 % |
+| Oraciones ≤ 12 palabras | ≥ 25 % | 33,8 % |
 | Oración más larga | ≤ 50 palabras | 47 |
 
 Técnicas:
@@ -194,13 +194,20 @@ Se corrigió su repetición. Alternativas:
    entre corchetes.
 5. Verificar estilo: `python scripts/auditar_estilo.py` (documento) o
    `python scripts/medir_ritmo.py --texto seccion.txt` (sección).
+   `python scripts/detectar_lenguaje_proceso.py --informe informe.md` marca los
+   párrafos que hablan de archivos o de confirmaciones pendientes; esas
+   preguntas se trasladan a `PENDIENTES_AUTOR.md`, no al texto de la tesis.
 6. Si se tocó maquetación o preliminares:
    `python scripts/verificar_paginas.py --pages '1,2'` y revisar las imágenes.
+   Los PNG van a `%TEMP%\tesis-render` (nunca al repo), se reemplazan en cada
+   corrida y se borran con `--limpiar`.
 7. El editor es idempotente: volver a correrlo no duplica ni rompe nada.
 
 ## 12. Checklist antes de entregar
 
 - [ ] `auditar_estilo.py` sin alertas.
+- [ ] `detectar_lenguaje_proceso.py` sin marcas nuevas (o con las preguntas ya
+      trasladadas a `PENDIENTES_AUTOR.md`).
 - [ ] `verificar_reescritura.py` sin hallazgos (cifras, citas, DOI, términos).
 - [ ] Ninguna cautela nueva repetida entre secciones.
 - [ ] Sin «La tesis se delimita», «El objetivo es», «Se reportarán».
@@ -243,3 +250,6 @@ la serie 85:15 de destilación simple y el resumen de ciclos.
   `probar_estilo.py` y `estilo_listas.py`; `auditar_estilo.py` usa las listas
   compartidas y conserva sus umbrales.
 - El texto del documento no cambió: la pasada fue de reglas y herramientas.
+- `verificar_paginas.py` renderiza en `%TEMP%\tesis-render`: ya no deja carpetas
+  `.dsh-office-*` en el repo. Cada corrida reemplaza los PNG; `--limpiar` los
+  elimina.

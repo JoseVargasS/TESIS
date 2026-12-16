@@ -132,6 +132,9 @@ Técnicas, aplicadas solo donde el diagnóstico marcó el problema:
   `cierto grado`, `relativamente`, `hasta cierto punto`, `en cierta medida`,
   `tiende a`, `resulta probable`, `cabe la posibilidad`, `de algún modo`. Uno por
   sección como máximo; el resto pasa a afirmación directa o se elimina.
+- Revisión manual obligada: `parece`, `puede que` y `cierto grado` no están en
+  la lista del auditor (`HEDGES`); hay que buscarlos a ojo, el script no los
+  cuenta.
 - Prohibido encadenar "no es… sino…", "no equivale a", "no reemplaza", "no basta"
   al cierre de párrafos seguidos.
 - Nada de diplomacia de dos lados ("ambas opciones tienen mérito y depende del
@@ -189,6 +192,8 @@ contraste se conserva solo si corrige una confusión real.
 Guarda contra la convergencia secundaria: al borrar un conector no se reemplaza
 por otro de la misma familia ("en ese sentido", "dicho esto", "ahora bien"). La
 transición correcta suele ser ninguna.
+- Cobertura parcial del auditor: `asimismo` y `en este sentido` no están en
+  `CONECTORES`; la lista normativa es esta sección, no la del script.
 
 ## 10. Léxico, nominalización y variación
 
@@ -268,7 +273,9 @@ Comparar original y versión nueva antes de dar por cerrada la edición:
 
 ## 15. Herramientas
 
-Todas son de solo lectura salvo las dos últimas, que escriben con respaldo.
+Todas son de solo lectura salvo `editar_docx.py`, que escribe con respaldo.
+Los scripts que imprimen `≤`, `≥` o `…` reconfiguran su salida a UTF-8: en
+consola cp1252 (Windows) no abortan.
 
 1. `scripts/medir_ritmo.py --texto seccion.txt`: diagnóstico de ritmo y
    uniformidad de un texto plano. Acepta `--json`.
@@ -276,19 +283,26 @@ Todas son de solo lectura salvo las dos últimas, que escriben con respaldo.
    [--terminos "t1,t2"] [--diff informe.md]`: integridad de cifras, citas, DOI,
    URL, términos y corchetes entre dos versiones. Devuelve 1 si hay hallazgos.
 3. `scripts/probar_estilo.py`: autoprueba de las dos herramientas.
-4. `scripts/auditar_estilo.py`: ritmo, cautelas, meta y conectores del DOCX;
+4. `scripts/detectar_lenguaje_proceso.py [--informe informe.md]`: marca los
+   párrafos que hablan de archivos, hojas o pendientes en vez del objeto de
+   estudio (solo lectura).
+5. `scripts/auditar_estilo.py`: ritmo, cautelas, meta y conectores del DOCX;
    debe salir sin alertas.
-5. `scripts/normalizar_decimales.py --dry-run|--aplicar`: coma decimal.
-6. `scripts/editar_docx.py --dry-run|--aplicar`: aplica reescrituras con respaldo.
-7. `scripts/reescritura_estilo.py`: entradas `(ancla, texto_nuevo)` de párrafo
+6. `scripts/normalizar_decimales.py --dry-run|--aplicar`: coma decimal.
+7. `scripts/editar_docx.py --dry-run|--aplicar`: aplica reescrituras con respaldo.
+8. `scripts/reescritura_estilo.py`: entradas `(ancla, texto_nuevo)` de párrafo
    completo, auditadas cifra por cifra.
-8. `scripts/verificar_paginas.py --pages '1,2'`: render de control tras tocar
+9. `scripts/verificar_paginas.py --pages '1,2'`: render de control tras tocar
    maquetación o preliminares.
 
 ## 16. Reglas del proyecto de tesis (solo en este repo)
 
-- Solo ensayos de laboratorio; la publicación del equipo es el registro
-  autoritativo. El documento no menciona el piloto.
+- Solo ensayos de laboratorio; los ensayos y sus registros son la evidencia
+  primaria y la publicación previa de 2024, del mismo equipo, es su referencia:
+  se trata como trabajo del propio equipo, nunca como antecedente externo. Si
+  los registros y la publicación discrepan, la diferencia se documenta y se
+  consulta con el asesor; no se silencia ni se ajusta en silencio. El documento
+  no menciona el piloto.
 - No mencionar el archivo Excel, sus hojas ni celdas: "registros experimentales",
   "series", "ensayos".
 - La tesis se redacta como trabajo extendido de la publicación de 2024, en voz de
