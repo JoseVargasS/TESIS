@@ -9,6 +9,7 @@ No toca archivos del repo: los casos se construyen en memoria.
 import sys
 
 import medir_ritmo
+import detectar_lenguaje_proceso as proceso
 import verificar_reescritura as verificar
 
 
@@ -97,7 +98,23 @@ def probar_integridad():
     revisar(r['corchetes_faltan'], 'no detectó el pendiente perdido')
 
 
+def probar_proceso():
+    sucio = [
+        (80, '1.5 Delimitantes', 'Se ordenan los datos recibidos de la tabla maestra.'),
+        (81, '1.5 Delimitantes', 'El material textual no se usa como autoridad.'),
+    ]
+    r = proceso.analizar(sucio)
+    revisar(len(r) == 2, 'no marcó los dos párrafos de proceso: %s' % r)
+    revisar(set(r[0]['frases']) == {'datos recibidos', 'tabla maestra'},
+            'frases del primer párrafo: %s' % r[0]['frases'])
+
+    limpio = [(90, '4.4 Lugar', 'Los ensayos se realizaron en el laboratorio de '
+                                 'la Facultad con concentrado de RO1.')]
+    revisar(not proceso.analizar(limpio), 'marcó un párrafo de laboratorio limpio')
+
+
 if __name__ == '__main__':
     probar_ritmo()
     probar_integridad()
+    probar_proceso()
     print('OK: todas las comprobaciones pasaron.')

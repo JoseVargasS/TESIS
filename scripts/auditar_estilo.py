@@ -54,6 +54,9 @@ def main():
     ap.add_argument('--docx', default='Borrador_tesis_laboratorio_UNAC.docx')
     args = ap.parse_args()
 
+    if hasattr(sys.stdout, 'reconfigure'):
+        sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+
     doc = Document(args.docx)
     parrafos = cuerpo(doc)
     if not parrafos:

@@ -212,6 +212,9 @@ def main():
     ap.add_argument('--json', action='store_true', help='salida JSON')
     args = ap.parse_args()
 
+    if hasattr(sys.stdout, 'reconfigure'):
+        sys.stdout.reconfigure(encoding='utf-8', errors='replace')
+
     metricas = diagnosticar(leer_texto(args.texto))
     if args.json:
         print(json.dumps(metricas, ensure_ascii=False, indent=2))

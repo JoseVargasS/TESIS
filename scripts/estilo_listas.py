@@ -33,6 +33,20 @@ CONECTORES = [
     'por otro lado', 'en síntesis', 'en definitiva',
 ]
 
+# Lenguaje de proceso interno: describe cómo se armó el documento o qué falta
+# confirmar, en lugar de lo que se investigó.
+LENGUAJE_PROCESO = [
+    'datos recibidos', 'material textual', 'extraído', 'marcas temporales',
+    'tabla maestra', 'copia inalterada', 'se extraen los datos',
+    'se verifican denominadores', 'se reconstruyen', 'el asesor pide',
+    'si el asesor', 'habrá que definir', 'hasta entonces', 'una vez citado',
+    'no se usa como autoridad', 'pertenencia y trazabilidad', 'si se confirma',
+    'si consta', 'si constan', 'cuando constan', 'solo cuando constan',
+    'no consta', 'quedan pendientes', 'por confirmar',
+    'sin haber verificado', 'nombre del archivo', 'hoja de cálculo',
+    'registros primarios',
+]
+
 RELLENO = [
     'en el mundo actual', 'desempeña un papel', 'juega un papel',
     'resulta evidente', 'sin lugar a dudas', 'de manera significativa',
