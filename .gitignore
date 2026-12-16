@@ -8,3 +8,6 @@ Borrador_tesis_laboratorio_UNAC_v2.docx
 
 # Caché de Python
 __pycache__/
+
+# Configuracion local de herramientas
+.commandcode/
