@@ -77,6 +77,12 @@ de verdad**: el autor lo edita en Word y cualquier cambio se aplica con
     discurso meta ("La tesis se delimita", "El objetivo es", "Se reportarán"),
     las listas "(i)/(ii)/(iii)" en prosa, las cautelas repetidas ni el punto
     decimal. El abstract en inglés conserva el punto: es correcto ahí.
+11. **Terminología fijada (dic. 2026): «pre-ensayos».** El autor la eligió
+    para todas las corridas preliminares de laboratorio, incluidas las de
+    alcalinización (NaOH y Ca(OH)₂), y la escribió con guion en la página 4.
+    No reintroducir «ensayos exploratorios», «registros exploratorios»,
+    «subestudios exploratorios» ni «Preensayos» sin guion. El verbo
+    «explorar» y «exploración de temperatura» siguen siendo válidos.
 
 ## 3. Mapa del repo
 
@@ -390,6 +396,7 @@ significado exacto de cada afirmación.
 | Cautelas repetidas entre secciones (cada limitación se dice una vez; §6.6 las agrupa) | 17 marcas |
 | Encadenado «X no es Y, sino Z» al cierre de párrafos seguidos | 0 |
 | Punto decimal en español, texto y tablas | 0 (el abstract en inglés lo conserva) |
+| «ensayos exploratorios», «subestudios exploratorios», «Preensayos» | 0 (usar «pre-ensayos») |
 
 **Ritmo** (cuerpo del documento, umbrales de `auditar_estilo.py`): oración media
 ≤ 21 palabras; oraciones ≥ 40 palabras ≤ 4 %; oraciones ≤ 12 palabras ≥ 25 %;

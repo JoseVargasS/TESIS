@@ -305,6 +305,11 @@ consola cp1252 (Windows) no abortan.
   no menciona el piloto.
 - No mencionar el archivo Excel, sus hojas ni celdas: "registros experimentales",
   "series", "ensayos".
+- Terminología fijada por el autor: **"pre-ensayos"** (con guion) para todas las
+  corridas preliminares de laboratorio, incluidas las de alcalinización con
+  NaOH o Ca(OH)₂. No reintroducir "ensayos exploratorios", "registros
+  exploratorios", "subestudios exploratorios" ni "Preensayos" sin guion. El
+  verbo "explorar" se conserva donde corresponda.
 - La tesis se redacta como trabajo extendido de la publicación de 2024, en voz de
   continuidad; el orden de autores de la cita no se altera.
 - El documento no incluye declaraciones sobre herramientas de escritura ni sobre
@@ -320,6 +325,7 @@ consola cp1252 (Windows) no abortan.
 - [ ] Sin "La tesis se delimita", "El objetivo es", "Se reportarán".
 - [ ] Sin listas `(i)/(ii)/(iii)` en prosa ni tríadas decorativas.
 - [ ] Cifras con coma decimal; DOIs, URL y `2.04.01` intactos.
+- [ ] «pre-ensayos» en lugar de «ensayos/subestudios exploratorios».
 - [ ] `verificar_reescritura.py` sin hallazgos: ni una cifra o cita perdida, ni
       una añadida.
 - [ ] Citas y referencias sin cambios.
