@@ -154,11 +154,12 @@ Se corrigió su repetición. Alternativas:
   totalidad», «una serie de», «diversos», «Cabe destacar».
 - Verbos concretos: «se evaluó», «se anotó», «se filtró», no «se procedió a
   realizar la evaluación de».
-- **«Pre-ensayos» es el término canónico** (con guion) para las corridas
-  preliminares de laboratorio, incluidas las de NaOH y Ca(OH)₂. No usar
-  «ensayos exploratorios», «registros exploratorios» ni «subestudios
-  exploratorios»; «Preensayos» sin guion tampoco. El verbo «explorar» no se
-  toca.
+- **«Pre-ensayos»** (con guion) nombra las corridas preliminares de temperatura
+  y relación. Para NaOH y Ca(OH)₂ usar **«ensayos de alcalinización para la
+  precipitación de sales»**, también en los encabezados. No usar «ensayos
+  exploratorios», «registros exploratorios», «subestudios exploratorios»,
+  «subestudios alcalinos» ni «pre-ensayos de alcalinización»; «Preensayos» sin
+  guion tampoco. El verbo «explorar» no se toca.
 
 ## 9. Cifras y separadores
 
@@ -218,7 +219,9 @@ Se corrigió su repetición. Alternativas:
 - [ ] Sin «La tesis se delimita», «El objetivo es», «Se reportarán».
 - [ ] Sin listas `(i)/(ii)/(iii)` en prosa.
 - [ ] Sin tríadas decorativas ni oraciones espejo.
-- [ ] Sin «ensayos exploratorios» ni «subestudios exploratorios»: usar «pre-ensayos».
+- [ ] Sin «ensayos/subestudios exploratorios» ni «subestudios alcalinos»:
+      «pre-ensayos» solo para temperatura y relación; «ensayos de
+      alcalinización para la precipitación de sales» para NaOH/Ca(OH)₂.
 - [ ] Cifras con coma decimal; DOIs, URLs y `2.04.01` intactos.
 - [ ] Citas y referencias sin cambios.
 - [ ] Carátula completa en la página 1 y página de respeto en la 2.

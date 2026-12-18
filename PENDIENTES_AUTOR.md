@@ -9,7 +9,7 @@ basta.
 1. ¿Qué datos te entregaron para esta tesis y quién te los dio?
    Respuesta:
 
-2. ¿Los subestudios con NaOH y Ca(OH)₂ entran en el alcance final o se quedan como exploratorios?
+2. ¿Los ensayos de alcalinización para la precipitación de sales con NaOH y Ca(OH)₂ entran en el alcance final?
    Respuesta:
 
 ## 2.1.5 Texto de intercambio iónico
@@ -117,4 +117,4 @@ basta.
 - No hay réplicas independientes balanceadas ni aleatorización documentadas; el n por temperatura es desigual (20 °C tiene una sola corrida). La lectura se mantiene descriptiva.
 - El lugar y el periodo de los ensayos siguen sin confirmar.
 - Faltan los informes analíticos originales con métodos, límites de detección y control de calidad.
-- Los subestudios con NaOH y Ca(OH)₂ cambian la alimentación y el pH, y tienen muy poca replicación; se presentan aparte y no estiman un efecto causal.
+- Los ensayos de alcalinización para la precipitación de sales con NaOH y Ca(OH)₂ cambian la alimentación y el pH, y tienen muy poca replicación; se presentan aparte y no estiman un efecto causal.

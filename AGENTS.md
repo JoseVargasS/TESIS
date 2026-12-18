@@ -77,12 +77,14 @@ de verdad**: el autor lo edita en Word y cualquier cambio se aplica con
     discurso meta ("La tesis se delimita", "El objetivo es", "Se reportarán"),
     las listas "(i)/(ii)/(iii)" en prosa, las cautelas repetidas ni el punto
     decimal. El abstract en inglés conserva el punto: es correcto ahí.
-11. **Terminología fijada (dic. 2026): «pre-ensayos».** El autor la eligió
-    para todas las corridas preliminares de laboratorio, incluidas las de
-    alcalinización (NaOH y Ca(OH)₂), y la escribió con guion en la página 4.
-    No reintroducir «ensayos exploratorios», «registros exploratorios»,
-    «subestudios exploratorios» ni «Preensayos» sin guion. El verbo
-    «explorar» y «exploración de temperatura» siguen siendo válidos.
+11. **Terminología fijada (dic. 2026).** «pre-ensayos» (con guion) nombra solo
+    las corridas preliminares de temperatura y relación; el autor lo escribió
+    así en la página 4. Para las corridas con NaOH o Ca(OH)₂ usar
+    **«ensayos de alcalinización para la precipitación de sales»** en toda la
+    tesis, incluidos los encabezados. No reintroducir «ensayos exploratorios»,
+    «registros exploratorios», «subestudios exploratorios», «subestudios
+    alcalinos», «pre-ensayos de alcalinización» ni «Preensayos» sin guion. El
+    verbo «explorar» y «exploración de temperatura» siguen siendo válidos.
 
 ## 3. Mapa del repo
 
@@ -204,11 +206,11 @@ Después de **cualquier** edición en esas páginas, renderizar y revisar:
 | Ciclos 85:15 fraccionada | %Psalt 13.31 / 12.51 / 12.44; °GL 91.36 / 90.88 / 90.39 (virgen 96°GL = ciclo 0) | CuadrosCC filas 11–13; = Tablas 5–6 del paper |
 | 8515 1raD detalle | 16 filas de ensayo, 10 celdas numéricas de %Psalt; media 13.31%, DE 0.68 | hoja 8515 1raD |
 
-**Subestudios de laboratorio (SIEMPRE separados de la serie principal):**
+**Ensayos de alcalinización de laboratorio (SIEMPRE separados de la serie principal):**
 
-| Subestudio | Datos clave | Fuente |
+| Ensayo de alcalinización | Datos clave | Fuente |
 |---|---|---|
-| Ca(OH)₂ (CuadroL.Cal) — único subestudio alcalino que se reportará | % sal extraída 8.88–28.14% según ratio (85:15, 70:30, 50:50) y pH nominal 8.5/10/12; CE producto ~29.3–34.2 mS/cm; pH producto 8.26–12.11 | CuadroL.Cal fila 20 |
+| Ca(OH)₂ (CuadroL.Cal) — único ensayo de alcalinización que se reportará | % sal extraída 8.88–28.14% según ratio (85:15, 70:30, 50:50) y pH nominal 8.5/10/12; CE producto ~29.3–34.2 mS/cm; pH producto 8.26–12.11 | CuadroL.Cal fila 20 |
 
 > NaOH: hubo una corrida exploratoria con soda cáustica (85:15; 15.31 %Psalt, pH concentrado 11.85, CE producto 25.6 mS/cm, TDS 48000, B 200 ppm, alcohol producto 8.1 °GL; hoja EnsayoNaOH fila 40 del libro maestro retirado). El autor decidió NO reportar NaOH y retiró esa hoja del libro de trabajo vigente; el registro queda en el respaldo externo y en el historial git.
 
@@ -231,7 +233,7 @@ en el historial git.
 **Hojas vigentes (14):**
 - Serie principal, destilación simple y ciclos (paper): CCR70, CCR85, CCR95,
   CuadrosDSimple, GráficasCC, CuadrosCC, 8515 1raD, 8515 2daD, 8515 3raD.
-- Subestudio de lechada de cal Ca(OH)₂, siempre separado de la serie principal:
+- Ensayos de alcalinización con lechada de cal Ca(OH)₂, siempre separados de la serie principal:
   8515 L.Cal, 7030 L.Cal, 5050 L.Cal, CuadroL.Cal.
 - Equipos (materiales y equipo del ensayo): Equipos.
 
@@ -241,7 +243,7 @@ externo y en el historial git); reglas de alcance que se mantienen para la tesis
   S.Ext): datos EXCLUIDOS de la tesis; no usar ni mencionar en el DOCX (§2.1).
 - Agua salada cruda (ASCR85 01/02/03.1D/03.2D/03.3D, CuadrosASC): no es el
   concentrado RO1; no entra al paper ni a la tesis.
-- NaOH (EnsayoNaOH): el autor reporta solo cal como subestudio alcalino; no se
+- NaOH (EnsayoNaOH): el autor reporta solo cal como ensayo de alcalinización; no se
   usará NaOH (§5).
 - Soporte de cálculo no citado como resultado (Redestilación, E.Térm.,
   DensidadEtanol, GLussac-T): fuera del xlsx; si se necesitan, en el respaldo.
@@ -320,7 +322,7 @@ Antonio** y **Trujillo Montes, Mirian Margarita** (tesis en coautoría, permitid
 por el Reglamento de Grados 286-CU-2024). Pendientes: asesor y ORCID/DNI,
 laboratorio y periodo (de bitácoras), línea y tema OCDE
 oficiales, informes analíticos originales (métodos, LD/LC, laboratorio interno
-vs CERTIMIN), confirmación del subestudio alcalino como objetivo formal, y
+vs CERTIMIN), confirmación de los ensayos de alcalinización como objetivo formal, y
 cierre de la tabla de contenido automática en Word.
 
 ## 10. Reglas de trabajo para agentes
@@ -397,6 +399,7 @@ significado exacto de cada afirmación.
 | Encadenado «X no es Y, sino Z» al cierre de párrafos seguidos | 0 |
 | Punto decimal en español, texto y tablas | 0 (el abstract en inglés lo conserva) |
 | «ensayos exploratorios», «subestudios exploratorios», «Preensayos» | 0 (usar «pre-ensayos») |
+| «subestudios alcalinos», «pre-ensayos de alcalinización» | 0 (usar «ensayos de alcalinización para la precipitación de sales») |
 
 **Ritmo** (cuerpo del documento, umbrales de `auditar_estilo.py`): oración media
 ≤ 21 palabras; oraciones ≥ 40 palabras ≤ 4 %; oraciones ≤ 12 palabras ≥ 25 %;
