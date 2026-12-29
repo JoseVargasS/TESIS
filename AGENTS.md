@@ -78,13 +78,26 @@ de verdad**: el autor lo edita en Word y cualquier cambio se aplica con
     las listas "(i)/(ii)/(iii)" en prosa, las cautelas repetidas ni el punto
     decimal. El abstract en inglés conserva el punto: es correcto ahí.
 11. **Terminología fijada (dic. 2026).** «pre-ensayos» (con guion) nombra solo
-    las corridas preliminares de temperatura y relación; el autor lo escribió
-    así en la página 4. Para las corridas con NaOH o Ca(OH)₂ usar
+    las corridas preliminares de temperatura y relación 70:30; el autor lo
+    escribió así en la página 4. Para 85:15 y 95:5 usar **«ensayos de relación
+    85:15»**, **«ensayos de relación 95:5»** o **«ensayos de relación 85:15 y
+    95:5»**, sin «serie(s) de relación». Usar **«comportamiento de filtración»**
+    en lugar de «filtrabilidad» (concordancia: «el comportamiento de filtración
+    observado»). Usar **«concentración de etanol (°GL)»** en lugar
+    de «grado alcohólico», «grados de etanol» o «grado Gay-Lussac alcohólico»
+    (se conserva «°GL, grados Gay-Lussac» solo como definición de la unidad).
+    Evitar «especiación individual»: usar **«concentración de cada analito»**
+    para lo que no reemplazan CE ni TDS.
+    Para las corridas con NaOH o Ca(OH)₂ usar
     **«ensayos de alcalinización para la precipitación de sales»** en toda la
     tesis, incluidos los encabezados. No reintroducir «ensayos exploratorios»,
     «registros exploratorios», «subestudios exploratorios», «subestudios
-    alcalinos», «pre-ensayos de alcalinización» ni «Preensayos» sin guion. El
-    verbo «explorar» y «exploración de temperatura» siguen siendo válidos.
+    alcalinos», «pre-ensayos de alcalinización» ni «Preensayos» sin guion.
+    Prohibida **cualquier forma del adjetivo «explorator-»** (exploratorio,
+    exploratoria, exploratorios, exploratorias, *exploratory*), incluidas
+    «pruebas exploratorias». Verificar siempre con la raíz `explorator`, no
+    solo con el masculino. El verbo «explorar» y «exploración de temperatura»
+    siguen siendo válidos.
 
 ## 3. Mapa del repo
 
@@ -398,8 +411,12 @@ significado exacto de cada afirmación.
 | Cautelas repetidas entre secciones (cada limitación se dice una vez; §6.6 las agrupa) | 17 marcas |
 | Encadenado «X no es Y, sino Z» al cierre de párrafos seguidos | 0 |
 | Punto decimal en español, texto y tablas | 0 (el abstract en inglés lo conserva) |
-| «ensayos exploratorios», «subestudios exploratorios», «Preensayos» | 0 (usar «pre-ensayos») |
+| Cualquier forma de «explorator-» (incl. «pruebas exploratorias», «Preensayos») | 0 (usar «pre-ensayos» / «ensayos de alcalinización para la precipitación de sales») |
 | «subestudios alcalinos», «pre-ensayos de alcalinización» | 0 (usar «ensayos de alcalinización para la precipitación de sales») |
+| «serie(s) de relación 85:15 / 95:5» | 0 (usar «ensayos de relación 85:15 / 95:5») |
+| «filtrabilidad» | 0 (usar «comportamiento de filtración») |
+| «grado alcohólico», «grados de etanol» | 0 (usar «concentración de etanol (°GL)») |
+| «especiación individual» | 0 (usar «concentración de cada analito») |
 
 **Ritmo** (cuerpo del documento, umbrales de `auditar_estilo.py`): oración media
 ≤ 21 palabras; oraciones ≥ 40 palabras ≤ 4 %; oraciones ≤ 12 palabras ≥ 25 %;

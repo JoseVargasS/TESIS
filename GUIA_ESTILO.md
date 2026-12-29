@@ -155,11 +155,21 @@ Se corrigió su repetición. Alternativas:
 - Verbos concretos: «se evaluó», «se anotó», «se filtró», no «se procedió a
   realizar la evaluación de».
 - **«Pre-ensayos»** (con guion) nombra las corridas preliminares de temperatura
-  y relación. Para NaOH y Ca(OH)₂ usar **«ensayos de alcalinización para la
-  precipitación de sales»**, también en los encabezados. No usar «ensayos
+  y relación (70:30). Para 85:15 y 95:5 usar **«ensayos de relación 85:15»**,
+  **«ensayos de relación 95:5»** o **«ensayos de relación 85:15 y 95:5»**, sin
+  «serie(s) de relación». Usar **«comportamiento de filtración»** en lugar de
+  «filtrabilidad» (concordancia: «el comportamiento de filtración observado»).
+  Usar **«concentración de etanol (°GL)»** en lugar de «grado alcohólico» o
+  «grados de etanol»; «°GL, grados Gay-Lussac» queda solo como definición de
+  la unidad. Evitar «especiación individual»: usar **«concentración de cada
+  analito»** frente a las medidas agregadas (CE, TDS). Para NaOH y Ca(OH)₂ usar **«ensayos de alcalinización
+  para la precipitación de sales»**, también en los encabezados. No usar «ensayos
   exploratorios», «registros exploratorios», «subestudios exploratorios»,
   «subestudios alcalinos» ni «pre-ensayos de alcalinización»; «Preensayos» sin
-  guion tampoco. El verbo «explorar» no se toca.
+  guion tampoco. Prohibida cualquier forma de «explorator-» (*exploratorio*,
+  *exploratoria*, *exploratorios*, *exploratorias*, *exploratory*), incluidas
+  «pruebas exploratorias»; audit con la raíz `explorator`. El verbo «explorar»
+  no se toca.
 
 ## 9. Cifras y separadores
 
@@ -219,7 +229,7 @@ Se corrigió su repetición. Alternativas:
 - [ ] Sin «La tesis se delimita», «El objetivo es», «Se reportarán».
 - [ ] Sin listas `(i)/(ii)/(iii)` en prosa.
 - [ ] Sin tríadas decorativas ni oraciones espejo.
-- [ ] Sin «ensayos/subestudios exploratorios» ni «subestudios alcalinos»:
+- [ ] Sin ninguna forma de «explorator-» ni «subestudios alcalinos»:
       «pre-ensayos» solo para temperatura y relación; «ensayos de
       alcalinización para la precipitación de sales» para NaOH/Ca(OH)₂.
 - [ ] Cifras con coma decimal; DOIs, URLs y `2.04.01` intactos.
@@ -250,7 +260,7 @@ Se corrigió su repetición. Alternativas:
 
 **No revertir** sin pedido del autor: la coma decimal, la desaparición del
 discurso meta, la consolidación de limitaciones en §6.6 y la separación entre
-la serie 85:15 de destilación simple y el resumen de ciclos.
+los ensayos de relación 85:15 de destilación simple y el resumen de ciclos.
 
 ## 14. Registro de herramientas (diciembre de 2026)
 

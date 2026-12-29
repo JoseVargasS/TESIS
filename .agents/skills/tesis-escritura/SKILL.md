@@ -306,12 +306,23 @@ consola cp1252 (Windows) no abortan.
 - No mencionar el archivo Excel, sus hojas ni celdas: "registros experimentales",
   "series", "ensayos".
 - Terminología fijada por el autor: **"pre-ensayos"** (con guion) solo para las
-  corridas preliminares de temperatura y relación. Para NaOH o Ca(OH)₂ usar
+  corridas preliminares de temperatura y relación 70:30; para 85:15 y 95:5 usar
+  **"ensayos de relación 85:15"**, **"ensayos de relación 95:5"** o
+  **"ensayos de relación 85:15 y 95:5"**, nunca "serie(s) de relación".
+  Usar "comportamiento de filtración" en lugar de "filtrabilidad"
+  ("el comportamiento de filtración observado"). Usar "concentración de etanol
+  (°GL)" en lugar de "grado alcohólico" o "grados de etanol"; conservar
+  "°GL, grados Gay-Lussac" únicamente como definición de la unidad. Evitar
+  "especiación individual": usar "concentración de cada analito".
+  Para NaOH o Ca(OH)₂ usar
   **"ensayos de alcalinización para la precipitación de sales"** en todo el
   documento, también en encabezados. No reintroducir "ensayos exploratorios",
   "registros exploratorios", "subestudios exploratorios", "subestudios
-  alcalinos", "pre-ensayos de alcalinización" ni "Preensayos" sin guion. El
-  verbo "explorar" se conserva donde corresponda.
+  alcalinos", "pre-ensayos de alcalinización" ni "Preensayos" sin guion.
+  Prohibida cualquier forma del adjetivo "explorator-" (exploratorio,
+  exploratoria, exploratorios, exploratorias, exploratory), incluidas "pruebas
+  exploratorias"; auditar siempre con la raíz "explorator". El verbo "explorar"
+  se conserva donde corresponda.
 - La tesis se redacta como trabajo extendido de la publicación de 2024, en voz de
   continuidad; el orden de autores de la cita no se altera.
 - El documento no incluye declaraciones sobre herramientas de escritura ni sobre
@@ -327,8 +338,9 @@ consola cp1252 (Windows) no abortan.
 - [ ] Sin "La tesis se delimita", "El objetivo es", "Se reportarán".
 - [ ] Sin listas `(i)/(ii)/(iii)` en prosa ni tríadas decorativas.
 - [ ] Cifras con coma decimal; DOIs, URL y `2.04.01` intactos.
-- [ ] «pre-ensayos» solo para temperatura y relación; «ensayos de
-      alcalinización para la precipitación de sales» para NaOH/Ca(OH)₂.
+- [ ] Sin ninguna forma de «explorator-»: «pre-ensayos» solo para temperatura
+      y relación; «ensayos de alcalinización para la precipitación de sales»
+      para NaOH/Ca(OH)₂.
 - [ ] `verificar_reescritura.py` sin hallazgos: ni una cifra o cita perdida, ni
       una añadida.
 - [ ] Citas y referencias sin cambios.
