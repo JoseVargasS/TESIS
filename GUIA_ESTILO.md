@@ -196,6 +196,9 @@ Se corrigió su repetición. Alternativas:
 
 ## 11. Flujo de trabajo
 
+**Normativa de formato:** se aplica únicamente la Directiva N.° 004-2022-R (Anexo 1
+carátula, Anexo 2 estructura del proyecto; Anexo 5 para el informe final). Ver `AGENTS.md` §7.
+
 1. Editar el DOCX existente, nunca regenerarlo:
    `python scripts/editar_docx.py --dry-run` y luego `--aplicar` (respaldo
    automático en `extracciones/`).

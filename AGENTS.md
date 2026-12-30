@@ -98,6 +98,13 @@ de verdad**: el autor lo edita en Word y cualquier cambio se aplica con
     «pruebas exploratorias». Verificar siempre con la raíz `explorator`, no
     solo con el masculino. El verbo «explorar» y «exploración de temperatura»
     siguen siendo válidos.
+12. **Normativa aplicable (dic. 2026).** Se aplica únicamente la
+    **Directiva N.° 004-2022-R** (RR N.° 319-2022-R, 22/04/2022), vigente para
+    el proyecto e informe final de investigación. La carátula y la estructura
+    siguen el Anexo 1 y el Anexo 2 de la 004. La 004 no incluye «Página del
+    título» ni «Esquema tentativo de la tesis»; en su lugar el proyecto incluye
+    «Información básica» y «Propuesta de instrumentos de recolección de datos».
+    Ver §7.
 
 ## 3. Mapa del repo
 
@@ -110,6 +117,7 @@ TESIS/
 ├── skills-lock.json                   ← versión fijada de la skill (commit + hash)
 ├── Borrador_tesis_laboratorio_UNAC.docx  ← entregable (FUENTE DE VERDAD: editable)
 ├── GUIA_ESTILO.md                     ← reglas de redacción vigentes (§12) y registro de cambios
+├── Proyecto_de_Tesis.docx             ← proyecto de tesis (independiente del borrador; generado por scripts/generar_proyecto_tesis.py)
 ├── assets/escudo_unac.jpeg            ← escudo UNAC de la carátula (extraído del DOCX modelo del tomate)
 ├── fuentes/
 │   ├── paper/                         ← paper del equipo (2024, DWT 317:100208)
@@ -134,6 +142,7 @@ TESIS/
 │   └── data_review.txt                ← extracto antiguo INCLUYE piloto (fuera de alcance)
 └── scripts/
     ├── editar_docx.py                 ← EDITOR del DOCX (flujo actual: --dry-run / --aplicar)
+    ├── generar_proyecto_tesis.py      ← genera Proyecto_de_Tesis.docx (Directiva 004; estilos del borrador)
     ├── reescritura_estilo.py          ← entradas de edición de estilo (ancla → texto nuevo)
     ├── normalizar_decimales.py        ← unifica el separador decimal (coma) y el espacio antes de «%»
     ├── auditar_estilo.py              ← mide ritmo, cautelas, meta y conectores (solo lectura)
@@ -304,6 +313,27 @@ externo y en el historial git); reglas de alcance que se mantienen para la tesis
   expresamente, máximo un párrafo citando el costo energético del paper
   (Fig. 12: tratar el agua SED por RO resulta ~11,69 veces menor en costo
   eléctrico que MVC); no inventar montos ni hacer VAN/TIR.
+
+### 7.2 Normativa de formato (Directiva 004-2022-R)
+
+Se aplica únicamente la **Directiva N.° 004-2022-R** (RR N.° 319-2022-R,
+22/04/2022), vigente para el proyecto e informe final de investigación
+(pregrado, posgrado, equipos, centros e institutos) y para el Informe de Trabajo
+de Suficiencia Profesional.
+
+- **Formato:** Arial 12 (texto) y Arial 14 negrita (títulos de capítulo),
+  márgenes 3,5 / 2,5 / 3,0 / 3,0 cm, numeración inferior derecha, tablas con
+  denominación, leyenda y fuente (Anexo 1/Anexo 5).
+- **Estructura del proyecto:** Anexo 2 de la 004 (carátula, página de respeto,
+  información básica, índice, introducción, I–IV, V cronograma, VI presupuesto,
+  VII referencias, VIII anexos con matriz de consistencia y propuesta de
+  instrumentos de recolección de datos).
+- **Carátula del proyecto:** Anexo 1 de la 004 («PROYECTO DE INVESTIGACIÓN»,
+  orden: título profesional, universidad/facultad/escuela, tipo, título, autores,
+  asesor, línea de investigación, Callao/Perú/año).
+- **Fuentes normativas en el repo:** `fuentes/normativa/` (Directiva 004 y RCU
+  142-2026-CU de líneas) y `extracciones/directiva_web.txt` (004),
+  `extracciones/lineas_web.txt` (RCU 142-2026-CU).
 
 ## 8. Bibliografía — metadatos ya verificados (con DOI)
 
