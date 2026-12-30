@@ -1,12 +1,13 @@
-# Respaldos locales del DOCX: git ya versiona el entregable (Borrador_*.docx).
-# Los respaldos son snapshots de trabajo, no se commitean.
-extracciones/backup_docx_*.docx
+# Respaldos locales de los DOCX: git ya versiona los entregables (.docx).
+# Son snapshots de trabajo (backup_docx_, backup_borrador_, backup_proyecto_,
+# etc.); no se commitean.
+extracciones/backup_*.docx
 Borrador_tesis_laboratorio_UNAC_v2.docx
 
 # Render temporal de LibreOffice Kit
 .dsh-office-*/
 
-# Caché de Python
+# Cachï¿½ de Python
 __pycache__/
 
 # Configuracion local de herramientas
