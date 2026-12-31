@@ -5,9 +5,12 @@ Uso:
     python scripts/editar_proyecto.py --dry-run
     python scripts/editar_proyecto.py --aplicar
 
-Edita el DOCX existente sin regenerarlo. Para cambios estructurales, usar
-scripts/generar_proyecto_tesis.py. Los cambios se definen en PAIRS (texto
-viejo -> texto nuevo). Se hace respaldo automático antes de guardar.
+Edita el DOCX existente sin regenerarlo. El DOCX es la fuente de verdad (también
+se edita en Word y la coautora lo modifica); este editor es la vía segura para
+cambios puntuales. El generador (generar_proyecto_tesis.py) es el andamio inicial
+y su contenido se mantiene sincronizado con el DOCX; no debe correrse para
+sobrescribir el Word manual salvo reconstrucción intencional con --reconstruir.
+Los cambios van en PAIRS (texto viejo -> texto nuevo) con respaldo previo.
 """
 import sys
 import shutil

@@ -386,6 +386,12 @@ cierre de la tabla de contenido automática en Word.
 7. Antes de entregar, renderizar los preliminares (`scripts/verificar_paginas.py`)
    y confirmar que la carátula y los bloques que deben ir juntos no se partieron.
    Si una inserción empuja contenido, compensar párrafos vacíos/espaciado.
+8. **Proyecto_de_Tesis.docx también es fuente de verdad** (decisión del autor, dic. 2026):
+   se edita en Word y la coautora también lo modifica; `scripts/generar_proyecto_tesis.py`
+   es el andamio inicial y su contenido se mantiene sincronizado con el DOCX. No
+   correrlo para sobrescribir el Word manual: sin `--reconstruir` se bloquea; para
+   cambios puntuales usar `scripts/editar_proyecto.py`. Tras cambios estructurales
+   hechos en Word, trasladarlos al generador.
 
 ## 11. Skills instaladas y reglas de uso
 

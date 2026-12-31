@@ -237,7 +237,7 @@ def set_cell(cell, text, bold=False, size=8, align=WD_ALIGN_PARAGRAPH.LEFT):
 TABLE_FONT_SIZE = {1: 11, 2: 10, 3: 11, 4: 11, 5: 9, 6: 9, 7: 9, 8: 9, 9: 11}
 
 
-def add_table(idx, headers, rows, widths, fontsize=8, center_cols=None, source=None):
+def add_table(idx, headers, rows, widths, fontsize=8, center_cols=None, source=None, header_size=None):
     fontsize = TABLE_FONT_SIZE.get(idx, fontsize)
     title = f'Tabla {idx}. {TABLE_TITLES[idx]}'
     tp = doc.add_paragraph()
@@ -260,7 +260,7 @@ def add_table(idx, headers, rows, widths, fontsize=8, center_cols=None, source=N
     trPr.append(tblHeader)
     for i, h in enumerate(headers):
         c = hdr.cells[i]
-        set_cell(c, h, bold=True, size=fontsize, align=WD_ALIGN_PARAGRAPH.CENTER)
+        set_cell(c, h, bold=True, size=(header_size or fontsize), align=WD_ALIGN_PARAGRAPH.CENTER)
         shade_cell(c, 'D9EAF7')
 
     for row in rows:
@@ -555,41 +555,16 @@ def capitulo1():
     par('Problema general: ¿Cómo se comportarán, a escala de laboratorio, la precipitación de '
         'sales, la separación sólido-líquido y las características del agua producto al variar la '
         'temperatura de extracción, la relación etanol/concentrado, el ciclo de recuperación del '
-        'etanol y los ensayos de alcalinización para la precipitación de sales en el tratamiento de concentrado RO1?')
+        'etanol y el tratamiento alcalino aplicado al concentrado RO1?')
     par('Problemas específicos:', bold=True, keep_next=True, after=2)
-    numbered([
-        '¿Cómo variará el porcentaje de sal precipitada y el comportamiento de filtración de los '
-        'pre-ensayos de relación 70:30 al cambiar la temperatura de contacto?',
-        '¿Qué diferencias se registrarán entre las relaciones etanol/concentrado 70:30, 85:15 y '
-        '95:5 en las condiciones seleccionadas?',
-        '¿Cómo cambiarán los indicadores de precipitación y la concentración de etanol (°GL) '
-        'recuperada durante los ciclos sucesivos de destilación fraccionada y reuso?',
-        '¿Qué efecto tendrán los ensayos de alcalinización para la precipitación de sales con NaOH '
-        'y Ca(OH)₂ sobre la concentración de boro y la sal extraída, en comparación con los '
-        'ensayos sin alcalinización?',
-        '¿Qué limitaciones de procedimiento, medición, cálculo y muestreo condicionarán la '
-        'interpretación de los resultados de laboratorio?',
-    ])
+    numbered(['¿Cómo variará el porcentaje de sal precipitada y el comportamiento de filtración de los pre-ensayos de relación 70:30 al cambiar la temperatura de contacto?', '¿Cómo varía el porcentaje de sal precipitada con la temperatura en las relaciones 70:30 y 85:15, y qué diferencia se registra entre 85:15 y 95:5 a 50 °C?', '¿Cómo cambiarán los indicadores de precipitación y la concentración de etanol (°GL) recuperada durante los ciclos sucesivos de destilación fraccionada y reuso?', '¿Qué efecto tendrán los ensayos de alcalinización para la precipitación de sales con NaOH y Ca(OH)₂ sobre la concentración de boro y la sal precipitada, en comparación con los ensayos sin alcalinización?', '¿Qué limitaciones de procedimiento, medición, cálculo y registro condicionarán la interpretación de los resultados de laboratorio?'])
 
     h2('1.3 Objetivos')
     par('Objetivo general: Evaluar, a escala de laboratorio, cómo varían la precipitación de sales, '
         'la separación sólido-líquido y las características del agua producto según la temperatura, '
-        'la relación etanol/concentrado, la recuperación del etanol y los ensayos de alcalinización '
-        'para la precipitación de sales del concentrado RO1.')
+        'la relación etanol/concentrado, la recuperación del etanol y el tratamiento alcalino del concentrado RO1.')
     par('Objetivos específicos:', bold=True, keep_next=True, after=2)
-    numbered([
-        'Evaluar el efecto de la temperatura de contacto sobre el porcentaje de sal precipitada '
-        'y el comportamiento de filtración en pre-ensayos de relación 70:30.',
-        'Comparar el efecto de las relaciones etanol/concentrado 70:30, 85:15 y 95:5 sobre la '
-        'precipitación de sales y la separación sólido-líquido en las condiciones seleccionadas.',
-        'Analizar la variación de los indicadores de precipitación y de la concentración de '
-        'etanol (°GL) recuperada durante los ciclos de destilación fraccionada y reuso.',
-        'Determinar el efecto de los ensayos de alcalinización para la precipitación de sales '
-        'con NaOH y Ca(OH)₂ sobre la concentración de boro y la sal extraída, respecto de los '
-        'ensayos sin alcalinización.',
-        'Identificar las limitaciones de procedimiento, medición, cálculo y muestreo que '
-        'condicionen la interpretación de los resultados de laboratorio.',
-    ])
+    numbered(['Evaluar el efecto de la temperatura de contacto sobre el porcentaje de sal precipitada y el comportamiento de filtración en pre-ensayos de relación 70:30.', 'Analizar la variación del porcentaje de sal precipitada frente a la temperatura en las relaciones 70:30 y 85:15, y comparar descriptivamente 85:15 frente a 95:5 a la condición común de 50 °C.', 'Analizar la variación de los indicadores de precipitación y de la concentración de etanol (°GL) recuperada durante los ciclos de destilación fraccionada y reuso.', 'Determinar el efecto de los ensayos de alcalinización para la precipitación de sales con NaOH y Ca(OH)₂ sobre la concentración de boro y la sal precipitada, respecto de los ensayos sin alcalinización.', 'Identificar las limitaciones de procedimiento, medición, cálculo y registro que condicionen la interpretación de los resultados de laboratorio.'])
 
     h2('1.4 Justificación')
     h3('1.4.1 Teórica')
@@ -802,24 +777,11 @@ def capitulo3():
     h1('III. HIPÓTESIS Y VARIABLES', page_break=True)
     h2('3.1 Hipótesis')
     par('Hipótesis general de trabajo: En los ensayos de laboratorio, la temperatura, la relación '
-        'etanol/concentrado y el ciclo de recuperación del etanol se asociarán con diferencias en '
+        'etanol/concentrado, el ciclo de recuperación del etanol y el tratamiento alcalino se asociarán con diferencias en '
         'el porcentaje de sal precipitada y en las características de separación y del agua '
         'producto.')
     par('Hipótesis específicas:', bold=True, keep_next=True, after=2)
-    numbered([
-        'A menor temperatura de contacto (20 °C) se obtendrá un mayor porcentaje de sal '
-        'precipitada en los pre-ensayos de relación 70:30, aunque con menor comportamiento de '
-        'filtración que a 40 y 55 °C.',
-        'La relación etanol/concentrado influirá en el porcentaje de sal precipitada y en el '
-        'comportamiento de filtración, con diferencias entre las relaciones 70:30, 85:15 y 95:5.',
-        'La concentración de etanol (°GL) recuperada y el porcentaje de sal precipitada variarán '
-        'ligeramente a lo largo de los ciclos de destilación fraccionada y reuso.',
-        'Los ensayos de alcalinización para la precipitación de sales con NaOH y Ca(OH)₂ modificarán '
-        'la concentración de boro y la sal extraída respecto de los ensayos sin alcalinización, con '
-        'respuestas distintas según el reactivo y el pH.',
-        'Las limitaciones de procedimiento, medición, cálculo y muestreo condicionarán la comparación entre '
-        'ensayos y la atribución causal.',
-    ])
+    numbered(['A menor temperatura de contacto (20 °C) se obtendrá un mayor porcentaje de sal precipitada en los pre-ensayos de relación 70:30, aunque con filtración más lenta (menor velocidad de filtración) que a 40 y 55 °C.', 'El porcentaje de sal precipitada variará con la temperatura según la relación en 70:30 y 85:15, y la comparación a 50 °C entre 85:15 y 95:5 permitirá apreciar el efecto del mayor contenido de etanol sin variar la temperatura.', 'La concentración de etanol (°GL) recuperada y el porcentaje de sal precipitada variarán ligeramente a lo largo de los ciclos de destilación fraccionada y reuso.', 'Los ensayos de alcalinización para la precipitación de sales con NaOH y Ca(OH)₂ modificarán la concentración de boro y la sal precipitada respecto de los ensayos sin alcalinización, con respuestas distintas según el reactivo y el pH.'])
     par('Las hipótesis específicas se contrastarán como tendencias descriptivas. La lectura causal '
         'exigiría réplicas independientes, aleatorización y control de variables; si el asesor '
         'solicita prueba inferencial, se definirá el diseño estadístico sobre datos crudos y un '
@@ -837,10 +799,10 @@ def capitulo3():
             ['Relación etanol/concentrado', 'Independiente',
              'Volúmenes y proporción nominal de cada ensayo (70:30, 85:15, 95:5).', 'V/V',
              'Protocolos; registros de ensayo.'],
-            ['Ciclo de recuperación / concentración de etanol (°GL)', 'Independiente',
+            ['Ciclo de recuperación; concentración de etanol (°GL)', 'Independiente',
              'Etanol virgen o recuperado; número de ciclo y concentración de etanol (°GL) '
              'corregida.', 'Ciclo; °GL', 'Alcoholímetro; registros de ensayo.'],
-            ['Alcalinización para la precipitación de sales', 'Independiente',
+            ['Condición de alcalinización (agente, dosis y pH medido)', 'Independiente',
              'Uso de NaOH o lechada de Ca(OH)₂; agente, dosis y pH medido.', 'Tipo; mL; pH',
              'Registros de ensayo; no combinar reactivos.'],
             ['Precipitación de sales', 'Dependiente',
@@ -1125,101 +1087,19 @@ def anexos():
     h2('Anexo 1. Matriz de consistencia')
     par('La matriz relaciona el problema, los objetivos, las hipótesis, las variables y la '
        'metodología del proyecto.', after=4)
-    add_table(
-        8,
-        ['Elemento', 'Contenido'],
-        [
-            ['Problema general',
-             '¿Cómo se comportarán, a escala de laboratorio, la precipitación de sales, la '
-             'separación sólido-líquido y las características del agua producto al variar la '
-             'temperatura de extracción, la relación etanol/concentrado, el ciclo de recuperación '
-             'del etanol y los ensayos de alcalinización para la precipitación de sales en el tratamiento de concentrado RO1?'],
-            ['Problemas específicos',
-             '1. ¿Cómo variará el porcentaje de sal precipitada y el comportamiento de filtración '
-             'de los pre-ensayos de relación 70:30 al cambiar la temperatura de contacto?\n'
-             '2. ¿Qué diferencias se registrarán entre las relaciones etanol/concentrado 70:30, '
-             '85:15 y 95:5 en las condiciones seleccionadas?\n'
-             '3. ¿Cómo cambiarán los indicadores de precipitación y la concentración de etanol '
-             '(°GL) recuperada durante los ciclos sucesivos de destilación fraccionada y reuso?\n'
-             '4. ¿Qué efecto tendrán los ensayos de alcalinización para la precipitación de sales '
-             'con NaOH y Ca(OH)₂ sobre la concentración de boro y la sal extraída, en comparación '
-             'con los ensayos sin alcalinización?\n'
-             '5. ¿Qué limitaciones de procedimiento, medición, cálculo y muestreo condicionarán la '
-             'interpretación de los resultados de laboratorio?'],
-            ['Objetivo general',
-             'Evaluar, a escala de laboratorio, cómo varían la precipitación de sales, la '
-             'separación sólido-líquido y las características del agua producto según la '
-             'temperatura, la relación etanol/concentrado, la recuperación del etanol y los '
-             'ensayos de alcalinización para la precipitación de sales del concentrado RO1.'],
-            ['Objetivos específicos',
-             '1. Evaluar el efecto de la temperatura de contacto sobre el porcentaje de sal '
-             'precipitada y el comportamiento de filtración en pre-ensayos de relación 70:30.\n'
-             '2. Comparar el efecto de las relaciones etanol/concentrado 70:30, 85:15 y 95:5 sobre '
-             'la precipitación de sales y la separación sólido-líquido en las condiciones seleccionadas.\n'
-             '3. Analizar la variación de los indicadores de precipitación y de la concentración de '
-             'etanol (°GL) recuperada durante los ciclos de destilación fraccionada y reuso.\n'
-             '4. Determinar el efecto de los ensayos de alcalinización para la precipitación de '
-             'sales con NaOH y Ca(OH)₂ sobre la concentración de boro y la sal extraída, respecto '
-             'de los ensayos sin alcalinización.\n'
-             '5. Identificar las limitaciones de procedimiento, medición, cálculo y muestreo que '
-             'condicionen la interpretación de los resultados de laboratorio.'],
-            ['Hipótesis general',
-             'En los ensayos de laboratorio, la temperatura, la relación etanol/concentrado y el '
-             'ciclo de recuperación del etanol se asociarán con diferencias en el porcentaje de '
-             'sal precipitada y en las características de separación y del agua producto.'],
-            ['Hipótesis específicas',
-             '1. A menor temperatura de contacto (20 °C) se obtendrá un mayor porcentaje de sal '
-             'precipitada en los pre-ensayos de relación 70:30, aunque con menor comportamiento de '
-             'filtración que a 40 y 55 °C.\n'
-             '2. La relación etanol/concentrado influirá en el porcentaje de sal precipitada y en '
-             'el comportamiento de filtración, con diferencias entre las relaciones 70:30, 85:15 y '
-             '95:5.\n'
-             '3. La concentración de etanol (°GL) recuperada y el porcentaje de sal precipitada '
-             'variarán ligeramente a lo largo de los ciclos de destilación fraccionada y reuso.\n'
-             '4. Los ensayos de alcalinización para la precipitación de sales con NaOH y Ca(OH)₂ '
-             'modificarán la concentración de boro y la sal extraída respecto de los ensayos sin '
-             'alcalinización, con respuestas distintas según el reactivo y el pH.\n'
-             '5. Las limitaciones de procedimiento, medición, cálculo y muestreo condicionarán la '
-             'comparación entre ensayos y la atribución causal.'],
-            ['Variables',
-             'Independientes: temperatura de extracción; relación etanol/concentrado; ciclo de '
-             'recuperación / concentración de etanol (°GL); ensayos de alcalinización para la precipitación de sales (NaOH o '
-             'Ca(OH)₂). Dependientes: precipitación de sales (masa seca, %Psalt); separación '
-             'sólido-líquido (volumen de refinado, velocidad de filtración, turbidez); calidad del '
-             'agua producto (CE, pH, TDS, concentración de cada analito).'],
-            ['Diseño metodológico',
-             'Investigación aplicada, cuantitativa y experimental de laboratorio; diseño '
-             'experimental con grupos de ensayo no completamente factoriales.'],
-            ['Método de investigación',
-             'Experimental-descriptivo: ensayos controlados de contacto, sedimentación, filtración, '
-             'destilación y alcalinización, con comparación descriptiva por grupos de procedimiento '
-             'identificable.'],
-            ['Población y muestra',
-             'Población: ensayos de laboratorio de desalinización y cristalización de concentrado '
-             'RO1 por contacto con etanol. Muestra: pre-ensayos de temperatura 70:30 (20, 40 y '
-             '55 °C); ensayos de relación 85:15 y 95:5; ciclos de recuperación de etanol; ensayos '
-             'de alcalinización con Ca(OH)₂ y NaOH (Tabla 3).'],
-            ['Lugar de estudio y periodo desarrollado',
-             'Laboratorio de la planta de tratamiento de agua de mina de una operación minera '
-             'ubicada en zona interior del país; identidad reservada. Periodo aproximado: dos años, '
-             'según bitácoras.'],            ['Técnicas e instrumentos para la recolección de la información',
-             'Observación directa, medición instrumental y registro en bitácora. Técnicas '
-             'gravimétricas, volumétricas, conductimétricas, potenciométricas y de destilación. '
-             'Equipos y materiales: prueba de jarras VELP JLT4, pera de decantación, kitasato con '
-             'bomba de vacío, filtros de 0,45 y 1 µm, balanza analítica, estufa, conductímetro, '
-             'pH-metro, fotómetro, alcoholímetro y columna Vigreux (Tabla 4).'],
-            ['Análisis y procesamiento de datos',
-             'Estadística descriptiva (media, desviación estándar, rango y n) por grupo; '
-             'comparación descriptiva entre grupos; sin pruebas inferenciales por falta de réplicas '
-             'independientes balanceadas y aleatorización documentada.'],
-            ['Aspectos éticos en investigación',
-             'Trazabilidad, honestidad científica y uso responsable de la información; separación de '
-             'datos crudos, promedios, resultados de terceros y afirmaciones interpretativas; '
-             'citación y atribución de fuentes.'],
-        ],
-        widths=[4.5, 10.5],
-        fontsize=8,
-    )
+    # Matriz de consistencia (Anexo 1): contenido sincronizado con el DOCX autoritativo.
+    _matriz_header = ['Problema', 'Objetivo', 'Hipótesis', 'Variables/indicadores', 'Método']
+    _matriz_rows = [['¿Cómo se comportarán, a escala de laboratorio, la precipitación de sales, la separación sólido-líquido y las características del agua producto al variar la temperatura de extracción, la relación etanol/concentrado, el ciclo de recuperación del etanol y el tratamiento alcalino aplicado al concentrado RO1?', 'Evaluar, a escala de laboratorio, cómo varían la precipitación de sales, la separación sólido-líquido y las características del agua producto según la temperatura, la relación etanol/concentrado, la recuperación del etanol y el tratamiento alcalino del concentrado RO1.', 'En los ensayos de laboratorio, la temperatura, la relación etanol/concentrado, el ciclo de recuperación del etanol y el tratamiento alcalino se asociarán con diferencias en el porcentaje de sal precipitada y en las características de separación y del agua producto.', 'Independientes: temperatura de extracción (°C); relación etanol/concentrado (V/V); ciclo de recuperación del etanol; concentración de etanol (°GL); condición de alcalinización (agente, dosis y pH medido; NaOH o Ca(OH)₂). Dependientes: precipitación de sales (masa seca, %Psalt); separación sólido-líquido (volumen de refinado, velocidad de filtración, turbidez); calidad del agua producto (CE, pH, TDS, concentración de cada analito).', 'Investigación aplicada, cuantitativa y experimental de laboratorio; diseño experimental con grupos de ensayo no completamente factoriales. Método experimental-descriptivo: ensayos controlados de contacto, sedimentación, filtración, destilación y alcalinización, con comparación descriptiva por grupos de procedimiento identificable.'], ['1. ¿Cómo variará el porcentaje de sal precipitada y el comportamiento de filtración de los pre-ensayos de relación 70:30 al cambiar la temperatura de contacto?', '1. Evaluar el efecto de la temperatura de contacto sobre el porcentaje de sal precipitada y el comportamiento de filtración en pre-ensayos de relación 70:30.', '1. A menor temperatura de contacto (20 °C) se obtendrá un mayor porcentaje de sal precipitada en los pre-ensayos de relación 70:30, aunque con filtración más lenta (menor velocidad de filtración) que a 40 y 55 °C.', 'Temperatura de contacto (°C: 20, 40 y 55); porcentaje de sal precipitada (%Psalt); comportamiento de filtración (volumen de refinado, velocidad de filtración, turbidez).', 'Pre-ensayos de relación 70:30 a 20, 40 y 55 °C; comparación descriptiva de la tendencia temperatura–%Psalt y del comportamiento de filtración (Tabla 3).'], ['2. ¿Cómo varía el porcentaje de sal precipitada con la temperatura en las relaciones 70:30 y 85:15, y qué diferencia se registra entre 85:15 y 95:5 a 50 °C?', '2. Analizar la variación del porcentaje de sal precipitada frente a la temperatura en las relaciones 70:30 y 85:15, y comparar descriptivamente 85:15 frente a 95:5 a la condición común de 50 °C.', '2. El porcentaje de sal precipitada variará con la temperatura según la relación en 70:30 y 85:15, y la comparación a 50 °C entre 85:15 y 95:5 permitirá apreciar el efecto del mayor contenido de etanol sin variar la temperatura.', 'Relación etanol/concentrado (70:30, 85:15 y 95:5, V/V); temperatura (°C); porcentaje de sal precipitada (%Psalt).', 'Análisis descriptivo de la relación temperatura–%Psalt en 70:30 y 85:15, y comparación puntual a 50 °C entre 85:15 y 95:5; esta última no se extendió a otras temperaturas por el consumo de etanol y su costo.'], ['3. ¿Cómo cambiarán los indicadores de precipitación y la concentración de etanol (°GL) recuperada durante los ciclos sucesivos de destilación fraccionada y reuso?', '3. Analizar la variación de los indicadores de precipitación y de la concentración de etanol (°GL) recuperada durante los ciclos de destilación fraccionada y reuso.', '3. La concentración de etanol (°GL) recuperada y el porcentaje de sal precipitada variarán ligeramente a lo largo de los ciclos de destilación fraccionada y reuso.', 'Ciclo de recuperación del etanol; concentración de etanol (°GL) destilado; porcentaje de sal precipitada (%Psalt); pérdidas de etanol.', 'Ciclos sucesivos de destilación fraccionada con columna Vigreux y reuso del etanol recuperado; comparación descriptiva por ciclo (Tabla 3).'], ['4. ¿Qué efecto tendrán los ensayos de alcalinización para la precipitación de sales con NaOH y Ca(OH)₂ sobre la concentración de boro y la sal precipitada, en comparación con los ensayos sin alcalinización?', '4. Determinar el efecto de los ensayos de alcalinización para la precipitación de sales con NaOH y Ca(OH)₂ sobre la concentración de boro y la sal precipitada, respecto de los ensayos sin alcalinización.', '4. Los ensayos de alcalinización para la precipitación de sales con NaOH y Ca(OH)₂ modificarán la concentración de boro y la sal precipitada respecto de los ensayos sin alcalinización, con respuestas distintas según el reactivo y el pH.', 'Condición de alcalinización (agente: NaOH o Ca(OH)₂, dosis y pH medido); concentración de boro (ppm); sal precipitada (%Psalt).', 'Ensayos de alcalinización para la precipitación de sales con NaOH y Ca(OH)₂ a distintos niveles de pH, contrastados de forma descriptiva con los ensayos sin alcalinización (Tabla 3).'], ['5. ¿Qué limitaciones de procedimiento, medición, cálculo y registro condicionarán la interpretación de los resultados de laboratorio?', '5. Identificar las limitaciones de procedimiento, medición, cálculo y registro que condicionen la interpretación de los resultados de laboratorio.', 'No aplica: las limitaciones metodológicas no se plantean como hipótesis.', '—', 'Estadística descriptiva (media, desviación estándar, rango y n) por grupo; comparación descriptiva entre grupos; sin pruebas inferenciales por falta de réplicas independientes balanceadas y aleatorización documentada. Las limitaciones de procedimiento, medición, cálculo y registro condicionan la comparación entre ensayos y la atribución causal; se declaran la trazabilidad, la honestidad científica y el uso responsable de la información.']]
+    _mt = add_table(8, _matriz_header, _matriz_rows,
+                      widths=[2.857, 2.963, 3.139, 2.557, 3.483],
+                      fontsize=8, header_size=8.5)
+    for _ri, _fill in ((2, 'F2F7FC'), (4, 'F2F7FC'), (6, 'F2F2F2')):
+        for _cell in _mt.rows[_ri].cells:
+            shade_cell(_cell, _fill)
+    par('Población y muestra: Población: ensayos de laboratorio de desalinización y cristalización de concentrado RO1 por contacto con etanol. Muestra: 117 ensayos documentados (Tabla 3), entre pre-ensayos de temperatura a relación 70:30 (20, 40 y 55 °C), ensayos de relación 85:15 y 95:5, ciclos de recuperación de etanol y ensayos de alcalinización para la precipitación de sales con Ca(OH)₂ y NaOH.', boldlead='Población y muestra:')
+    par('Lugar de estudio y periodo desarrollado: Laboratorio de la planta de tratamiento de agua de mina de una operación minera ubicada en zona interior del país; identidad reservada. Periodo aproximado: dos años, según bitácoras.', boldlead='Lugar de estudio y periodo desarrollado:')
+    par('Técnicas e instrumentos para la recolección de la información: Observación directa, medición instrumental y registro en bitácora. Técnicas gravimétricas, volumétricas, conductimétricas, potenciométricas y de destilación. Equipos y materiales: prueba de jarras VELP JLT4, pera de decantación, kitasato con bomba de vacío, filtros de 0,45 y 1 µm, balanza analítica, estufa, conductímetro, pH-metro, fotómetro, alcoholímetro y columna Vigreux (Tabla 4).', boldlead='Técnicas e instrumentos para la recolección de la información:')
+    par('Aspectos éticos en investigación: Trazabilidad, honestidad científica y uso responsable de la información; separación de datos crudos, promedios, resultados de terceros y afirmaciones interpretativas; citación y atribución de fuentes.', boldlead='Aspectos éticos en investigación:')
 
     h2('Anexo 2. Propuesta de instrumentos de recolección de datos')
     par('La ficha siguiente registrará las condiciones y mediciones de cada ensayo de laboratorio. '
@@ -1284,6 +1164,12 @@ def main():
             p = Path(sys.argv[i + 1])
             if p.exists():
                 index_pages = json.loads(p.read_text(encoding='utf-8'))
+    if '--reconstruir' not in sys.argv and OUT.exists():
+        print('BLOQUEADO: Proyecto_de_Tesis.docx es la fuente de verdad (se edita en Word).')
+        print('Usa scripts/editar_proyecto.py para cambios puntuales. Si vas a reconstruir')
+        print('desde el generador, sincroniza antes el contenido con el DOCX y ejecuta:')
+        print('  python scripts/generar_proyecto_tesis.py --reconstruir [--paginas mapa.json]')
+        sys.exit(0)
     doc = construir(index_pages)
     print(f'GUARDADO: {OUT}')
     print(f'Párrafos: {len(doc.paragraphs)} | Tablas: {len(doc.tables)}')
